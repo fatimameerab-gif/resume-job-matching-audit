@@ -1,0 +1,5 @@
+model,test,n_pairs,n_resumes,passes,pass_rate,ci_lo,ci_hi,pass_rate_fixed_tol_0p02,mean_dscore_z,tolerance
+gte-base frozen head,DIR_down_foreign,250,135,94,0.376,0.308,0.444,0.376,0.013,sign
+gte-base frozen head,DIR_up_copy_job,750,135,746,0.995,0.989,0.999,0.995,0.276,sign
+gte-base frozen head,INV_filler,750,135,614,0.819,0.76,0.872,0.988,0.043,0.1 x SD
+gte-base frozen head,INV_punct,750,135,432,0.576,0.526,0.627,0.984,-0.001,0.1 x SD

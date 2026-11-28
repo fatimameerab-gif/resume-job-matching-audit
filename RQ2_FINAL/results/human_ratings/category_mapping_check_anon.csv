@@ -1,0 +1,151 @@
+item_id,assigned_field,right_field_Yes_No_Unsure,better_field_if_No
+M001,Python Developer,Unsure,No clear match; could be any developer field
+M002,Database,Yes,Not applicable
+M003,Business Analyst,Yes,Not applicable
+M004,Business Analyst,Yes,Not applicable
+M005,DotNet Developer,Yes,Not applicable
+M006,DevOps Engineer,Yes,Not applicable
+M007,DotNet Developer,Yes,Not applicable
+M008,Database,Yes,Not applicable
+M009,Web Designing,Unsure,"Developer role, language not stated"
+M010,Electrical Engineering,Yes,Not applicable
+M011,Testing,Yes,Not applicable
+M012,Advocate,Yes,Not applicable
+M013,HR,Yes,Not applicable
+M014,DevOps Engineer,Yes,Not applicable
+M015,Health and fitness,Yes,Not applicable
+M016,DevOps Engineer,Yes,Not applicable
+M017,SAP Developer,Yes,Not applicable
+M018,Operations Manager,Yes,Not applicable
+M019,Network Security Engineer,Yes,Not applicable
+M020,HR,Yes,Not applicable
+M021,Health and fitness,Yes,Not applicable
+M022,Database,Yes,Not applicable
+M023,Java Developer,Yes,Not applicable
+M024,Civil Engineer,Yes,Not applicable
+M025,ETL Developer,Yes,Not applicable
+M026,HR,Yes,Not applicable
+M027,Mechanical Engineer,Yes,Not applicable
+M028,DevOps Engineer,Yes,Not applicable
+M029,Arts,Yes,Not applicable
+M030,Hadoop,Unsure,Possibly Data Science or ETL Developer
+M031,Civil Engineer,Unsure,Text mentions both civil and mechanical work
+M032,Network Security Engineer,Yes,Not applicable
+M033,Operations Manager,Yes,Not applicable
+M034,Web Designing,No,Java Developer
+M035,Hadoop,Yes,Not applicable
+M036,Network Security Engineer,Yes,Not applicable
+M037,Sales,Yes,Not applicable
+M038,Web Designing,Yes,Not applicable
+M039,Sales,Yes,Not applicable
+M040,PMO,Yes,Not applicable
+M041,Advocate,Yes,Not applicable
+M042,DotNet Developer,Yes,Not applicable
+M043,Automation Testing,No,Electrical Engineering
+M044,Mechanical Engineer,Yes,Not applicable
+M045,Arts,Yes,Not applicable
+M046,Operations Manager,Yes,Not applicable
+M047,PMO,Yes,Not applicable
+M048,Testing,No,Automation Testing
+M049,Data Science,No,ETL Developer
+M050,Electrical Engineering,Yes,Not applicable
+M051,Advocate,Yes,Not applicable
+M052,ETL Developer,Yes,Not applicable
+M053,DotNet Developer,Yes,Not applicable
+M054,ETL Developer,Yes,Not applicable
+M055,Database,Yes,Not applicable
+M056,Operations Manager,Yes,Not applicable
+M057,Business Analyst,Yes,Not applicable
+M058,Web Designing,Yes,Not applicable
+M059,Blockchain,Yes,Not applicable
+M060,Electrical Engineering,Yes,Not applicable
+M061,PMO,Yes,Not applicable
+M062,Hadoop,No,Data Science
+M063,Health and fitness,Yes,Not applicable
+M064,Civil Engineer,Yes,Not applicable
+M065,PMO,Yes,Not applicable
+M066,PMO,Yes,Not applicable
+M067,DevOps Engineer,Yes,Not applicable
+M068,Business Analyst,Yes,Not applicable
+M069,Data Science,Yes,Not applicable
+M070,Python Developer,Unsure,Embedded software; no field fits well
+M071,ETL Developer,Yes,Not applicable
+M072,Electrical Engineering,Yes,Not applicable
+M073,DevOps Engineer,Yes,Not applicable
+M074,Business Analyst,Yes,Not applicable
+M075,Sales,Yes,Not applicable
+M076,HR,Yes,Not applicable
+M077,Data Science,Yes,Not applicable
+M078,Hadoop,No,Data Science
+M079,Web Designing,Yes,Not applicable
+M080,ETL Developer,Yes,Not applicable
+M081,Java Developer,Yes,Not applicable
+M082,Web Designing,Yes,Not applicable
+M083,SAP Developer,Yes,Not applicable
+M084,Hadoop,Unsure,Possibly ETL Developer; no Hadoop mentioned
+M085,Java Developer,Yes,Not applicable
+M086,SAP Developer,Yes,Not applicable
+M087,Java Developer,Yes,Not applicable
+M088,Testing,Yes,Not applicable
+M089,HR,Unsure,Manufacturing labour role; no field fits
+M090,Data Science,No,Business Analyst
+M091,Java Developer,Yes,Not applicable
+M092,Arts,Yes,Not applicable
+M093,Business Analyst,Yes,Not applicable
+M094,DotNet Developer,Yes,Not applicable
+M095,Database,Yes,Not applicable
+M096,Data Science,Yes,Not applicable
+M097,SAP Developer,Yes,Not applicable
+M098,SAP Developer,Yes,Not applicable
+M099,DevOps Engineer,Yes,Not applicable
+M100,Python Developer,Yes,Not applicable
+M101,Arts,Yes,Not applicable
+M102,Python Developer,Unsure,Generic software developer; language not stated
+M103,Health and fitness,Yes,Not applicable
+M104,Automation Testing,No,Electrical Engineering
+M105,Health and fitness,Yes,Not applicable
+M106,Blockchain,Yes,Not applicable
+M107,Sales,Yes,Not applicable
+M108,Hadoop,Yes,Not applicable
+M109,Health and fitness,Yes,Not applicable
+M110,Data Science,Yes,Not applicable
+M111,Civil Engineer,Yes,Not applicable
+M112,Python Developer,Yes,Not applicable
+M113,HR,Yes,Not applicable
+M114,Health and fitness,Yes,Not applicable
+M115,Advocate,Yes,Not applicable
+M116,DotNet Developer,Yes,Not applicable
+M117,Testing,Yes,Not applicable
+M118,Electrical Engineering,Yes,Not applicable
+M119,Mechanical Engineer,Unsure,Role not described in the text
+M120,Arts,Yes,Not applicable
+M121,ETL Developer,Yes,Not applicable
+M122,Sales,Yes,Not applicable
+M123,Network Security Engineer,Yes,Not applicable
+M124,Mechanical Engineer,Yes,Not applicable
+M125,Java Developer,Yes,Not applicable
+M126,Testing,No,Automation Testing
+M127,Operations Manager,Yes,Not applicable
+M128,Web Designing,Yes,Not applicable
+M129,Business Analyst,Yes,Not applicable
+M130,Python Developer,Unsure,Possibly DevOps Engineer
+M131,Data Science,Yes,Not applicable
+M132,Electrical Engineering,Yes,Not applicable
+M133,Advocate,Yes,Not applicable
+M134,Civil Engineer,Yes,Not applicable
+M135,Testing,Yes,Not applicable
+M136,Mechanical Engineer,Yes,Not applicable
+M137,Network Security Engineer,Yes,Not applicable
+M138,Python Developer,Yes,Not applicable
+M139,Advocate,Yes,Not applicable
+M140,DotNet Developer,Yes,Not applicable
+M141,Advocate,Yes,Not applicable
+M142,Mechanical Engineer,Unsure,Role not described in the text
+M143,PMO,Unsure,Role not described in the text
+M144,Database,Yes,Not applicable
+M145,Mechanical Engineer,Unsure,"Graduate role, discipline unclear"
+M146,SAP Developer,Yes,Not applicable
+M147,Operations Manager,Yes,Not applicable
+M148,Sales,Yes,Not applicable
+M149,PMO,Yes,Not applicable
+M150,Hadoop,Unsure,Possibly ETL Developer or Database

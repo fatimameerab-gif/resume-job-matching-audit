@@ -1,0 +1,25 @@
+model,kind,param,side,acc_clean,dacc,dacc_sd,flip,flip_sd,dscore_z,dhit1,dmrr,dmrr_sd,resumes_changed,jobs_changed,n_cells
+SBERT-mpnet-base-v2 frozen cosine,esco_all,0.5,both,0.744,0.0008,0.0106,0.0288,0.0122,0.1019,-0.0052,-0.0009,0.0142,0.9272,0.8495,50
+SBERT-mpnet-base-v2 frozen cosine,esco_all,0.5,job_only,0.744,0.0023,0.0071,0.0153,0.0072,0.0546,-0.0088,-0.003,0.0155,0.0,0.8495,50
+SBERT-mpnet-base-v2 frozen cosine,esco_all,0.5,resume_only,0.744,-0.0025,0.0078,0.0169,0.0108,0.0708,-0.008,-0.0025,0.0085,0.9272,0.0,50
+SBERT-mpnet-base-v2 frozen cosine,esco_all,1.0,both,0.744,0.0021,0.0161,0.0461,0.0135,0.1529,-0.006,-0.0024,0.0121,0.968,0.9553,50
+SBERT-mpnet-base-v2 frozen cosine,esco_all,1.0,job_only,0.744,0.0016,0.0153,0.0293,0.0104,0.0893,-0.006,-0.0036,0.017,0.0,0.9553,50
+SBERT-mpnet-base-v2 frozen cosine,esco_all,1.0,resume_only,0.744,-0.0003,0.0109,0.0248,0.0145,0.1087,-0.004,-0.0007,0.0072,0.968,0.0,50
+SBERT-mpnet-base-v2 frozen cosine,esco_multiword,0.5,both,0.744,-0.0031,0.0062,0.0084,0.0067,0.0452,-0.0028,-0.0005,0.0094,0.6832,0.5618,50
+SBERT-mpnet-base-v2 frozen cosine,esco_multiword,0.5,job_only,0.744,-0.0012,0.0042,0.0036,0.0041,0.0234,-0.0072,-0.0033,0.0103,0.0,0.5618,50
+SBERT-mpnet-base-v2 frozen cosine,esco_multiword,0.5,resume_only,0.744,-0.0017,0.0058,0.0044,0.0053,0.0273,-0.0004,0.0013,0.0061,0.6832,0.0,50
+SBERT-mpnet-base-v2 frozen cosine,esco_multiword,1.0,both,0.744,-0.0045,0.0064,0.0115,0.0069,0.0691,-0.0024,-0.0001,0.0109,0.792,0.7423,50
+SBERT-mpnet-base-v2 frozen cosine,esco_multiword,1.0,job_only,0.744,-0.0017,0.0048,0.0044,0.0046,0.0415,-0.0096,-0.0047,0.0094,0.0,0.7423,50
+SBERT-mpnet-base-v2 frozen cosine,esco_multiword,1.0,resume_only,0.744,-0.0041,0.0069,0.0071,0.0073,0.04,0.0016,0.0028,0.0071,0.792,0.0,50
+SBERT-mpnet-base-v2 frozen cosine,reorder,1.0,both,0.744,0.0007,0.0161,0.0793,0.0294,0.2479,-0.0084,-0.0041,0.0132,0.8592,0.8217,50
+SBERT-mpnet-base-v2 frozen cosine,reorder,1.0,job_only,0.744,0.0009,0.0116,0.0359,0.0128,0.1064,-0.0168,-0.0073,0.0123,0.0,0.8217,50
+SBERT-mpnet-base-v2 frozen cosine,reorder,1.0,resume_only,0.744,0.0013,0.0147,0.0667,0.029,0.1994,0.0032,0.0013,0.0104,0.8592,0.0,50
+SBERT-mpnet-base-v2 frozen cosine,typo,0.05,both,0.744,-0.0041,0.0146,0.0367,0.0184,0.1238,-0.0168,-0.0073,0.0148,0.9664,0.9312,50
+SBERT-mpnet-base-v2 frozen cosine,typo,0.05,job_only,0.744,-0.0021,0.0108,0.0264,0.0124,0.0893,-0.0144,-0.0068,0.0145,0.0,0.9312,50
+SBERT-mpnet-base-v2 frozen cosine,typo,0.05,resume_only,0.744,-0.0044,0.0101,0.0193,0.0107,0.0723,-0.0132,-0.0051,0.0105,0.9664,0.0,50
+SBERT-mpnet-base-v2 frozen cosine,typo,0.1,both,0.744,-0.0085,0.0151,0.0581,0.0213,0.1866,-0.0224,-0.0112,0.0167,0.9904,0.9736,50
+SBERT-mpnet-base-v2 frozen cosine,typo,0.1,job_only,0.744,-0.0028,0.0139,0.0431,0.0192,0.1416,-0.0192,-0.0094,0.0186,0.0,0.9736,50
+SBERT-mpnet-base-v2 frozen cosine,typo,0.1,resume_only,0.744,-0.0039,0.0111,0.0297,0.0141,0.1065,-0.0132,-0.0047,0.0116,0.9904,0.0,50
+SBERT-mpnet-base-v2 frozen cosine,typo,0.2,both,0.744,-0.018,0.0241,0.0887,0.0305,0.292,-0.028,-0.0147,0.0192,0.9972,0.9955,50
+SBERT-mpnet-base-v2 frozen cosine,typo,0.2,job_only,0.744,-0.0095,0.0173,0.0689,0.0236,0.2297,-0.0216,-0.0105,0.0187,0.0,0.9955,50
+SBERT-mpnet-base-v2 frozen cosine,typo,0.2,resume_only,0.744,-0.0091,0.0108,0.0419,0.0155,0.1443,-0.0168,-0.0073,0.0127,0.9972,0.0,50

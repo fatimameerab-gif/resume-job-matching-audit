@@ -1,0 +1,11 @@
+model,n_splits,acc,acc_sd,bal_acc,auc,auc_sd,mean_test_pairs
+JobBERT-v2 fine-tuned head,20,0.9317,0.0366,0.9139,0.976,0.0228,68.4
+SBERT-mpnet-base-v2 fine-tuned head,20,0.9283,0.0427,0.9103,0.9685,0.0274,68.4
+SBERT-MiniLM-L6-v2 fine-tuned head,20,0.89,0.04,0.8734,0.9526,0.0281,68.4
+JobBERT-v2 frozen head,20,0.852,0.0559,0.8419,0.9145,0.0435,68.4
+TF-IDF head,20,0.8402,0.0403,0.8121,0.9045,0.0422,68.4
+gte-base frozen head,20,0.7697,0.0442,0.7653,0.8457,0.0447,68.4
+SBERT-mpnet-base-v2 frozen head,20,0.7657,0.0483,0.7662,0.8458,0.0402,68.4
+bge-base-en-v1.5 frozen head,20,0.7504,0.0534,0.744,0.8285,0.0442,68.4
+SBERT-MiniLM-L6-v2 frozen head,20,0.7403,0.0605,0.7385,0.8212,0.06,68.4
+e5-base-v2 frozen head,20,0.7044,0.057,0.7024,0.7706,0.0567,68.4

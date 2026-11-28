@@ -1,0 +1,4 @@
+model,kind,param,side,acc_clean,dacc,dacc_sd,flip,flip_sd,dscore_z,dhit1,dmrr,dmrr_sd,resumes_changed,jobs_changed,n_cells
+bge-base-en-v1.5 frozen head,paraphrase,1.0,both,0.7613,-0.0253,0.0233,0.116,0.0345,0.2847,0.028,0.016,0.0037,0.852,0.8848,5
+bge-base-en-v1.5 frozen head,paraphrase,1.0,job_only,0.7613,-0.0093,0.0037,0.0707,0.018,0.1677,0.02,0.0113,0.0357,0.0,0.8848,5
+bge-base-en-v1.5 frozen head,paraphrase,1.0,resume_only,0.7613,-0.0293,0.0289,0.0827,0.0265,0.201,-0.016,-0.0067,0.0215,0.852,0.0,5

@@ -1,0 +1,4 @@
+model,kind,param,side,acc_clean,dacc,dacc_sd,flip,flip_sd,dscore_z,dhit1,dmrr,dmrr_sd,resumes_changed,jobs_changed,n_cells
+SBERT-mpnet-base-v2 fine-tuned head,paraphrase,1.0,both,0.928,-0.0093,0.0112,0.0387,0.0179,0.1091,-0.008,-0.0047,0.0051,0.852,0.8848,5
+SBERT-mpnet-base-v2 fine-tuned head,paraphrase,1.0,job_only,0.928,-0.004,0.0101,0.012,0.0087,0.0551,-0.0,0.0,0.0071,0.0,0.8848,5
+SBERT-mpnet-base-v2 fine-tuned head,paraphrase,1.0,resume_only,0.928,-0.0053,0.0128,0.024,0.0138,0.0799,-0.02,-0.0107,0.0072,0.852,0.0,5

@@ -1,0 +1,65 @@
+encoder,model,fraction,n_train_resumes,n_seeds,acc,acc_sd,auc,auc_sd
+JobBERT-v2,frozen cosine (zero-shot),0.1,12.0,5,0.74,0.1413,0.8806,0.0233
+JobBERT-v2,frozen cosine (zero-shot),0.25,29.0,5,0.8173,0.0293,0.8806,0.0233
+JobBERT-v2,frozen cosine (zero-shot),0.5,58.0,5,0.7987,0.0495,0.8806,0.0233
+JobBERT-v2,frozen cosine (zero-shot),1.0,116.0,5,0.8293,0.0219,0.8806,0.0233
+JobBERT-v2,frozen head,0.1,12.0,5,0.8173,0.0367,0.8866,0.0252
+JobBERT-v2,frozen head,0.25,29.0,5,0.824,0.0277,0.8901,0.0246
+JobBERT-v2,frozen head,0.5,58.0,5,0.8173,0.0243,0.8974,0.0194
+JobBERT-v2,frozen head,1.0,116.0,5,0.8253,0.0288,0.9055,0.0219
+SBERT-MiniLM-L6-v2,frozen cosine (zero-shot),0.1,12.0,5,0.7213,0.0601,0.7782,0.0271
+SBERT-MiniLM-L6-v2,frozen cosine (zero-shot),0.25,29.0,5,0.732,0.0296,0.7782,0.0271
+SBERT-MiniLM-L6-v2,frozen cosine (zero-shot),0.5,58.0,5,0.7253,0.0331,0.7782,0.0271
+SBERT-MiniLM-L6-v2,frozen cosine (zero-shot),1.0,116.0,5,0.724,0.0322,0.7782,0.0271
+SBERT-MiniLM-L6-v2,frozen head,0.1,12.0,5,0.7067,0.0419,0.7558,0.0346
+SBERT-MiniLM-L6-v2,frozen head,0.25,29.0,5,0.7213,0.0272,0.7793,0.0296
+SBERT-MiniLM-L6-v2,frozen head,0.5,58.0,5,0.7293,0.0174,0.7875,0.0167
+SBERT-MiniLM-L6-v2,frozen head,1.0,116.0,5,0.7467,0.0267,0.8056,0.0224
+SBERT-mpnet-base-v2,frozen cosine (zero-shot),0.1,12.0,5,0.7013,0.0753,0.7914,0.0336
+SBERT-mpnet-base-v2,frozen cosine (zero-shot),0.25,29.0,5,0.7067,0.0435,0.7914,0.0336
+SBERT-mpnet-base-v2,frozen cosine (zero-shot),0.5,58.0,5,0.7427,0.0252,0.7914,0.0336
+SBERT-mpnet-base-v2,frozen cosine (zero-shot),1.0,116.0,5,0.744,0.0203,0.7914,0.0336
+SBERT-mpnet-base-v2,frozen head,0.1,12.0,5,0.7253,0.0409,0.7806,0.0367
+SBERT-mpnet-base-v2,frozen head,0.25,29.0,5,0.7267,0.0437,0.7994,0.0377
+SBERT-mpnet-base-v2,frozen head,0.5,58.0,5,0.728,0.0387,0.804,0.0306
+SBERT-mpnet-base-v2,frozen head,1.0,116.0,5,0.756,0.0415,0.8355,0.0337
+TF-IDF,TF-IDF cosine (zero-shot),0.1,12.0,5,0.732,0.0841,0.7809,0.0565
+TF-IDF,TF-IDF cosine (zero-shot),0.25,29.0,5,0.7893,0.0379,0.8446,0.0306
+TF-IDF,TF-IDF cosine (zero-shot),0.5,58.0,5,0.812,0.0311,0.8688,0.0294
+TF-IDF,TF-IDF cosine (zero-shot),1.0,116.0,5,0.8187,0.0311,0.8685,0.0316
+TF-IDF,TF-IDF head,0.1,12.0,5,0.6573,0.0439,0.6609,0.0688
+TF-IDF,TF-IDF head,0.25,29.0,5,0.7267,0.0535,0.7608,0.0658
+TF-IDF,TF-IDF head,0.5,58.0,5,0.76,0.0262,0.8024,0.0364
+TF-IDF,TF-IDF head,1.0,116.0,5,0.808,0.0251,0.8684,0.0297
+TF-IDF,TF-IDF head (validation threshold),0.1,12.0,5,0.6627,0.0364,0.6609,0.0688
+TF-IDF,TF-IDF head (validation threshold),0.25,29.0,5,0.6853,0.0574,0.7608,0.0658
+TF-IDF,TF-IDF head (validation threshold),0.5,58.0,5,0.768,0.028,0.8024,0.0364
+TF-IDF,TF-IDF head (validation threshold),1.0,116.0,5,0.8,0.0442,0.8684,0.0297
+bge-base-en-v1.5,frozen cosine (zero-shot),0.1,12.0,5,0.6907,0.073,0.779,0.0244
+bge-base-en-v1.5,frozen cosine (zero-shot),0.25,29.0,5,0.7333,0.0362,0.779,0.0244
+bge-base-en-v1.5,frozen cosine (zero-shot),0.5,58.0,5,0.728,0.0208,0.779,0.0244
+bge-base-en-v1.5,frozen cosine (zero-shot),1.0,116.0,5,0.7293,0.018,0.779,0.0244
+bge-base-en-v1.5,frozen head,0.1,12.0,5,0.704,0.0265,0.7477,0.0367
+bge-base-en-v1.5,frozen head,0.25,29.0,5,0.736,0.0101,0.7712,0.0254
+bge-base-en-v1.5,frozen head,0.5,58.0,5,0.7333,0.0236,0.7813,0.0214
+bge-base-en-v1.5,frozen head,1.0,116.0,5,0.7613,0.0197,0.8038,0.0217
+e5-base-v2,frozen cosine (zero-shot),0.1,12.0,5,0.7147,0.0436,0.7268,0.0277
+e5-base-v2,frozen cosine (zero-shot),0.25,29.0,5,0.7093,0.0348,0.7268,0.0277
+e5-base-v2,frozen cosine (zero-shot),0.5,58.0,5,0.7027,0.0421,0.7268,0.0277
+e5-base-v2,frozen cosine (zero-shot),1.0,116.0,5,0.7173,0.0289,0.7268,0.0277
+e5-base-v2,frozen head,0.1,12.0,5,0.636,0.0289,0.6175,0.0513
+e5-base-v2,frozen head,0.25,29.0,5,0.6493,0.0545,0.6898,0.0239
+e5-base-v2,frozen head,0.5,58.0,5,0.6667,0.038,0.7096,0.0258
+e5-base-v2,frozen head,1.0,116.0,5,0.7,0.0163,0.7433,0.0252
+gte-base,frozen cosine (zero-shot),0.1,12.0,5,0.688,0.0835,0.8019,0.0268
+gte-base,frozen cosine (zero-shot),0.25,29.0,5,0.7307,0.0691,0.8019,0.0268
+gte-base,frozen cosine (zero-shot),0.5,58.0,5,0.736,0.0379,0.8019,0.0268
+gte-base,frozen cosine (zero-shot),1.0,116.0,5,0.764,0.0192,0.8019,0.0268
+gte-base,frozen head,0.1,12.0,5,0.7307,0.0468,0.7577,0.0562
+gte-base,frozen head,0.25,29.0,5,0.7573,0.0277,0.7932,0.0325
+gte-base,frozen head,0.5,58.0,5,0.7493,0.0174,0.8098,0.0144
+gte-base,frozen head,1.0,116.0,5,0.756,0.0161,0.8235,0.0195
+none,majority class,0.1,12.0,5,0.6667,0.0,0.5,0.0
+none,majority class,0.25,29.0,5,0.6667,0.0,0.5,0.0
+none,majority class,0.5,58.0,5,0.6667,0.0,0.5,0.0
+none,majority class,1.0,116.0,5,0.6667,0.0,0.5,0.0

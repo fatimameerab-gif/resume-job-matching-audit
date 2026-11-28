@@ -1,0 +1,5 @@
+model,test,n_pairs,n_resumes,passes,pass_rate,ci_lo,ci_hi,pass_rate_fixed_tol_0p02,mean_dscore_z,tolerance
+SBERT-MiniLM-L6-v2 fine-tuned head,DIR_down_foreign,250,135,137,0.548,0.48,0.613,0.548,-0.068,sign
+SBERT-MiniLM-L6-v2 fine-tuned head,DIR_up_copy_job,750,135,747,0.996,0.991,1.0,0.996,0.256,sign
+SBERT-MiniLM-L6-v2 fine-tuned head,INV_filler,750,135,724,0.965,0.947,0.981,0.925,0.0,0.1 x SD
+SBERT-MiniLM-L6-v2 fine-tuned head,INV_punct,750,135,622,0.829,0.794,0.861,0.724,0.005,0.1 x SD

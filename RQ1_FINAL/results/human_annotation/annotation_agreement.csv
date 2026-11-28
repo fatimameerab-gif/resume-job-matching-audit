@@ -1,0 +1,9 @@
+metric,value,ci95_low,ci95_high
+kappa_unweighted_0_1_2,0.8379,0.7657,0.9027
+kappa_quadratic_weighted_0_1_2,0.9073,0.8599,0.9452
+kappa_binary_fit_vs_nofit(>=1),0.8659,0.7955,0.9276
+kappa_binary_good_fit(==2),0.881,0.7575,0.9731
+exact_agreement,0.9144,,
+n_items,222.0,,
+n_disagreements,19.0,,
+n_disagreements_by_2,0.0,,

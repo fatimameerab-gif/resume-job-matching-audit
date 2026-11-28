@@ -1,0 +1,13 @@
+a,b,n_resumes,mrr_a,mrr_b,diff,ci_lo,ci_hi,p,p_holm
+SBERT-mpnet-base-v2 fine-tuned head,TF-IDF + tuned gradient boosting,135,0.9786,0.9254,0.0532,0.0277,0.082,0.0001,0.0012
+SBERT-MiniLM-L6-v2 fine-tuned head,TF-IDF + tuned gradient boosting,135,0.9331,0.9254,0.0077,-0.0246,0.0409,0.6563,0.7508
+TF-IDF + tuned gradient boosting,TF-IDF head,135,0.9254,0.8915,0.0339,0.0004,0.0691,0.0542,0.271
+TF-IDF + tuned gradient boosting,TF-IDF cosine (zero-shot),135,0.9254,0.9105,0.015,-0.0096,0.04,0.2503,0.7508
+TF-IDF cosine (zero-shot),TF-IDF head,135,0.9105,0.8915,0.0189,-0.0149,0.0529,0.2771,0.7508
+SBERT-mpnet-base-v2 fine-tuned head,TF-IDF cosine (zero-shot),135,0.9786,0.9105,0.0681,0.0403,0.0977,0.0001,0.0012
+SBERT-mpnet-base-v2 fine-tuned head,TF-IDF head,135,0.9786,0.8915,0.0871,0.0538,0.1217,0.0001,0.0012
+SBERT-MiniLM-L6-v2 fine-tuned head,TF-IDF head,135,0.9331,0.8915,0.0416,0.0016,0.0827,0.0448,0.2688
+SBERT-mpnet-base-v2 fine-tuned head,SBERT-MiniLM-L6-v2 fine-tuned head,135,0.9786,0.9331,0.0455,0.0237,0.0698,0.0001,0.0012
+JobBERT-v2 fine-tuned head,TF-IDF + tuned gradient boosting,135,0.963,0.9254,0.0375,0.008,0.067,0.0138,0.0966
+JobBERT-v2 fine-tuned head,TF-IDF head,135,0.963,0.8915,0.0714,0.0342,0.1094,0.0005,0.004
+JobBERT-v2 fine-tuned head,SBERT-mpnet-base-v2 fine-tuned head,135,0.963,0.9786,-0.0156,-0.0335,-0.0006,0.0771,0.3084

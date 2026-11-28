@@ -1,0 +1,5 @@
+model,test,n_pairs,n_resumes,passes,pass_rate,ci_lo,ci_hi,pass_rate_fixed_tol_0p02,mean_dscore_z,tolerance
+TF-IDF cosine,DIR_down_foreign,250,135,174,0.696,0.63,0.761,0.696,-0.064,sign
+TF-IDF cosine,DIR_up_copy_job,750,135,749,0.999,0.996,1.0,0.999,1.372,sign
+TF-IDF cosine,INV_filler,750,135,700,0.933,0.907,0.955,0.98,0.003,0.1 x SD
+TF-IDF cosine,INV_punct,750,135,729,0.972,0.95,0.99,0.991,-0.007,0.1 x SD

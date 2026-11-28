@@ -1,0 +1,5 @@
+model,test,n_pairs,n_resumes,passes,pass_rate,ci_lo,ci_hi,pass_rate_fixed_tol_0p02,mean_dscore_z,tolerance
+e5-base-v2 frozen head,DIR_down_foreign,250,135,77,0.308,0.238,0.377,0.308,0.042,sign
+e5-base-v2 frozen head,DIR_up_copy_job,750,135,731,0.975,0.956,0.989,0.975,0.256,sign
+e5-base-v2 frozen head,INV_filler,750,135,614,0.819,0.764,0.869,0.997,-0.004,0.1 x SD
+e5-base-v2 frozen head,INV_punct,750,135,307,0.409,0.355,0.464,0.984,0.087,0.1 x SD

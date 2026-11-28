@@ -1,0 +1,25 @@
+model,kind,param,side,acc_clean,dacc,dacc_sd,flip,flip_sd,dscore_z,dhit1,dmrr,dmrr_sd,resumes_changed,jobs_changed,n_cells
+SBERT-mpnet-base-v2 fine-tuned head,esco_all,0.5,both,0.928,-0.0005,0.0076,0.0115,0.0076,0.049,-0.0032,-0.0019,0.0056,0.9272,0.8495,50
+SBERT-mpnet-base-v2 fine-tuned head,esco_all,0.5,job_only,0.928,-0.002,0.0056,0.0047,0.0056,0.0254,-0.0032,-0.0016,0.0058,0.0,0.8495,50
+SBERT-mpnet-base-v2 fine-tuned head,esco_all,0.5,resume_only,0.928,0.0011,0.0056,0.0077,0.0054,0.0334,0.0004,-0.0001,0.0044,0.9272,0.0,50
+SBERT-mpnet-base-v2 fine-tuned head,esco_all,1.0,both,0.928,-0.0045,0.0119,0.0187,0.0096,0.0766,-0.0092,-0.0047,0.0101,0.968,0.9553,50
+SBERT-mpnet-base-v2 fine-tuned head,esco_all,1.0,job_only,0.928,-0.0032,0.0082,0.0112,0.0067,0.0447,-0.0112,-0.0056,0.0067,0.0,0.9553,50
+SBERT-mpnet-base-v2 fine-tuned head,esco_all,1.0,resume_only,0.928,-0.0053,0.0077,0.0117,0.0073,0.0497,0.0028,0.0011,0.0059,0.968,0.0,50
+SBERT-mpnet-base-v2 fine-tuned head,esco_multiword,0.5,both,0.928,0.0007,0.0045,0.0031,0.0039,0.0201,-0.0024,-0.0015,0.0056,0.6832,0.5618,50
+SBERT-mpnet-base-v2 fine-tuned head,esco_multiword,0.5,job_only,0.928,0.0005,0.0018,0.0005,0.0018,0.0097,-0.0032,-0.0016,0.0042,0.0,0.5618,50
+SBERT-mpnet-base-v2 fine-tuned head,esco_multiword,0.5,resume_only,0.928,0.0004,0.0041,0.0028,0.0036,0.013,0.0004,-0.0002,0.004,0.6832,0.0,50
+SBERT-mpnet-base-v2 fine-tuned head,esco_multiword,1.0,both,0.928,0.0,0.0063,0.0077,0.0061,0.0361,-0.0056,-0.0035,0.0085,0.792,0.7423,50
+SBERT-mpnet-base-v2 fine-tuned head,esco_multiword,1.0,job_only,0.928,0.0015,0.0028,0.0015,0.0028,0.0189,-0.0072,-0.0036,0.006,0.0,0.7423,50
+SBERT-mpnet-base-v2 fine-tuned head,esco_multiword,1.0,resume_only,0.928,-0.0007,0.0062,0.0063,0.0053,0.023,0.0024,0.0005,0.0055,0.792,0.0,50
+SBERT-mpnet-base-v2 fine-tuned head,reorder,1.0,both,0.928,-0.0015,0.0096,0.0167,0.0109,0.0656,-0.0012,-0.0015,0.0133,0.8592,0.8217,50
+SBERT-mpnet-base-v2 fine-tuned head,reorder,1.0,job_only,0.928,0.0011,0.0078,0.0075,0.0064,0.0328,-0.0016,-0.0015,0.0065,0.0,0.8217,50
+SBERT-mpnet-base-v2 fine-tuned head,reorder,1.0,resume_only,0.928,0.0001,0.0076,0.0119,0.009,0.0485,-0.0032,-0.0028,0.0127,0.8592,0.0,50
+SBERT-mpnet-base-v2 fine-tuned head,typo,0.05,both,0.928,-0.0001,0.0091,0.0108,0.0066,0.0428,-0.0024,-0.0016,0.0077,0.9664,0.9312,50
+SBERT-mpnet-base-v2 fine-tuned head,typo,0.05,job_only,0.928,-0.0011,0.0058,0.0059,0.0053,0.0245,-0.002,-0.001,0.0065,0.0,0.9312,50
+SBERT-mpnet-base-v2 fine-tuned head,typo,0.05,resume_only,0.928,0.0001,0.0073,0.0065,0.0062,0.0273,-0.0008,-0.0007,0.0053,0.9664,0.0,50
+SBERT-mpnet-base-v2 fine-tuned head,typo,0.1,both,0.928,-0.0011,0.0104,0.0192,0.0118,0.0634,-0.0048,-0.0027,0.0092,0.9904,0.9736,50
+SBERT-mpnet-base-v2 fine-tuned head,typo,0.1,job_only,0.928,-0.0024,0.0084,0.0104,0.0086,0.0378,-0.0024,-0.0013,0.0076,0.0,0.9736,50
+SBERT-mpnet-base-v2 fine-tuned head,typo,0.1,resume_only,0.928,0.0013,0.0073,0.0112,0.008,0.041,-0.0,-0.0003,0.008,0.9904,0.0,50
+SBERT-mpnet-base-v2 fine-tuned head,typo,0.2,both,0.928,-0.0093,0.0154,0.0312,0.0154,0.0957,-0.0088,-0.0051,0.0118,0.9972,0.9955,50
+SBERT-mpnet-base-v2 fine-tuned head,typo,0.2,job_only,0.928,-0.0073,0.0132,0.0183,0.0103,0.0614,-0.0072,-0.0039,0.0103,0.0,0.9955,50
+SBERT-mpnet-base-v2 fine-tuned head,typo,0.2,resume_only,0.928,-0.0009,0.0092,0.0191,0.0118,0.0593,-0.0028,-0.0019,0.0076,0.9972,0.0,50

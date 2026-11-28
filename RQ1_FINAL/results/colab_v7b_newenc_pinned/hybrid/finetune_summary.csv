@@ -1,0 +1,19 @@
+model,n_seeds,acc_mean,acc_sd,bal_acc_mean,f1_mean,auc_mean,auc_sd
+Hybrid TF-IDF + JobBERT-v2 frozen (weighted),5,0.86,0.0254,0.838,0.7868,0.9296,0.0184
+JobBERT-v2 frozen cosine (zero-shot),5,0.8293,0.0219,0.792,0.7256,0.8806,0.0233
+Hybrid TF-IDF + gte-base frozen (weighted),5,0.8267,0.0189,0.806,0.7413,0.895,0.0158
+JobBERT-v2 frozen head,5,0.8253,0.0288,0.808,0.7437,0.9055,0.0219
+Hybrid TF-IDF + bge-base-en-v1.5 frozen (weighted),5,0.824,0.0192,0.803,0.7374,0.8885,0.0133
+Hybrid TF-IDF + e5-base-v2 frozen (weighted),5,0.82,0.0267,0.796,0.7293,0.8762,0.0261
+TF-IDF cosine (zero-shot),5,0.8187,0.0311,0.793,0.7223,0.8685,0.0316
+Hybrid TF-IDF + JobBERT-v2 frozen (RRF),5,0.8147,0.0166,0.734,0.638,0.9358,0.0136
+TF-IDF head,5,0.808,0.0251,0.783,0.71,0.8684,0.0297
+Hybrid TF-IDF + bge-base-en-v1.5 frozen (RRF),5,0.788,0.0321,0.69,0.5493,0.8939,0.0214
+Hybrid TF-IDF + gte-base frozen (RRF),5,0.7853,0.0433,0.684,0.5278,0.8989,0.0248
+gte-base frozen cosine (zero-shot),5,0.764,0.0192,0.716,0.616,0.8019,0.0268
+bge-base-en-v1.5 frozen head,5,0.7613,0.0197,0.743,0.6579,0.8038,0.0217
+gte-base frozen head,5,0.756,0.0161,0.738,0.6513,0.8235,0.0195
+Hybrid TF-IDF + e5-base-v2 frozen (RRF),5,0.7427,0.0487,0.621,0.3791,0.8594,0.0265
+bge-base-en-v1.5 frozen cosine (zero-shot),5,0.7293,0.018,0.678,0.5517,0.779,0.0244
+e5-base-v2 frozen cosine (zero-shot),5,0.7173,0.0289,0.643,0.4852,0.7268,0.0277
+e5-base-v2 frozen head,5,0.7,0.0163,0.682,0.5808,0.7433,0.0252

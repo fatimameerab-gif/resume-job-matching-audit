@@ -1,0 +1,19 @@
+a,b,metric,mean_diff,ci_lo,ci_hi,n_queries_better,n_queries
+JobBERT-v2 fine-tuned cosine,TF-IDF cosine,map,0.0162,-0.0314,0.0637,5,10
+JobBERT-v2 fine-tuned cosine,TF-IDF cosine,ndcg@100,0.0093,-0.0124,0.031,4,10
+JobBERT-v2 fine-tuned cosine,TF-IDF cosine,mrr,0.0267,-0.0337,0.087,1,10
+JobBERT-v2 fine-tuned cosine,JobBERT-v2 frozen cosine,map,0.0007,-0.0315,0.0328,4,10
+JobBERT-v2 fine-tuned cosine,JobBERT-v2 frozen cosine,ndcg@100,0.0051,-0.0111,0.0214,4,10
+JobBERT-v2 fine-tuned cosine,JobBERT-v2 frozen cosine,mrr,0.0267,-0.0337,0.087,1,10
+SBERT-MiniLM-L6-v2 fine-tuned cosine,TF-IDF cosine,map,-0.0115,-0.0573,0.0342,4,10
+SBERT-MiniLM-L6-v2 fine-tuned cosine,TF-IDF cosine,ndcg@100,-0.0035,-0.0241,0.0172,2,10
+SBERT-MiniLM-L6-v2 fine-tuned cosine,TF-IDF cosine,mrr,0.0,-0.0,0.0,1,10
+SBERT-MiniLM-L6-v2 fine-tuned cosine,SBERT-MiniLM-L6-v2 frozen cosine,map,-0.0013,-0.0872,0.0847,7,10
+SBERT-MiniLM-L6-v2 fine-tuned cosine,SBERT-MiniLM-L6-v2 frozen cosine,ndcg@100,-0.0144,-0.0625,0.0338,5,10
+SBERT-MiniLM-L6-v2 fine-tuned cosine,SBERT-MiniLM-L6-v2 frozen cosine,mrr,-0.08,-0.261,0.101,0,10
+SBERT-mpnet-base-v2 fine-tuned cosine,TF-IDF cosine,map,-0.0255,-0.084,0.033,3,10
+SBERT-mpnet-base-v2 fine-tuned cosine,TF-IDF cosine,ndcg@100,-0.0071,-0.0305,0.0162,3,10
+SBERT-mpnet-base-v2 fine-tuned cosine,TF-IDF cosine,mrr,-0.0055,-0.018,0.007,0,10
+SBERT-mpnet-base-v2 fine-tuned cosine,SBERT-mpnet-base-v2 frozen cosine,map,-0.024,-0.0789,0.031,4,10
+SBERT-mpnet-base-v2 fine-tuned cosine,SBERT-mpnet-base-v2 frozen cosine,ndcg@100,-0.0219,-0.0673,0.0235,3,10
+SBERT-mpnet-base-v2 fine-tuned cosine,SBERT-mpnet-base-v2 frozen cosine,mrr,-0.0855,-0.279,0.1079,0,10

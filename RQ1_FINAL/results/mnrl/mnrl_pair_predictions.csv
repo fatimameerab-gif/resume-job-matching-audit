@@ -1,0 +1,2251 @@
+seed,encoder,recipe,resume_id,job_id,resume_category,job_category,label,score,pred
+0,SBERT-mpnet-base-v2,MNRL,5,540,Data Science,Data Science,1,0.4093920977356591,0
+0,SBERT-mpnet-base-v2,MNRL,5,1093,Data Science,Operations Manager,0,0.12632639790331704,0
+0,SBERT-mpnet-base-v2,MNRL,5,1086,Data Science,Automation Testing,0,0.29813960424502994,0
+0,SBERT-mpnet-base-v2,MNRL,7,543,Data Science,Data Science,1,0.31416950520870257,0
+0,SBERT-mpnet-base-v2,MNRL,7,899,Data Science,Python Developer,0,0.39264846767642214,0
+0,SBERT-mpnet-base-v2,MNRL,7,723,Data Science,Health and fitness,0,0.1519931799138607,0
+0,SBERT-mpnet-base-v2,MNRL,8,558,Data Science,Data Science,1,0.39475695588186666,0
+0,SBERT-mpnet-base-v2,MNRL,8,1040,Data Science,Java Developer,0,0.24960540671168563,0
+0,SBERT-mpnet-base-v2,MNRL,8,567,Data Science,Database,0,0.3008613913466477,0
+0,SBERT-mpnet-base-v2,MNRL,16,680,HR,HR,1,0.3011400555663288,0
+0,SBERT-mpnet-base-v2,MNRL,16,886,HR,PMO,0,0.25934905136987263,0
+0,SBERT-mpnet-base-v2,MNRL,16,716,HR,Health and fitness,0,0.14537525159728423,0
+0,SBERT-mpnet-base-v2,MNRL,19,698,HR,HR,1,0.2142792105061725,0
+0,SBERT-mpnet-base-v2,MNRL,19,1083,HR,Mechanical Engineer,0,0.30887985777839033,0
+0,SBERT-mpnet-base-v2,MNRL,19,597,HR,DevOps Engineer,0,0.29633672202549927,0
+0,SBERT-mpnet-base-v2,MNRL,22,451,Advocate,Advocate,1,0.6187900808085984,1
+0,SBERT-mpnet-base-v2,MNRL,22,585,Advocate,DevOps Engineer,0,0.11357491029881792,0
+0,SBERT-mpnet-base-v2,MNRL,22,818,Advocate,Network Security Engineer,0,0.16550849845495189,0
+0,SBERT-mpnet-base-v2,MNRL,24,1120,Advocate,Advocate,1,0.4929300338373441,1
+0,SBERT-mpnet-base-v2,MNRL,24,712,Advocate,Hadoop,0,0.2141859054090564,0
+0,SBERT-mpnet-base-v2,MNRL,24,566,Advocate,Database,0,0.1923460986607564,0
+0,SBERT-mpnet-base-v2,MNRL,26,451,Advocate,Advocate,1,0.5572296777933694,1
+0,SBERT-mpnet-base-v2,MNRL,26,1042,Advocate,DotNet Developer,0,0.03004810878658437,0
+0,SBERT-mpnet-base-v2,MNRL,26,585,Advocate,DevOps Engineer,0,0.10148603045980598,0
+0,SBERT-mpnet-base-v2,MNRL,33,1033,Arts,Arts,1,0.5273204017483963,1
+0,SBERT-mpnet-base-v2,MNRL,33,1037,Arts,Advocate,0,0.061196038758266555,0
+0,SBERT-mpnet-base-v2,MNRL,33,475,Arts,Business Analyst,0,0.2079287976562814,0
+0,SBERT-mpnet-base-v2,MNRL,37,998,Web Designing,Web Designing,1,0.6321620257947161,1
+0,SBERT-mpnet-base-v2,MNRL,37,525,Web Designing,Civil Engineer,0,0.2554415228019019,0
+0,SBERT-mpnet-base-v2,MNRL,37,687,Web Designing,HR,0,0.10783792808747458,0
+0,SBERT-mpnet-base-v2,MNRL,40,802,Mechanical Engineer,Mechanical Engineer,1,0.6040858534401231,1
+0,SBERT-mpnet-base-v2,MNRL,40,455,Mechanical Engineer,Advocate,0,0.23252022552415103,0
+0,SBERT-mpnet-base-v2,MNRL,40,1062,Mechanical Engineer,Database,0,0.16639611641569294,0
+0,SBERT-mpnet-base-v2,MNRL,44,803,Mechanical Engineer,Mechanical Engineer,1,0.6603968771450309,1
+0,SBERT-mpnet-base-v2,MNRL,44,739,Mechanical Engineer,Health and fitness,0,0.20424092459178483,0
+0,SBERT-mpnet-base-v2,MNRL,44,805,Mechanical Engineer,Network Security Engineer,0,0.23022806066413845,0
+0,SBERT-mpnet-base-v2,MNRL,45,924,Sales,Sales,1,0.6335075473857196,1
+0,SBERT-mpnet-base-v2,MNRL,45,557,Sales,Data Science,0,0.1709626801575249,0
+0,SBERT-mpnet-base-v2,MNRL,45,610,Sales,DotNet Developer,0,0.1654493780189612,0
+0,SBERT-mpnet-base-v2,MNRL,51,729,Health and fitness,Health and fitness,1,0.49425841473624677,1
+0,SBERT-mpnet-base-v2,MNRL,51,804,Health and fitness,Mechanical Engineer,0,0.1442693084927375,0
+0,SBERT-mpnet-base-v2,MNRL,51,453,Health and fitness,Advocate,0,0.1050143095050019,0
+0,SBERT-mpnet-base-v2,MNRL,54,736,Health and fitness,Health and fitness,1,0.40219775931224166,0
+0,SBERT-mpnet-base-v2,MNRL,54,1014,Health and fitness,ETL Developer,0,0.06704594812525669,0
+0,SBERT-mpnet-base-v2,MNRL,54,906,Health and fitness,SAP Developer,0,0.11396767548175657,0
+0,SBERT-mpnet-base-v2,MNRL,55,728,Health and fitness,Health and fitness,1,0.4637726763126146,1
+0,SBERT-mpnet-base-v2,MNRL,55,477,Health and fitness,Business Analyst,0,0.1718662647261744,0
+0,SBERT-mpnet-base-v2,MNRL,55,764,Health and fitness,Java Developer,0,0.14765946353513285,0
+0,SBERT-mpnet-base-v2,MNRL,56,516,Civil Engineer,Civil Engineer,1,0.6407944065306969,1
+0,SBERT-mpnet-base-v2,MNRL,56,897,Civil Engineer,Python Developer,0,0.18841541037749573,0
+0,SBERT-mpnet-base-v2,MNRL,56,1038,Civil Engineer,Automation Testing,0,0.3445172977743449,0
+0,SBERT-mpnet-base-v2,MNRL,60,514,Civil Engineer,Civil Engineer,1,0.6712467571756086,1
+0,SBERT-mpnet-base-v2,MNRL,60,808,Civil Engineer,Network Security Engineer,0,0.389321939310851,0
+0,SBERT-mpnet-base-v2,MNRL,60,482,Civil Engineer,Business Analyst,0,0.23659752815715698,0
+0,SBERT-mpnet-base-v2,MNRL,61,518,Civil Engineer,Civil Engineer,1,0.6869672635692606,1
+0,SBERT-mpnet-base-v2,MNRL,61,571,Civil Engineer,Database,0,0.1143434540698038,0
+0,SBERT-mpnet-base-v2,MNRL,61,599,Civil Engineer,DevOps Engineer,0,0.222360273231984,0
+0,SBERT-mpnet-base-v2,MNRL,71,1052,Java Developer,Java Developer,1,0.2719250068706977,0
+0,SBERT-mpnet-base-v2,MNRL,71,1056,Java Developer,Blockchain,0,0.18998091804440775,0
+0,SBERT-mpnet-base-v2,MNRL,71,713,Java Developer,Hadoop,0,0.2250557333007071,0
+0,SBERT-mpnet-base-v2,MNRL,73,774,Java Developer,Java Developer,1,0.539429216233409,1
+0,SBERT-mpnet-base-v2,MNRL,73,972,Java Developer,Testing,0,0.16950979264248336,0
+0,SBERT-mpnet-base-v2,MNRL,73,668,Java Developer,Electrical Engineering,0,0.18673993178834888,0
+0,SBERT-mpnet-base-v2,MNRL,80,491,Business Analyst,Business Analyst,1,0.7029681462837741,1
+0,SBERT-mpnet-base-v2,MNRL,80,1034,Business Analyst,Operations Manager,0,0.21924523003151794,0
+0,SBERT-mpnet-base-v2,MNRL,80,637,Business Analyst,ETL Developer,0,0.3395192633486311,0
+0,SBERT-mpnet-base-v2,MNRL,93,1086,Automation Testing,Automation Testing,1,0.6790216856232356,1
+0,SBERT-mpnet-base-v2,MNRL,93,564,Automation Testing,Database,0,0.322319033166847,0
+0,SBERT-mpnet-base-v2,MNRL,93,522,Automation Testing,Civil Engineer,0,0.3052975591492361,0
+0,SBERT-mpnet-base-v2,MNRL,95,645,Electrical Engineering,Electrical Engineering,1,0.6389494880840313,1
+0,SBERT-mpnet-base-v2,MNRL,95,499,Electrical Engineering,Business Analyst,0,0.13956428575188787,0
+0,SBERT-mpnet-base-v2,MNRL,95,1079,Electrical Engineering,Mechanical Engineer,0,0.22617362451547068,0
+0,SBERT-mpnet-base-v2,MNRL,96,667,Electrical Engineering,Electrical Engineering,1,0.6798111147263185,1
+0,SBERT-mpnet-base-v2,MNRL,96,706,Electrical Engineering,Hadoop,0,0.3325992530447322,0
+0,SBERT-mpnet-base-v2,MNRL,96,589,Electrical Engineering,DevOps Engineer,0,0.3975717652975997,0
+0,SBERT-mpnet-base-v2,MNRL,98,649,Electrical Engineering,Electrical Engineering,1,0.487467276864768,1
+0,SBERT-mpnet-base-v2,MNRL,98,696,Electrical Engineering,HR,0,0.296404163269204,0
+0,SBERT-mpnet-base-v2,MNRL,98,1038,Electrical Engineering,Automation Testing,0,0.46365486280805296,1
+0,SBERT-mpnet-base-v2,MNRL,100,849,Operations Manager,Operations Manager,1,0.5928127679582933,1
+0,SBERT-mpnet-base-v2,MNRL,100,1026,Operations Manager,Arts,0,0.1507167451834488,0
+0,SBERT-mpnet-base-v2,MNRL,100,908,Operations Manager,SAP Developer,0,0.31994866037657665,0
+0,SBERT-mpnet-base-v2,MNRL,106,1088,Python Developer,Python Developer,1,0.4291393194235819,0
+0,SBERT-mpnet-base-v2,MNRL,106,637,Python Developer,ETL Developer,0,0.34372002205621877,0
+0,SBERT-mpnet-base-v2,MNRL,106,714,Python Developer,Hadoop,0,0.2822175244005344,0
+0,SBERT-mpnet-base-v2,MNRL,107,899,Python Developer,Python Developer,1,0.5221968279510489,1
+0,SBERT-mpnet-base-v2,MNRL,107,568,Python Developer,Database,0,0.13048976203639806,0
+0,SBERT-mpnet-base-v2,MNRL,107,620,Python Developer,DotNet Developer,0,0.38179162067744277,0
+0,SBERT-mpnet-base-v2,MNRL,113,599,DevOps Engineer,DevOps Engineer,1,0.3825324080293212,0
+0,SBERT-mpnet-base-v2,MNRL,113,809,DevOps Engineer,Network Security Engineer,0,0.41261691979228976,0
+0,SBERT-mpnet-base-v2,MNRL,113,1017,DevOps Engineer,Blockchain,0,0.29743086954916986,0
+0,SBERT-mpnet-base-v2,MNRL,116,820,Network Security Engineer,Network Security Engineer,1,0.7307030453289378,1
+0,SBERT-mpnet-base-v2,MNRL,116,1086,Network Security Engineer,Automation Testing,0,0.31011701601272035,0
+0,SBERT-mpnet-base-v2,MNRL,116,988,Network Security Engineer,Web Designing,0,0.2087126822486311,0
+0,SBERT-mpnet-base-v2,MNRL,119,810,Network Security Engineer,Network Security Engineer,1,0.612614480985386,1
+0,SBERT-mpnet-base-v2,MNRL,119,1024,Network Security Engineer,Operations Manager,0,0.19569794434093335,0
+0,SBERT-mpnet-base-v2,MNRL,119,926,Network Security Engineer,Sales,0,0.23223902553783726,0
+0,SBERT-mpnet-base-v2,MNRL,122,871,PMO,PMO,1,0.6071291214164534,1
+0,SBERT-mpnet-base-v2,MNRL,122,820,PMO,Network Security Engineer,0,0.3045840300919757,0
+0,SBERT-mpnet-base-v2,MNRL,122,476,PMO,Business Analyst,0,0.5126347906422688,1
+0,SBERT-mpnet-base-v2,MNRL,125,569,Database,Database,1,0.5156598919624779,1
+0,SBERT-mpnet-base-v2,MNRL,125,759,Database,Java Developer,0,0.21571728792115022,0
+0,SBERT-mpnet-base-v2,MNRL,125,1038,Database,Automation Testing,0,0.3460545654690798,0
+0,SBERT-mpnet-base-v2,MNRL,126,563,Database,Database,1,0.746942826513752,1
+0,SBERT-mpnet-base-v2,MNRL,126,1083,Database,Mechanical Engineer,0,0.245161583448101,0
+0,SBERT-mpnet-base-v2,MNRL,126,484,Database,Business Analyst,0,0.38708893031797037,0
+0,SBERT-mpnet-base-v2,MNRL,129,1062,Database,Database,1,0.5833064124276498,1
+0,SBERT-mpnet-base-v2,MNRL,129,498,Database,Business Analyst,0,0.3815452319557266,0
+0,SBERT-mpnet-base-v2,MNRL,129,1017,Database,Blockchain,0,0.25708495669005826,0
+0,SBERT-mpnet-base-v2,MNRL,134,564,Database,Database,1,0.6097975080394233,1
+0,SBERT-mpnet-base-v2,MNRL,134,1115,Database,Python Developer,0,0.2759881168824419,0
+0,SBERT-mpnet-base-v2,MNRL,134,462,Database,Advocate,0,0.2270347931842454,0
+0,SBERT-mpnet-base-v2,MNRL,135,704,Hadoop,Hadoop,1,0.6159775572241795,1
+0,SBERT-mpnet-base-v2,MNRL,135,1120,Hadoop,Advocate,0,-0.028850256618272122,0
+0,SBERT-mpnet-base-v2,MNRL,135,692,Hadoop,HR,0,0.3478483273120439,0
+0,SBERT-mpnet-base-v2,MNRL,137,714,Hadoop,Hadoop,1,0.36744748679412764,0
+0,SBERT-mpnet-base-v2,MNRL,137,833,Hadoop,Network Security Engineer,0,0.24932683682699772,0
+0,SBERT-mpnet-base-v2,MNRL,137,697,Hadoop,HR,0,0.11881499612485229,0
+0,SBERT-mpnet-base-v2,MNRL,139,712,Hadoop,Hadoop,1,0.4303750764534453,0
+0,SBERT-mpnet-base-v2,MNRL,139,498,Hadoop,Business Analyst,0,0.3625520937184497,0
+0,SBERT-mpnet-base-v2,MNRL,139,1080,Hadoop,Database,0,0.37205627451356427,0
+0,SBERT-mpnet-base-v2,MNRL,141,701,Hadoop,Hadoop,1,0.6831371075346846,1
+0,SBERT-mpnet-base-v2,MNRL,141,771,Hadoop,Java Developer,0,0.3259685808394052,0
+0,SBERT-mpnet-base-v2,MNRL,141,946,Hadoop,Testing,0,0.1843375883989585,0
+0,SBERT-mpnet-base-v2,MNRL,147,632,DotNet Developer,DotNet Developer,1,0.6377704487465983,1
+0,SBERT-mpnet-base-v2,MNRL,147,1091,DotNet Developer,Sales,0,0.26820491509691796,0
+0,SBERT-mpnet-base-v2,MNRL,147,1027,DotNet Developer,Civil Engineer,0,0.22052893633130635,0
+0,SBERT-mpnet-base-v2,MNRL,148,614,DotNet Developer,DotNet Developer,1,0.47003685785860067,1
+0,SBERT-mpnet-base-v2,MNRL,148,1001,DotNet Developer,Web Designing,0,0.4695536156695706,1
+0,SBERT-mpnet-base-v2,MNRL,148,1038,DotNet Developer,Automation Testing,0,0.2037436707570272,0
+0,SBERT-mpnet-base-v2,MNRL,149,628,DotNet Developer,DotNet Developer,1,0.5012044429344219,1
+0,SBERT-mpnet-base-v2,MNRL,149,714,DotNet Developer,Hadoop,0,0.32998618313855244,0
+0,SBERT-mpnet-base-v2,MNRL,149,635,DotNet Developer,ETL Developer,0,0.3997109734572932,0
+0,SBERT-mpnet-base-v2,MNRL,150,1054,DotNet Developer,DotNet Developer,1,0.3469906082042912,0
+0,SBERT-mpnet-base-v2,MNRL,150,757,DotNet Developer,Java Developer,0,0.2944464834824097,0
+0,SBERT-mpnet-base-v2,MNRL,150,843,DotNet Developer,Operations Manager,0,0.06993773647846645,0
+0,SBERT-mpnet-base-v2,MNRL,151,633,DotNet Developer,DotNet Developer,1,0.6091323251628228,1
+0,SBERT-mpnet-base-v2,MNRL,151,1015,DotNet Developer,Business Analyst,0,0.16979558501360056,0
+0,SBERT-mpnet-base-v2,MNRL,151,995,DotNet Developer,Web Designing,0,0.41440419364629155,0
+0,SBERT-mpnet-base-v2,MNRL,152,618,DotNet Developer,DotNet Developer,1,0.5219529176674634,1
+0,SBERT-mpnet-base-v2,MNRL,152,533,DotNet Developer,Data Science,0,0.25095802336023726,0
+0,SBERT-mpnet-base-v2,MNRL,152,656,DotNet Developer,Electrical Engineering,0,0.3432569346622246,0
+0,SBERT-mpnet-base-v2,MNRL,153,633,DotNet Developer,DotNet Developer,1,0.5387745209020136,1
+0,SBERT-mpnet-base-v2,MNRL,153,1033,DotNet Developer,Arts,0,0.21531952530570186,0
+0,SBERT-mpnet-base-v2,MNRL,153,643,DotNet Developer,Electrical Engineering,0,0.35622415081895825,0
+0,SBERT-mpnet-base-v2,MNRL,157,1056,Blockchain,Blockchain,1,0.6112712383886909,1
+0,SBERT-mpnet-base-v2,MNRL,157,761,Blockchain,Java Developer,0,0.5772675637524394,1
+0,SBERT-mpnet-base-v2,MNRL,157,900,Blockchain,Python Developer,0,0.29444595014972225,0
+0,SBERT-mpnet-base-v2,MNRL,163,971,Testing,Testing,1,0.48864715238271156,1
+0,SBERT-mpnet-base-v2,MNRL,163,1038,Testing,Automation Testing,0,0.4485759190602756,1
+0,SBERT-mpnet-base-v2,MNRL,163,835,Testing,Operations Manager,0,0.18483400243735726,0
+0,SBERT-MiniLM-L6-v2,MNRL,5,540,Data Science,Data Science,1,0.2013776872120855,0
+0,SBERT-MiniLM-L6-v2,MNRL,5,1093,Data Science,Operations Manager,0,0.07437951450692844,0
+0,SBERT-MiniLM-L6-v2,MNRL,5,1086,Data Science,Automation Testing,0,0.20848682778406283,0
+0,SBERT-MiniLM-L6-v2,MNRL,7,543,Data Science,Data Science,1,0.21117772648317196,0
+0,SBERT-MiniLM-L6-v2,MNRL,7,899,Data Science,Python Developer,0,0.30509235711458177,0
+0,SBERT-MiniLM-L6-v2,MNRL,7,723,Data Science,Health and fitness,0,0.15295692974001743,0
+0,SBERT-MiniLM-L6-v2,MNRL,8,558,Data Science,Data Science,1,0.1941437372120931,0
+0,SBERT-MiniLM-L6-v2,MNRL,8,1040,Data Science,Java Developer,0,0.1297105743965318,0
+0,SBERT-MiniLM-L6-v2,MNRL,8,567,Data Science,Database,0,0.12534942920589004,0
+0,SBERT-MiniLM-L6-v2,MNRL,16,680,HR,HR,1,0.18827423506001595,0
+0,SBERT-MiniLM-L6-v2,MNRL,16,886,HR,PMO,0,0.3002424586978151,0
+0,SBERT-MiniLM-L6-v2,MNRL,16,716,HR,Health and fitness,0,0.28698305731133733,0
+0,SBERT-MiniLM-L6-v2,MNRL,19,698,HR,HR,1,0.16523476526564496,0
+0,SBERT-MiniLM-L6-v2,MNRL,19,1083,HR,Mechanical Engineer,0,0.16177016450227202,0
+0,SBERT-MiniLM-L6-v2,MNRL,19,597,HR,DevOps Engineer,0,0.31449621464030464,0
+0,SBERT-MiniLM-L6-v2,MNRL,22,451,Advocate,Advocate,1,0.38940659969676683,1
+0,SBERT-MiniLM-L6-v2,MNRL,22,585,Advocate,DevOps Engineer,0,-0.013002559056304878,0
+0,SBERT-MiniLM-L6-v2,MNRL,22,818,Advocate,Network Security Engineer,0,0.10362884410987448,0
+0,SBERT-MiniLM-L6-v2,MNRL,24,1120,Advocate,Advocate,1,0.40276523194739966,1
+0,SBERT-MiniLM-L6-v2,MNRL,24,712,Advocate,Hadoop,0,0.05892229464249024,0
+0,SBERT-MiniLM-L6-v2,MNRL,24,566,Advocate,Database,0,0.08242538000839315,0
+0,SBERT-MiniLM-L6-v2,MNRL,26,451,Advocate,Advocate,1,0.34442595730471315,0
+0,SBERT-MiniLM-L6-v2,MNRL,26,1042,Advocate,DotNet Developer,0,0.11960619415502542,0
+0,SBERT-MiniLM-L6-v2,MNRL,26,585,Advocate,DevOps Engineer,0,0.13352022308972553,0
+0,SBERT-MiniLM-L6-v2,MNRL,33,1033,Arts,Arts,1,0.38049681671039354,1
+0,SBERT-MiniLM-L6-v2,MNRL,33,1037,Arts,Advocate,0,-0.08882059615985749,0
+0,SBERT-MiniLM-L6-v2,MNRL,33,475,Arts,Business Analyst,0,0.048117580952879054,0
+0,SBERT-MiniLM-L6-v2,MNRL,37,998,Web Designing,Web Designing,1,0.49342351061403056,1
+0,SBERT-MiniLM-L6-v2,MNRL,37,525,Web Designing,Civil Engineer,0,0.039650296683770965,0
+0,SBERT-MiniLM-L6-v2,MNRL,37,687,Web Designing,HR,0,0.14249351726125306,0
+0,SBERT-MiniLM-L6-v2,MNRL,40,802,Mechanical Engineer,Mechanical Engineer,1,0.47404324063268777,1
+0,SBERT-MiniLM-L6-v2,MNRL,40,455,Mechanical Engineer,Advocate,0,0.0476372582541007,0
+0,SBERT-MiniLM-L6-v2,MNRL,40,1062,Mechanical Engineer,Database,0,-0.04397761956202007,0
+0,SBERT-MiniLM-L6-v2,MNRL,44,803,Mechanical Engineer,Mechanical Engineer,1,0.48852737611369496,1
+0,SBERT-MiniLM-L6-v2,MNRL,44,739,Mechanical Engineer,Health and fitness,0,0.1541597638131805,0
+0,SBERT-MiniLM-L6-v2,MNRL,44,805,Mechanical Engineer,Network Security Engineer,0,0.1259748918596571,0
+0,SBERT-MiniLM-L6-v2,MNRL,45,924,Sales,Sales,1,0.5595312286000738,1
+0,SBERT-MiniLM-L6-v2,MNRL,45,557,Sales,Data Science,0,0.15230508931019815,0
+0,SBERT-MiniLM-L6-v2,MNRL,45,610,Sales,DotNet Developer,0,0.06207350955102875,0
+0,SBERT-MiniLM-L6-v2,MNRL,51,729,Health and fitness,Health and fitness,1,0.4249686573956886,1
+0,SBERT-MiniLM-L6-v2,MNRL,51,804,Health and fitness,Mechanical Engineer,0,0.0921658515556837,0
+0,SBERT-MiniLM-L6-v2,MNRL,51,453,Health and fitness,Advocate,0,0.05893599943304285,0
+0,SBERT-MiniLM-L6-v2,MNRL,54,736,Health and fitness,Health and fitness,1,0.5172340095264336,1
+0,SBERT-MiniLM-L6-v2,MNRL,54,1014,Health and fitness,ETL Developer,0,-0.05359206428529468,0
+0,SBERT-MiniLM-L6-v2,MNRL,54,906,Health and fitness,SAP Developer,0,0.03861561629289909,0
+0,SBERT-MiniLM-L6-v2,MNRL,55,728,Health and fitness,Health and fitness,1,0.4936590541097144,1
+0,SBERT-MiniLM-L6-v2,MNRL,55,477,Health and fitness,Business Analyst,0,0.2440872574808886,0
+0,SBERT-MiniLM-L6-v2,MNRL,55,764,Health and fitness,Java Developer,0,0.09234446938044974,0
+0,SBERT-MiniLM-L6-v2,MNRL,56,516,Civil Engineer,Civil Engineer,1,0.4204953262615841,1
+0,SBERT-MiniLM-L6-v2,MNRL,56,897,Civil Engineer,Python Developer,0,0.07805393519992497,0
+0,SBERT-MiniLM-L6-v2,MNRL,56,1038,Civil Engineer,Automation Testing,0,0.24654305160341763,0
+0,SBERT-MiniLM-L6-v2,MNRL,60,514,Civil Engineer,Civil Engineer,1,0.39386523852699284,1
+0,SBERT-MiniLM-L6-v2,MNRL,60,808,Civil Engineer,Network Security Engineer,0,0.23803349996352724,0
+0,SBERT-MiniLM-L6-v2,MNRL,60,482,Civil Engineer,Business Analyst,0,0.27963682979303134,0
+0,SBERT-MiniLM-L6-v2,MNRL,61,518,Civil Engineer,Civil Engineer,1,0.5208715916274265,1
+0,SBERT-MiniLM-L6-v2,MNRL,61,571,Civil Engineer,Database,0,-0.017568034763952394,0
+0,SBERT-MiniLM-L6-v2,MNRL,61,599,Civil Engineer,DevOps Engineer,0,0.18545758491350997,0
+0,SBERT-MiniLM-L6-v2,MNRL,71,1052,Java Developer,Java Developer,1,0.20465911785601332,0
+0,SBERT-MiniLM-L6-v2,MNRL,71,1056,Java Developer,Blockchain,0,0.14272616384909967,0
+0,SBERT-MiniLM-L6-v2,MNRL,71,713,Java Developer,Hadoop,0,0.24858217669729185,0
+0,SBERT-MiniLM-L6-v2,MNRL,73,774,Java Developer,Java Developer,1,0.37091810064189,1
+0,SBERT-MiniLM-L6-v2,MNRL,73,972,Java Developer,Testing,0,0.16770018998950106,0
+0,SBERT-MiniLM-L6-v2,MNRL,73,668,Java Developer,Electrical Engineering,0,0.17591872374478862,0
+0,SBERT-MiniLM-L6-v2,MNRL,80,491,Business Analyst,Business Analyst,1,0.4165877113986164,1
+0,SBERT-MiniLM-L6-v2,MNRL,80,1034,Business Analyst,Operations Manager,0,0.21026021930510375,0
+0,SBERT-MiniLM-L6-v2,MNRL,80,637,Business Analyst,ETL Developer,0,0.2503565927804023,0
+0,SBERT-MiniLM-L6-v2,MNRL,93,1086,Automation Testing,Automation Testing,1,0.4330861113490464,1
+0,SBERT-MiniLM-L6-v2,MNRL,93,564,Automation Testing,Database,0,0.3596408257818994,0
+0,SBERT-MiniLM-L6-v2,MNRL,93,522,Automation Testing,Civil Engineer,0,0.1303287821509,0
+0,SBERT-MiniLM-L6-v2,MNRL,95,645,Electrical Engineering,Electrical Engineering,1,0.49305122085337194,1
+0,SBERT-MiniLM-L6-v2,MNRL,95,499,Electrical Engineering,Business Analyst,0,0.12596294525768192,0
+0,SBERT-MiniLM-L6-v2,MNRL,95,1079,Electrical Engineering,Mechanical Engineer,0,0.11478418436985027,0
+0,SBERT-MiniLM-L6-v2,MNRL,96,667,Electrical Engineering,Electrical Engineering,1,0.3134919747635524,0
+0,SBERT-MiniLM-L6-v2,MNRL,96,706,Electrical Engineering,Hadoop,0,0.15960819433009196,0
+0,SBERT-MiniLM-L6-v2,MNRL,96,589,Electrical Engineering,DevOps Engineer,0,0.15263708082656233,0
+0,SBERT-MiniLM-L6-v2,MNRL,98,649,Electrical Engineering,Electrical Engineering,1,0.2310838276642554,0
+0,SBERT-MiniLM-L6-v2,MNRL,98,696,Electrical Engineering,HR,0,0.17884273748169333,0
+0,SBERT-MiniLM-L6-v2,MNRL,98,1038,Electrical Engineering,Automation Testing,0,0.2795538321398097,0
+0,SBERT-MiniLM-L6-v2,MNRL,100,849,Operations Manager,Operations Manager,1,0.4524622065189647,1
+0,SBERT-MiniLM-L6-v2,MNRL,100,1026,Operations Manager,Arts,0,0.07722398610768051,0
+0,SBERT-MiniLM-L6-v2,MNRL,100,908,Operations Manager,SAP Developer,0,0.2768621704282165,0
+0,SBERT-MiniLM-L6-v2,MNRL,106,1088,Python Developer,Python Developer,1,0.2692461422148519,0
+0,SBERT-MiniLM-L6-v2,MNRL,106,637,Python Developer,ETL Developer,0,0.2865566087720404,0
+0,SBERT-MiniLM-L6-v2,MNRL,106,714,Python Developer,Hadoop,0,0.16491773078655778,0
+0,SBERT-MiniLM-L6-v2,MNRL,107,899,Python Developer,Python Developer,1,0.3163377575020324,0
+0,SBERT-MiniLM-L6-v2,MNRL,107,568,Python Developer,Database,0,0.036182021230374395,0
+0,SBERT-MiniLM-L6-v2,MNRL,107,620,Python Developer,DotNet Developer,0,0.22424497832608284,0
+0,SBERT-MiniLM-L6-v2,MNRL,113,599,DevOps Engineer,DevOps Engineer,1,0.24858575693310914,0
+0,SBERT-MiniLM-L6-v2,MNRL,113,809,DevOps Engineer,Network Security Engineer,0,0.3129271637430684,0
+0,SBERT-MiniLM-L6-v2,MNRL,113,1017,DevOps Engineer,Blockchain,0,0.19941562591084988,0
+0,SBERT-MiniLM-L6-v2,MNRL,116,820,Network Security Engineer,Network Security Engineer,1,0.6313372653338925,1
+0,SBERT-MiniLM-L6-v2,MNRL,116,1086,Network Security Engineer,Automation Testing,0,0.10039774189605669,0
+0,SBERT-MiniLM-L6-v2,MNRL,116,988,Network Security Engineer,Web Designing,0,0.15832825299555753,0
+0,SBERT-MiniLM-L6-v2,MNRL,119,810,Network Security Engineer,Network Security Engineer,1,0.45301359748936804,1
+0,SBERT-MiniLM-L6-v2,MNRL,119,1024,Network Security Engineer,Operations Manager,0,0.1025490837206793,0
+0,SBERT-MiniLM-L6-v2,MNRL,119,926,Network Security Engineer,Sales,0,0.18164663607063936,0
+0,SBERT-MiniLM-L6-v2,MNRL,122,871,PMO,PMO,1,0.4942024141626639,1
+0,SBERT-MiniLM-L6-v2,MNRL,122,820,PMO,Network Security Engineer,0,0.2519727116829958,0
+0,SBERT-MiniLM-L6-v2,MNRL,122,476,PMO,Business Analyst,0,0.38672399971410876,1
+0,SBERT-MiniLM-L6-v2,MNRL,125,569,Database,Database,1,0.4944141384503245,1
+0,SBERT-MiniLM-L6-v2,MNRL,125,759,Database,Java Developer,0,0.14930798470023054,0
+0,SBERT-MiniLM-L6-v2,MNRL,125,1038,Database,Automation Testing,0,0.18653789084567482,0
+0,SBERT-MiniLM-L6-v2,MNRL,126,563,Database,Database,1,0.5979685462954027,1
+0,SBERT-MiniLM-L6-v2,MNRL,126,1083,Database,Mechanical Engineer,0,0.06607475305212097,0
+0,SBERT-MiniLM-L6-v2,MNRL,126,484,Database,Business Analyst,0,0.1690606551113954,0
+0,SBERT-MiniLM-L6-v2,MNRL,129,1062,Database,Database,1,0.3797322619635259,1
+0,SBERT-MiniLM-L6-v2,MNRL,129,498,Database,Business Analyst,0,0.15714267928155334,0
+0,SBERT-MiniLM-L6-v2,MNRL,129,1017,Database,Blockchain,0,0.13682872251009126,0
+0,SBERT-MiniLM-L6-v2,MNRL,134,564,Database,Database,1,0.47210863216478527,1
+0,SBERT-MiniLM-L6-v2,MNRL,134,1115,Database,Python Developer,0,0.21650901544160017,0
+0,SBERT-MiniLM-L6-v2,MNRL,134,462,Database,Advocate,0,0.08225393271480556,0
+0,SBERT-MiniLM-L6-v2,MNRL,135,704,Hadoop,Hadoop,1,0.5372535415607743,1
+0,SBERT-MiniLM-L6-v2,MNRL,135,1120,Hadoop,Advocate,0,-0.05633416588878746,0
+0,SBERT-MiniLM-L6-v2,MNRL,135,692,Hadoop,HR,0,0.14758833867060536,0
+0,SBERT-MiniLM-L6-v2,MNRL,137,714,Hadoop,Hadoop,1,0.2860398520889343,0
+0,SBERT-MiniLM-L6-v2,MNRL,137,833,Hadoop,Network Security Engineer,0,0.11094088463383514,0
+0,SBERT-MiniLM-L6-v2,MNRL,137,697,Hadoop,HR,0,0.027840071484066933,0
+0,SBERT-MiniLM-L6-v2,MNRL,139,712,Hadoop,Hadoop,1,0.2521548252592293,0
+0,SBERT-MiniLM-L6-v2,MNRL,139,498,Hadoop,Business Analyst,0,0.23814225877281908,0
+0,SBERT-MiniLM-L6-v2,MNRL,139,1080,Hadoop,Database,0,0.36381181703086735,0
+0,SBERT-MiniLM-L6-v2,MNRL,141,701,Hadoop,Hadoop,1,0.5072001736808185,1
+0,SBERT-MiniLM-L6-v2,MNRL,141,771,Hadoop,Java Developer,0,0.28842463746459573,0
+0,SBERT-MiniLM-L6-v2,MNRL,141,946,Hadoop,Testing,0,0.11304489286803654,0
+0,SBERT-MiniLM-L6-v2,MNRL,147,632,DotNet Developer,DotNet Developer,1,0.47124873558939584,1
+0,SBERT-MiniLM-L6-v2,MNRL,147,1091,DotNet Developer,Sales,0,0.18260544010417523,0
+0,SBERT-MiniLM-L6-v2,MNRL,147,1027,DotNet Developer,Civil Engineer,0,0.07290621660375214,0
+0,SBERT-MiniLM-L6-v2,MNRL,148,614,DotNet Developer,DotNet Developer,1,0.27734478397256945,0
+0,SBERT-MiniLM-L6-v2,MNRL,148,1001,DotNet Developer,Web Designing,0,0.2828002375395552,0
+0,SBERT-MiniLM-L6-v2,MNRL,148,1038,DotNet Developer,Automation Testing,0,0.11486106676203123,0
+0,SBERT-MiniLM-L6-v2,MNRL,149,628,DotNet Developer,DotNet Developer,1,0.45370706649716097,1
+0,SBERT-MiniLM-L6-v2,MNRL,149,714,DotNet Developer,Hadoop,0,0.33981863387376743,0
+0,SBERT-MiniLM-L6-v2,MNRL,149,635,DotNet Developer,ETL Developer,0,0.2913450020744386,0
+0,SBERT-MiniLM-L6-v2,MNRL,150,1054,DotNet Developer,DotNet Developer,1,0.21177555829973263,0
+0,SBERT-MiniLM-L6-v2,MNRL,150,757,DotNet Developer,Java Developer,0,0.1725917516458553,0
+0,SBERT-MiniLM-L6-v2,MNRL,150,843,DotNet Developer,Operations Manager,0,0.15946536085724577,0
+0,SBERT-MiniLM-L6-v2,MNRL,151,633,DotNet Developer,DotNet Developer,1,0.49492676910953204,1
+0,SBERT-MiniLM-L6-v2,MNRL,151,1015,DotNet Developer,Business Analyst,0,0.17547968626660865,0
+0,SBERT-MiniLM-L6-v2,MNRL,151,995,DotNet Developer,Web Designing,0,0.3658631410449739,1
+0,SBERT-MiniLM-L6-v2,MNRL,152,618,DotNet Developer,DotNet Developer,1,0.2997367211877212,0
+0,SBERT-MiniLM-L6-v2,MNRL,152,533,DotNet Developer,Data Science,0,0.2255075838073401,0
+0,SBERT-MiniLM-L6-v2,MNRL,152,656,DotNet Developer,Electrical Engineering,0,0.2511591565062619,0
+0,SBERT-MiniLM-L6-v2,MNRL,153,633,DotNet Developer,DotNet Developer,1,0.4148890294020803,1
+0,SBERT-MiniLM-L6-v2,MNRL,153,1033,DotNet Developer,Arts,0,0.04049556828027096,0
+0,SBERT-MiniLM-L6-v2,MNRL,153,643,DotNet Developer,Electrical Engineering,0,0.2054567888869116,0
+0,SBERT-MiniLM-L6-v2,MNRL,157,1056,Blockchain,Blockchain,1,0.423207596437296,1
+0,SBERT-MiniLM-L6-v2,MNRL,157,761,Blockchain,Java Developer,0,0.4967109894323438,1
+0,SBERT-MiniLM-L6-v2,MNRL,157,900,Blockchain,Python Developer,0,0.2681571067101194,0
+0,SBERT-MiniLM-L6-v2,MNRL,163,971,Testing,Testing,1,0.23274555160516675,0
+0,SBERT-MiniLM-L6-v2,MNRL,163,1038,Testing,Automation Testing,0,0.2615844493254227,0
+0,SBERT-MiniLM-L6-v2,MNRL,163,835,Testing,Operations Manager,0,0.16619473769510917,0
+0,JobBERT-v2,MNRL,5,540,Data Science,Data Science,1,0.39159319821004357,1
+0,JobBERT-v2,MNRL,5,1093,Data Science,Operations Manager,0,0.15171070571810322,0
+0,JobBERT-v2,MNRL,5,1086,Data Science,Automation Testing,0,0.2989958177153504,0
+0,JobBERT-v2,MNRL,7,543,Data Science,Data Science,1,0.3005920026801716,0
+0,JobBERT-v2,MNRL,7,899,Data Science,Python Developer,0,0.4403762950932755,1
+0,JobBERT-v2,MNRL,7,723,Data Science,Health and fitness,0,0.14817250019499223,0
+0,JobBERT-v2,MNRL,8,558,Data Science,Data Science,1,0.47123377251892307,1
+0,JobBERT-v2,MNRL,8,1040,Data Science,Java Developer,0,0.23550266272448764,0
+0,JobBERT-v2,MNRL,8,567,Data Science,Database,0,0.24083908354071584,0
+0,JobBERT-v2,MNRL,16,680,HR,HR,1,0.3345436643876799,0
+0,JobBERT-v2,MNRL,16,886,HR,PMO,0,0.4854400663385459,1
+0,JobBERT-v2,MNRL,16,716,HR,Health and fitness,0,0.2191313932334036,0
+0,JobBERT-v2,MNRL,19,698,HR,HR,1,0.11045542732832087,0
+0,JobBERT-v2,MNRL,19,1083,HR,Mechanical Engineer,0,0.19374228245173303,0
+0,JobBERT-v2,MNRL,19,597,HR,DevOps Engineer,0,0.3333025868905855,0
+0,JobBERT-v2,MNRL,22,451,Advocate,Advocate,1,0.6505538607920939,1
+0,JobBERT-v2,MNRL,22,585,Advocate,DevOps Engineer,0,0.07722161439519877,0
+0,JobBERT-v2,MNRL,22,818,Advocate,Network Security Engineer,0,0.14819302151787522,0
+0,JobBERT-v2,MNRL,24,1120,Advocate,Advocate,1,0.5255416302877237,1
+0,JobBERT-v2,MNRL,24,712,Advocate,Hadoop,0,0.23912531566124043,0
+0,JobBERT-v2,MNRL,24,566,Advocate,Database,0,0.2987684088921403,0
+0,JobBERT-v2,MNRL,26,451,Advocate,Advocate,1,0.6128742770369525,1
+0,JobBERT-v2,MNRL,26,1042,Advocate,DotNet Developer,0,0.09330643265893417,0
+0,JobBERT-v2,MNRL,26,585,Advocate,DevOps Engineer,0,0.11639903601213446,0
+0,JobBERT-v2,MNRL,33,1033,Arts,Arts,1,0.6106189141784171,1
+0,JobBERT-v2,MNRL,33,1037,Arts,Advocate,0,0.16562549304877988,0
+0,JobBERT-v2,MNRL,33,475,Arts,Business Analyst,0,0.22714195613302,0
+0,JobBERT-v2,MNRL,37,998,Web Designing,Web Designing,1,0.6286734200048973,1
+0,JobBERT-v2,MNRL,37,525,Web Designing,Civil Engineer,0,0.23109630252007438,0
+0,JobBERT-v2,MNRL,37,687,Web Designing,HR,0,0.15564843417671506,0
+0,JobBERT-v2,MNRL,40,802,Mechanical Engineer,Mechanical Engineer,1,0.5859241401269317,1
+0,JobBERT-v2,MNRL,40,455,Mechanical Engineer,Advocate,0,0.14689346099031683,0
+0,JobBERT-v2,MNRL,40,1062,Mechanical Engineer,Database,0,0.16393060390644754,0
+0,JobBERT-v2,MNRL,44,803,Mechanical Engineer,Mechanical Engineer,1,0.6947019379236068,1
+0,JobBERT-v2,MNRL,44,739,Mechanical Engineer,Health and fitness,0,0.19568406080539433,0
+0,JobBERT-v2,MNRL,44,805,Mechanical Engineer,Network Security Engineer,0,0.23409628476749883,0
+0,JobBERT-v2,MNRL,45,924,Sales,Sales,1,0.5088975148142406,1
+0,JobBERT-v2,MNRL,45,557,Sales,Data Science,0,0.2095277373414694,0
+0,JobBERT-v2,MNRL,45,610,Sales,DotNet Developer,0,0.08569052457487088,0
+0,JobBERT-v2,MNRL,51,729,Health and fitness,Health and fitness,1,0.6092156374570319,1
+0,JobBERT-v2,MNRL,51,804,Health and fitness,Mechanical Engineer,0,0.19212995057811824,0
+0,JobBERT-v2,MNRL,51,453,Health and fitness,Advocate,0,0.1778536383908535,0
+0,JobBERT-v2,MNRL,54,736,Health and fitness,Health and fitness,1,0.40893798567360384,1
+0,JobBERT-v2,MNRL,54,1014,Health and fitness,ETL Developer,0,0.03976776538179664,0
+0,JobBERT-v2,MNRL,54,906,Health and fitness,SAP Developer,0,0.14193343235676703,0
+0,JobBERT-v2,MNRL,55,728,Health and fitness,Health and fitness,1,0.467400133219817,1
+0,JobBERT-v2,MNRL,55,477,Health and fitness,Business Analyst,0,0.15528970433014294,0
+0,JobBERT-v2,MNRL,55,764,Health and fitness,Java Developer,0,0.04963911347420259,0
+0,JobBERT-v2,MNRL,56,516,Civil Engineer,Civil Engineer,1,0.5016901991870081,1
+0,JobBERT-v2,MNRL,56,897,Civil Engineer,Python Developer,0,0.17418110487988367,0
+0,JobBERT-v2,MNRL,56,1038,Civil Engineer,Automation Testing,0,0.25877603313440356,0
+0,JobBERT-v2,MNRL,60,514,Civil Engineer,Civil Engineer,1,0.6207613532497216,1
+0,JobBERT-v2,MNRL,60,808,Civil Engineer,Network Security Engineer,0,0.28469594480042243,0
+0,JobBERT-v2,MNRL,60,482,Civil Engineer,Business Analyst,0,0.13996793661014206,0
+0,JobBERT-v2,MNRL,61,518,Civil Engineer,Civil Engineer,1,0.7756351778673222,1
+0,JobBERT-v2,MNRL,61,571,Civil Engineer,Database,0,0.11073429890249085,0
+0,JobBERT-v2,MNRL,61,599,Civil Engineer,DevOps Engineer,0,0.08518021022988173,0
+0,JobBERT-v2,MNRL,71,1052,Java Developer,Java Developer,1,0.44795566657444696,1
+0,JobBERT-v2,MNRL,71,1056,Java Developer,Blockchain,0,0.2409309489386783,0
+0,JobBERT-v2,MNRL,71,713,Java Developer,Hadoop,0,0.26066581190390553,0
+0,JobBERT-v2,MNRL,73,774,Java Developer,Java Developer,1,0.615129133425402,1
+0,JobBERT-v2,MNRL,73,972,Java Developer,Testing,0,0.13841923030744077,0
+0,JobBERT-v2,MNRL,73,668,Java Developer,Electrical Engineering,0,0.12117388724479292,0
+0,JobBERT-v2,MNRL,80,491,Business Analyst,Business Analyst,1,0.5154906326748556,1
+0,JobBERT-v2,MNRL,80,1034,Business Analyst,Operations Manager,0,0.2426205295216347,0
+0,JobBERT-v2,MNRL,80,637,Business Analyst,ETL Developer,0,0.41873751948635424,1
+0,JobBERT-v2,MNRL,93,1086,Automation Testing,Automation Testing,1,0.7383885873540331,1
+0,JobBERT-v2,MNRL,93,564,Automation Testing,Database,0,0.28120957252187295,0
+0,JobBERT-v2,MNRL,93,522,Automation Testing,Civil Engineer,0,0.2181707795039094,0
+0,JobBERT-v2,MNRL,95,645,Electrical Engineering,Electrical Engineering,1,0.6159293221772452,1
+0,JobBERT-v2,MNRL,95,499,Electrical Engineering,Business Analyst,0,0.18587945382082693,0
+0,JobBERT-v2,MNRL,95,1079,Electrical Engineering,Mechanical Engineer,0,0.36604399891134426,1
+0,JobBERT-v2,MNRL,96,667,Electrical Engineering,Electrical Engineering,1,0.632701162673743,1
+0,JobBERT-v2,MNRL,96,706,Electrical Engineering,Hadoop,0,0.22982638223324137,0
+0,JobBERT-v2,MNRL,96,589,Electrical Engineering,DevOps Engineer,0,0.359080061096664,0
+0,JobBERT-v2,MNRL,98,649,Electrical Engineering,Electrical Engineering,1,0.5182842344337789,1
+0,JobBERT-v2,MNRL,98,696,Electrical Engineering,HR,0,0.20362737692425661,0
+0,JobBERT-v2,MNRL,98,1038,Electrical Engineering,Automation Testing,0,0.405841483769575,1
+0,JobBERT-v2,MNRL,100,849,Operations Manager,Operations Manager,1,0.5585801632072736,1
+0,JobBERT-v2,MNRL,100,1026,Operations Manager,Arts,0,0.09943000700738197,0
+0,JobBERT-v2,MNRL,100,908,Operations Manager,SAP Developer,0,0.15162073953554464,0
+0,JobBERT-v2,MNRL,106,1088,Python Developer,Python Developer,1,0.3636472263201935,1
+0,JobBERT-v2,MNRL,106,637,Python Developer,ETL Developer,0,0.32943851305962774,0
+0,JobBERT-v2,MNRL,106,714,Python Developer,Hadoop,0,0.33693328816649976,0
+0,JobBERT-v2,MNRL,107,899,Python Developer,Python Developer,1,0.5693257916676682,1
+0,JobBERT-v2,MNRL,107,568,Python Developer,Database,0,0.14097349109752222,0
+0,JobBERT-v2,MNRL,107,620,Python Developer,DotNet Developer,0,0.41994761607375125,1
+0,JobBERT-v2,MNRL,113,599,DevOps Engineer,DevOps Engineer,1,0.3927745699358792,1
+0,JobBERT-v2,MNRL,113,809,DevOps Engineer,Network Security Engineer,0,0.3286822295936185,0
+0,JobBERT-v2,MNRL,113,1017,DevOps Engineer,Blockchain,0,0.23633659162071052,0
+0,JobBERT-v2,MNRL,116,820,Network Security Engineer,Network Security Engineer,1,0.8715817990592862,1
+0,JobBERT-v2,MNRL,116,1086,Network Security Engineer,Automation Testing,0,0.35165906733156815,0
+0,JobBERT-v2,MNRL,116,988,Network Security Engineer,Web Designing,0,0.15449479117609813,0
+0,JobBERT-v2,MNRL,119,810,Network Security Engineer,Network Security Engineer,1,0.7380950349291607,1
+0,JobBERT-v2,MNRL,119,1024,Network Security Engineer,Operations Manager,0,0.08324762063209658,0
+0,JobBERT-v2,MNRL,119,926,Network Security Engineer,Sales,0,0.16893048633644933,0
+0,JobBERT-v2,MNRL,122,871,PMO,PMO,1,0.49852691720633246,1
+0,JobBERT-v2,MNRL,122,820,PMO,Network Security Engineer,0,0.24824781842298035,0
+0,JobBERT-v2,MNRL,122,476,PMO,Business Analyst,0,0.38630687955642307,1
+0,JobBERT-v2,MNRL,125,569,Database,Database,1,0.49532392486651067,1
+0,JobBERT-v2,MNRL,125,759,Database,Java Developer,0,0.20782380053137545,0
+0,JobBERT-v2,MNRL,125,1038,Database,Automation Testing,0,0.25691693683267813,0
+0,JobBERT-v2,MNRL,126,563,Database,Database,1,0.8254540749338735,1
+0,JobBERT-v2,MNRL,126,1083,Database,Mechanical Engineer,0,0.08834718614418283,0
+0,JobBERT-v2,MNRL,126,484,Database,Business Analyst,0,0.36064973848079923,0
+0,JobBERT-v2,MNRL,129,1062,Database,Database,1,0.6437929504452911,1
+0,JobBERT-v2,MNRL,129,498,Database,Business Analyst,0,0.3676716914861782,1
+0,JobBERT-v2,MNRL,129,1017,Database,Blockchain,0,0.22231140916413356,0
+0,JobBERT-v2,MNRL,134,564,Database,Database,1,0.6453535856782524,1
+0,JobBERT-v2,MNRL,134,1115,Database,Python Developer,0,0.19387408261457484,0
+0,JobBERT-v2,MNRL,134,462,Database,Advocate,0,0.20944065179687085,0
+0,JobBERT-v2,MNRL,135,704,Hadoop,Hadoop,1,0.6763694074391332,1
+0,JobBERT-v2,MNRL,135,1120,Hadoop,Advocate,0,0.1764419362040629,0
+0,JobBERT-v2,MNRL,135,692,Hadoop,HR,0,0.20854500621977895,0
+0,JobBERT-v2,MNRL,137,714,Hadoop,Hadoop,1,0.3364458372825039,0
+0,JobBERT-v2,MNRL,137,833,Hadoop,Network Security Engineer,0,0.2523565091955334,0
+0,JobBERT-v2,MNRL,137,697,Hadoop,HR,0,0.13258307717730514,0
+0,JobBERT-v2,MNRL,139,712,Hadoop,Hadoop,1,0.6022882423388446,1
+0,JobBERT-v2,MNRL,139,498,Hadoop,Business Analyst,0,0.4846605362717057,1
+0,JobBERT-v2,MNRL,139,1080,Hadoop,Database,0,0.3842477983567039,1
+0,JobBERT-v2,MNRL,141,701,Hadoop,Hadoop,1,0.6743306952635082,1
+0,JobBERT-v2,MNRL,141,771,Hadoop,Java Developer,0,0.34141010088276424,0
+0,JobBERT-v2,MNRL,141,946,Hadoop,Testing,0,0.20450521837184452,0
+0,JobBERT-v2,MNRL,147,632,DotNet Developer,DotNet Developer,1,0.8334529899538,1
+0,JobBERT-v2,MNRL,147,1091,DotNet Developer,Sales,0,0.26514833367748075,0
+0,JobBERT-v2,MNRL,147,1027,DotNet Developer,Civil Engineer,0,0.15705626307590548,0
+0,JobBERT-v2,MNRL,148,614,DotNet Developer,DotNet Developer,1,0.6522971916424952,1
+0,JobBERT-v2,MNRL,148,1001,DotNet Developer,Web Designing,0,0.4995458403799585,1
+0,JobBERT-v2,MNRL,148,1038,DotNet Developer,Automation Testing,0,0.3703147921416101,1
+0,JobBERT-v2,MNRL,149,628,DotNet Developer,DotNet Developer,1,0.7248172672789231,1
+0,JobBERT-v2,MNRL,149,714,DotNet Developer,Hadoop,0,0.22814381950587131,0
+0,JobBERT-v2,MNRL,149,635,DotNet Developer,ETL Developer,0,0.38460231581517035,1
+0,JobBERT-v2,MNRL,150,1054,DotNet Developer,DotNet Developer,1,0.35181873443833583,0
+0,JobBERT-v2,MNRL,150,757,DotNet Developer,Java Developer,0,0.22938993329699678,0
+0,JobBERT-v2,MNRL,150,843,DotNet Developer,Operations Manager,0,0.07614308651713825,0
+0,JobBERT-v2,MNRL,151,633,DotNet Developer,DotNet Developer,1,0.839580933573504,1
+0,JobBERT-v2,MNRL,151,1015,DotNet Developer,Business Analyst,0,0.22518869747382275,0
+0,JobBERT-v2,MNRL,151,995,DotNet Developer,Web Designing,0,0.4536615406970959,1
+0,JobBERT-v2,MNRL,152,618,DotNet Developer,DotNet Developer,1,0.6740274040369828,1
+0,JobBERT-v2,MNRL,152,533,DotNet Developer,Data Science,0,0.3029092956638148,0
+0,JobBERT-v2,MNRL,152,656,DotNet Developer,Electrical Engineering,0,0.30358574680452605,0
+0,JobBERT-v2,MNRL,153,633,DotNet Developer,DotNet Developer,1,0.7800102880871389,1
+0,JobBERT-v2,MNRL,153,1033,DotNet Developer,Arts,0,0.186971386860733,0
+0,JobBERT-v2,MNRL,153,643,DotNet Developer,Electrical Engineering,0,0.3347580561662548,0
+0,JobBERT-v2,MNRL,157,1056,Blockchain,Blockchain,1,0.7042943157966685,1
+0,JobBERT-v2,MNRL,157,761,Blockchain,Java Developer,0,0.5587202598803701,1
+0,JobBERT-v2,MNRL,157,900,Blockchain,Python Developer,0,0.4147144017715181,1
+0,JobBERT-v2,MNRL,163,971,Testing,Testing,1,0.5093481269072713,1
+0,JobBERT-v2,MNRL,163,1038,Testing,Automation Testing,0,0.44252757834469775,1
+0,JobBERT-v2,MNRL,163,835,Testing,Operations Manager,0,0.16856515989003876,0
+1,SBERT-mpnet-base-v2,MNRL,5,538,Data Science,Data Science,1,0.6270859293753753,1
+1,SBERT-mpnet-base-v2,MNRL,5,706,Data Science,Hadoop,0,0.5190671423022193,1
+1,SBERT-mpnet-base-v2,MNRL,5,1052,Data Science,Java Developer,0,0.17495967610338695,0
+1,SBERT-mpnet-base-v2,MNRL,11,694,HR,HR,1,0.5460740660994469,1
+1,SBERT-mpnet-base-v2,MNRL,11,566,HR,Database,0,0.15462560031639444,0
+1,SBERT-mpnet-base-v2,MNRL,11,624,HR,DotNet Developer,0,0.11164547228370078,0
+1,SBERT-mpnet-base-v2,MNRL,12,695,HR,HR,1,0.5461954320389806,1
+1,SBERT-mpnet-base-v2,MNRL,12,895,HR,Python Developer,0,-0.029288866582853228,0
+1,SBERT-mpnet-base-v2,MNRL,12,1056,HR,Blockchain,0,0.09910964728318933,0
+1,SBERT-mpnet-base-v2,MNRL,14,689,HR,HR,1,0.531229020985385,1
+1,SBERT-mpnet-base-v2,MNRL,14,491,HR,Business Analyst,0,0.3518918750701536,1
+1,SBERT-mpnet-base-v2,MNRL,14,788,HR,Mechanical Engineer,0,0.20892458610947567,0
+1,SBERT-mpnet-base-v2,MNRL,16,672,HR,HR,1,0.3903596600242801,1
+1,SBERT-mpnet-base-v2,MNRL,16,588,HR,DevOps Engineer,0,0.14806606563437397,0
+1,SBERT-mpnet-base-v2,MNRL,16,1067,HR,Advocate,0,0.04721088846115177,0
+1,SBERT-mpnet-base-v2,MNRL,19,674,HR,HR,1,0.09443202660332697,0
+1,SBERT-mpnet-base-v2,MNRL,19,836,HR,Operations Manager,0,0.08018707010591676,0
+1,SBERT-mpnet-base-v2,MNRL,19,1009,HR,ETL Developer,0,0.33289392932652795,0
+1,SBERT-mpnet-base-v2,MNRL,29,461,Advocate,Advocate,1,0.5511550863282693,1
+1,SBERT-mpnet-base-v2,MNRL,29,537,Advocate,Data Science,0,0.19936322745271085,0
+1,SBERT-mpnet-base-v2,MNRL,29,761,Advocate,Java Developer,0,0.10276197523055206,0
+1,SBERT-mpnet-base-v2,MNRL,31,1043,Arts,Arts,1,0.5238375780700313,1
+1,SBERT-mpnet-base-v2,MNRL,31,902,Arts,SAP Developer,0,0.054320579264017496,0
+1,SBERT-mpnet-base-v2,MNRL,31,684,Arts,HR,0,0.19522147517636454,0
+1,SBERT-mpnet-base-v2,MNRL,33,1029,Arts,Arts,1,0.3947022455234177,1
+1,SBERT-mpnet-base-v2,MNRL,33,608,Arts,DotNet Developer,0,0.0722059974375313,0
+1,SBERT-mpnet-base-v2,MNRL,33,445,Arts,Advocate,0,0.26047957061349875,0
+1,SBERT-mpnet-base-v2,MNRL,35,1098,Arts,Arts,1,0.48356052926018733,1
+1,SBERT-mpnet-base-v2,MNRL,35,646,Arts,Electrical Engineering,0,0.2393072665980997,0
+1,SBERT-mpnet-base-v2,MNRL,35,1088,Arts,Python Developer,0,0.07799499316762212,0
+1,SBERT-mpnet-base-v2,MNRL,39,983,Web Designing,Web Designing,1,0.4058387417469883,1
+1,SBERT-mpnet-base-v2,MNRL,39,818,Web Designing,Network Security Engineer,0,0.2641472910813129,0
+1,SBERT-mpnet-base-v2,MNRL,39,942,Web Designing,Sales,0,0.1515456774374578,0
+1,SBERT-mpnet-base-v2,MNRL,40,787,Mechanical Engineer,Mechanical Engineer,1,0.4483142332028871,1
+1,SBERT-mpnet-base-v2,MNRL,40,1017,Mechanical Engineer,Blockchain,0,0.14768696777261697,0
+1,SBERT-mpnet-base-v2,MNRL,40,1076,Mechanical Engineer,Sales,0,0.34634108420464393,0
+1,SBERT-mpnet-base-v2,MNRL,42,794,Mechanical Engineer,Mechanical Engineer,1,0.44221142402255287,1
+1,SBERT-mpnet-base-v2,MNRL,42,823,Mechanical Engineer,Network Security Engineer,0,0.10370507958159754,0
+1,SBERT-mpnet-base-v2,MNRL,42,1017,Mechanical Engineer,Blockchain,0,0.11226981254229988,0
+1,SBERT-mpnet-base-v2,MNRL,44,777,Mechanical Engineer,Mechanical Engineer,1,0.5398860884135018,1
+1,SBERT-mpnet-base-v2,MNRL,44,540,Mechanical Engineer,Data Science,0,0.058382704219699176,0
+1,SBERT-mpnet-base-v2,MNRL,44,637,Mechanical Engineer,ETL Developer,0,0.16687177403158218,0
+1,SBERT-mpnet-base-v2,MNRL,47,936,Sales,Sales,1,0.4801656879462402,1
+1,SBERT-mpnet-base-v2,MNRL,47,981,Sales,Web Designing,0,0.12500271366163745,0
+1,SBERT-mpnet-base-v2,MNRL,47,1096,Sales,PMO,0,0.2984619606816903,0
+1,SBERT-mpnet-base-v2,MNRL,51,737,Health and fitness,Health and fitness,1,0.5418885220010068,1
+1,SBERT-mpnet-base-v2,MNRL,51,652,Health and fitness,Electrical Engineering,0,0.17178001791245878,0
+1,SBERT-mpnet-base-v2,MNRL,51,537,Health and fitness,Data Science,0,0.15097588875487827,0
+1,SBERT-mpnet-base-v2,MNRL,53,730,Health and fitness,Health and fitness,1,0.5696852193518833,1
+1,SBERT-mpnet-base-v2,MNRL,53,926,Health and fitness,Sales,0,0.33029315641971924,0
+1,SBERT-mpnet-base-v2,MNRL,53,703,Health and fitness,Hadoop,0,0.03835738051321749,0
+1,SBERT-mpnet-base-v2,MNRL,54,716,Health and fitness,Health and fitness,1,0.5196023181979825,1
+1,SBERT-mpnet-base-v2,MNRL,54,1017,Health and fitness,Blockchain,0,0.018925637877371233,0
+1,SBERT-mpnet-base-v2,MNRL,54,449,Health and fitness,Advocate,0,0.20905307079352553,0
+1,SBERT-mpnet-base-v2,MNRL,58,1006,Civil Engineer,Civil Engineer,1,0.7658902239469161,1
+1,SBERT-mpnet-base-v2,MNRL,58,587,Civil Engineer,DevOps Engineer,0,0.3079526434865089,0
+1,SBERT-mpnet-base-v2,MNRL,58,1035,Civil Engineer,Mechanical Engineer,0,0.3460450416006343,0
+1,SBERT-mpnet-base-v2,MNRL,59,519,Civil Engineer,Civil Engineer,1,0.6281644328343556,1
+1,SBERT-mpnet-base-v2,MNRL,59,1033,Civil Engineer,Arts,0,0.2792869540776766,0
+1,SBERT-mpnet-base-v2,MNRL,59,790,Civil Engineer,Mechanical Engineer,0,0.4735811534975321,1
+1,SBERT-mpnet-base-v2,MNRL,66,769,Java Developer,Java Developer,1,0.41209092741965025,1
+1,SBERT-mpnet-base-v2,MNRL,66,1106,Java Developer,Health and fitness,0,0.2674487809428312,0
+1,SBERT-mpnet-base-v2,MNRL,66,457,Java Developer,Advocate,0,0.09921540037030487,0
+1,SBERT-mpnet-base-v2,MNRL,69,760,Java Developer,Java Developer,1,0.44623807530081466,1
+1,SBERT-mpnet-base-v2,MNRL,69,1017,Java Developer,Blockchain,0,0.3365053512720204,0
+1,SBERT-mpnet-base-v2,MNRL,69,543,Java Developer,Data Science,0,0.08080452615658264,0
+1,SBERT-mpnet-base-v2,MNRL,75,483,Business Analyst,Business Analyst,1,0.49002135448531253,1
+1,SBERT-mpnet-base-v2,MNRL,75,959,Business Analyst,Testing,0,0.25170305503182794,0
+1,SBERT-mpnet-base-v2,MNRL,75,637,Business Analyst,ETL Developer,0,0.39418098812767655,1
+1,SBERT-mpnet-base-v2,MNRL,78,474,Business Analyst,Business Analyst,1,0.5804190038453187,1
+1,SBERT-mpnet-base-v2,MNRL,78,1086,Business Analyst,Automation Testing,0,0.4978116497633637,1
+1,SBERT-mpnet-base-v2,MNRL,78,654,Business Analyst,Electrical Engineering,0,0.327860366840282,0
+1,SBERT-mpnet-base-v2,MNRL,84,911,SAP Developer,SAP Developer,1,0.4923697614605809,1
+1,SBERT-mpnet-base-v2,MNRL,84,759,SAP Developer,Java Developer,0,0.27035567761491036,0
+1,SBERT-mpnet-base-v2,MNRL,84,1016,SAP Developer,Arts,0,0.1777928825468497,0
+1,SBERT-mpnet-base-v2,MNRL,85,907,SAP Developer,SAP Developer,1,0.611820947576273,1
+1,SBERT-mpnet-base-v2,MNRL,85,1005,SAP Developer,Testing,0,0.24845290004302245,0
+1,SBERT-mpnet-base-v2,MNRL,85,1108,SAP Developer,HR,0,0.2434038352267758,0
+1,SBERT-mpnet-base-v2,MNRL,88,1038,Automation Testing,Automation Testing,1,0.6655786061026316,1
+1,SBERT-mpnet-base-v2,MNRL,88,824,Automation Testing,Network Security Engineer,0,0.29951013643252694,0
+1,SBERT-mpnet-base-v2,MNRL,88,1114,Automation Testing,Java Developer,0,0.2725430437259314,0
+1,SBERT-mpnet-base-v2,MNRL,89,1038,Automation Testing,Automation Testing,1,0.6309951773068738,1
+1,SBERT-mpnet-base-v2,MNRL,89,745,Automation Testing,Java Developer,0,0.31130253172627903,0
+1,SBERT-mpnet-base-v2,MNRL,89,797,Automation Testing,Mechanical Engineer,0,0.3302155539849036,0
+1,SBERT-mpnet-base-v2,MNRL,92,1086,Automation Testing,Automation Testing,1,0.525167082125177,1
+1,SBERT-mpnet-base-v2,MNRL,92,646,Automation Testing,Electrical Engineering,0,0.20306179376793937,0
+1,SBERT-mpnet-base-v2,MNRL,92,1109,Automation Testing,Arts,0,0.15534143154093416,0
+1,SBERT-mpnet-base-v2,MNRL,94,645,Electrical Engineering,Electrical Engineering,1,0.6389321423588742,1
+1,SBERT-mpnet-base-v2,MNRL,94,1080,Electrical Engineering,Database,0,0.1649291743419098,0
+1,SBERT-mpnet-base-v2,MNRL,94,748,Electrical Engineering,Java Developer,0,0.2014089762818,0
+1,SBERT-mpnet-base-v2,MNRL,95,650,Electrical Engineering,Electrical Engineering,1,0.5488241492596255,1
+1,SBERT-mpnet-base-v2,MNRL,95,909,Electrical Engineering,SAP Developer,0,0.19286817019139824,0
+1,SBERT-mpnet-base-v2,MNRL,95,491,Electrical Engineering,Business Analyst,0,0.1862803433760549,0
+1,SBERT-mpnet-base-v2,MNRL,99,855,Operations Manager,Operations Manager,1,0.6047002858715862,1
+1,SBERT-mpnet-base-v2,MNRL,99,1056,Operations Manager,Blockchain,0,0.22498938488426254,0
+1,SBERT-mpnet-base-v2,MNRL,99,444,Operations Manager,Advocate,0,0.4689002291368799,1
+1,SBERT-mpnet-base-v2,MNRL,102,851,Operations Manager,Operations Manager,1,0.27777925568101525,0
+1,SBERT-mpnet-base-v2,MNRL,102,799,Operations Manager,Mechanical Engineer,0,0.37752324280129496,1
+1,SBERT-mpnet-base-v2,MNRL,102,871,Operations Manager,PMO,0,0.5061830432818651,1
+1,SBERT-mpnet-base-v2,MNRL,103,899,Python Developer,Python Developer,1,0.4348620448690772,1
+1,SBERT-mpnet-base-v2,MNRL,103,711,Python Developer,Hadoop,0,0.312417304418575,0
+1,SBERT-mpnet-base-v2,MNRL,103,768,Python Developer,Java Developer,0,0.4240661085051566,1
+1,SBERT-mpnet-base-v2,MNRL,105,900,Python Developer,Python Developer,1,0.5929591590776413,1
+1,SBERT-mpnet-base-v2,MNRL,105,622,Python Developer,DotNet Developer,0,0.25305834294169977,0
+1,SBERT-mpnet-base-v2,MNRL,105,534,Python Developer,Data Science,0,0.17503686458241224,0
+1,SBERT-mpnet-base-v2,MNRL,107,900,Python Developer,Python Developer,1,0.3785023863798751,1
+1,SBERT-mpnet-base-v2,MNRL,107,584,Python Developer,DevOps Engineer,0,0.4246937048163122,1
+1,SBERT-mpnet-base-v2,MNRL,107,621,Python Developer,DotNet Developer,0,0.283534720960508,0
+1,SBERT-mpnet-base-v2,MNRL,110,592,DevOps Engineer,DevOps Engineer,1,0.4397260238464533,1
+1,SBERT-mpnet-base-v2,MNRL,110,762,DevOps Engineer,Java Developer,0,0.4901358185328944,1
+1,SBERT-mpnet-base-v2,MNRL,110,906,DevOps Engineer,SAP Developer,0,0.2687896194235222,0
+1,SBERT-mpnet-base-v2,MNRL,114,592,DevOps Engineer,DevOps Engineer,1,0.3433209978079915,0
+1,SBERT-mpnet-base-v2,MNRL,114,446,DevOps Engineer,Advocate,0,0.07820764200637317,0
+1,SBERT-mpnet-base-v2,MNRL,114,865,DevOps Engineer,PMO,0,0.44083385503101824,1
+1,SBERT-mpnet-base-v2,MNRL,117,818,Network Security Engineer,Network Security Engineer,1,0.48247928493144715,1
+1,SBERT-mpnet-base-v2,MNRL,117,1115,Network Security Engineer,Python Developer,0,0.20722525162244035,0
+1,SBERT-mpnet-base-v2,MNRL,117,734,Network Security Engineer,Health and fitness,0,0.1362053019932909,0
+1,SBERT-mpnet-base-v2,MNRL,120,1050,Network Security Engineer,Network Security Engineer,1,0.3873062529073311,1
+1,SBERT-mpnet-base-v2,MNRL,120,902,Network Security Engineer,SAP Developer,0,0.21266320905349628,0
+1,SBERT-mpnet-base-v2,MNRL,120,1056,Network Security Engineer,Blockchain,0,0.21815998153621108,0
+1,SBERT-mpnet-base-v2,MNRL,123,1096,PMO,PMO,1,0.4468433365396861,1
+1,SBERT-mpnet-base-v2,MNRL,123,494,PMO,Business Analyst,0,0.5057275365549474,1
+1,SBERT-mpnet-base-v2,MNRL,123,637,PMO,ETL Developer,0,0.3550519444242599,1
+1,SBERT-mpnet-base-v2,MNRL,125,562,Database,Database,1,0.4819648821350745,1
+1,SBERT-mpnet-base-v2,MNRL,125,546,Database,Data Science,0,0.46246823192279496,1
+1,SBERT-mpnet-base-v2,MNRL,125,728,Database,Health and fitness,0,0.13710782208418887,0
+1,SBERT-mpnet-base-v2,MNRL,130,572,Database,Database,1,0.44525725008300754,1
+1,SBERT-mpnet-base-v2,MNRL,130,640,Database,ETL Developer,0,0.3542436262316828,1
+1,SBERT-mpnet-base-v2,MNRL,130,898,Database,Python Developer,0,0.12386804726358215,0
+1,SBERT-mpnet-base-v2,MNRL,138,712,Hadoop,Hadoop,1,0.5449758210045632,1
+1,SBERT-mpnet-base-v2,MNRL,138,1017,Hadoop,Blockchain,0,0.34985626567057027,1
+1,SBERT-mpnet-base-v2,MNRL,138,501,Hadoop,Civil Engineer,0,0.18660671142865878,0
+1,SBERT-mpnet-base-v2,MNRL,145,639,ETL Developer,ETL Developer,1,0.6377246869383576,1
+1,SBERT-mpnet-base-v2,MNRL,145,1086,ETL Developer,Automation Testing,0,0.23937784649365207,0
+1,SBERT-mpnet-base-v2,MNRL,145,961,ETL Developer,Testing,0,0.21746088295645793,0
+1,SBERT-mpnet-base-v2,MNRL,147,604,DotNet Developer,DotNet Developer,1,0.47964121063542814,1
+1,SBERT-mpnet-base-v2,MNRL,147,691,DotNet Developer,HR,0,0.17051321546126902,0
+1,SBERT-mpnet-base-v2,MNRL,147,952,DotNet Developer,Testing,0,0.25375200748579385,0
+1,SBERT-mpnet-base-v2,MNRL,149,623,DotNet Developer,DotNet Developer,1,0.43654612036565177,1
+1,SBERT-mpnet-base-v2,MNRL,149,488,DotNet Developer,Business Analyst,0,0.21039990318493093,0
+1,SBERT-mpnet-base-v2,MNRL,149,1057,DotNet Developer,Arts,0,0.25423603625312435,0
+1,SBERT-mpnet-base-v2,MNRL,150,618,DotNet Developer,DotNet Developer,1,0.37378101253223056,1
+1,SBERT-mpnet-base-v2,MNRL,150,961,DotNet Developer,Testing,0,0.3014624328002533,0
+1,SBERT-mpnet-base-v2,MNRL,150,770,DotNet Developer,Java Developer,0,0.33306831336477083,0
+1,SBERT-mpnet-base-v2,MNRL,152,605,DotNet Developer,DotNet Developer,1,0.49874442812030495,1
+1,SBERT-mpnet-base-v2,MNRL,152,731,DotNet Developer,Health and fitness,0,0.21650163176453943,0
+1,SBERT-mpnet-base-v2,MNRL,152,1038,DotNet Developer,Automation Testing,0,0.33571753990447534,0
+1,SBERT-mpnet-base-v2,MNRL,163,945,Testing,Testing,1,0.5556820035458989,1
+1,SBERT-mpnet-base-v2,MNRL,163,978,Testing,Web Designing,0,0.17336667252524812,0
+1,SBERT-mpnet-base-v2,MNRL,163,639,Testing,ETL Developer,0,0.14787551912223287,0
+1,SBERT-MiniLM-L6-v2,MNRL,5,538,Data Science,Data Science,1,0.4036483899727813,1
+1,SBERT-MiniLM-L6-v2,MNRL,5,706,Data Science,Hadoop,0,0.36578372119334057,1
+1,SBERT-MiniLM-L6-v2,MNRL,5,1052,Data Science,Java Developer,0,0.057898663722719214,0
+1,SBERT-MiniLM-L6-v2,MNRL,11,694,HR,HR,1,0.5126515858414563,1
+1,SBERT-MiniLM-L6-v2,MNRL,11,566,HR,Database,0,0.118231175184076,0
+1,SBERT-MiniLM-L6-v2,MNRL,11,624,HR,DotNet Developer,0,0.10149100587493985,0
+1,SBERT-MiniLM-L6-v2,MNRL,12,695,HR,HR,1,0.4110015568476234,1
+1,SBERT-MiniLM-L6-v2,MNRL,12,895,HR,Python Developer,0,0.046696101387233936,0
+1,SBERT-MiniLM-L6-v2,MNRL,12,1056,HR,Blockchain,0,0.07308706709269272,0
+1,SBERT-MiniLM-L6-v2,MNRL,14,689,HR,HR,1,0.3231140024790186,0
+1,SBERT-MiniLM-L6-v2,MNRL,14,491,HR,Business Analyst,0,0.1681613116333565,0
+1,SBERT-MiniLM-L6-v2,MNRL,14,788,HR,Mechanical Engineer,0,0.19544617345915113,0
+1,SBERT-MiniLM-L6-v2,MNRL,16,672,HR,HR,1,0.21771563833099036,0
+1,SBERT-MiniLM-L6-v2,MNRL,16,588,HR,DevOps Engineer,0,0.10465221953403737,0
+1,SBERT-MiniLM-L6-v2,MNRL,16,1067,HR,Advocate,0,0.11087200537547413,0
+1,SBERT-MiniLM-L6-v2,MNRL,19,674,HR,HR,1,0.08629706358232876,0
+1,SBERT-MiniLM-L6-v2,MNRL,19,836,HR,Operations Manager,0,0.08344818876067424,0
+1,SBERT-MiniLM-L6-v2,MNRL,19,1009,HR,ETL Developer,0,0.13970641953625929,0
+1,SBERT-MiniLM-L6-v2,MNRL,29,461,Advocate,Advocate,1,0.34001018601243616,0
+1,SBERT-MiniLM-L6-v2,MNRL,29,537,Advocate,Data Science,0,0.2784619336011551,0
+1,SBERT-MiniLM-L6-v2,MNRL,29,761,Advocate,Java Developer,0,0.2220316405879279,0
+1,SBERT-MiniLM-L6-v2,MNRL,31,1043,Arts,Arts,1,0.4052816761207816,1
+1,SBERT-MiniLM-L6-v2,MNRL,31,902,Arts,SAP Developer,0,0.10891649731868853,0
+1,SBERT-MiniLM-L6-v2,MNRL,31,684,Arts,HR,0,0.2678397443300127,0
+1,SBERT-MiniLM-L6-v2,MNRL,33,1029,Arts,Arts,1,0.229949285836998,0
+1,SBERT-MiniLM-L6-v2,MNRL,33,608,Arts,DotNet Developer,0,0.06637690136106367,0
+1,SBERT-MiniLM-L6-v2,MNRL,33,445,Arts,Advocate,0,-0.028017184632779104,0
+1,SBERT-MiniLM-L6-v2,MNRL,35,1098,Arts,Arts,1,0.2828165614437348,0
+1,SBERT-MiniLM-L6-v2,MNRL,35,646,Arts,Electrical Engineering,0,0.2482111372461271,0
+1,SBERT-MiniLM-L6-v2,MNRL,35,1088,Arts,Python Developer,0,0.01713452222666112,0
+1,SBERT-MiniLM-L6-v2,MNRL,39,983,Web Designing,Web Designing,1,0.3406530706288794,0
+1,SBERT-MiniLM-L6-v2,MNRL,39,818,Web Designing,Network Security Engineer,0,0.18726646495201008,0
+1,SBERT-MiniLM-L6-v2,MNRL,39,942,Web Designing,Sales,0,0.25831605353011694,0
+1,SBERT-MiniLM-L6-v2,MNRL,40,787,Mechanical Engineer,Mechanical Engineer,1,0.313520841829285,0
+1,SBERT-MiniLM-L6-v2,MNRL,40,1017,Mechanical Engineer,Blockchain,0,0.07121548827556914,0
+1,SBERT-MiniLM-L6-v2,MNRL,40,1076,Mechanical Engineer,Sales,0,0.3391469061457437,0
+1,SBERT-MiniLM-L6-v2,MNRL,42,794,Mechanical Engineer,Mechanical Engineer,1,0.4021635058458707,1
+1,SBERT-MiniLM-L6-v2,MNRL,42,823,Mechanical Engineer,Network Security Engineer,0,0.04151701460203164,0
+1,SBERT-MiniLM-L6-v2,MNRL,42,1017,Mechanical Engineer,Blockchain,0,0.07770387260373098,0
+1,SBERT-MiniLM-L6-v2,MNRL,44,777,Mechanical Engineer,Mechanical Engineer,1,0.47470558151536935,1
+1,SBERT-MiniLM-L6-v2,MNRL,44,540,Mechanical Engineer,Data Science,0,-0.027847221114378814,0
+1,SBERT-MiniLM-L6-v2,MNRL,44,637,Mechanical Engineer,ETL Developer,0,0.08715527824506593,0
+1,SBERT-MiniLM-L6-v2,MNRL,47,936,Sales,Sales,1,0.42607709706693464,1
+1,SBERT-MiniLM-L6-v2,MNRL,47,981,Sales,Web Designing,0,0.13220434478990178,0
+1,SBERT-MiniLM-L6-v2,MNRL,47,1096,Sales,PMO,0,0.26922802113117944,0
+1,SBERT-MiniLM-L6-v2,MNRL,51,737,Health and fitness,Health and fitness,1,0.4328439317692363,1
+1,SBERT-MiniLM-L6-v2,MNRL,51,652,Health and fitness,Electrical Engineering,0,0.14694519862913896,0
+1,SBERT-MiniLM-L6-v2,MNRL,51,537,Health and fitness,Data Science,0,0.07894453838530109,0
+1,SBERT-MiniLM-L6-v2,MNRL,53,730,Health and fitness,Health and fitness,1,0.6105828799023632,1
+1,SBERT-MiniLM-L6-v2,MNRL,53,926,Health and fitness,Sales,0,0.30856611297958203,0
+1,SBERT-MiniLM-L6-v2,MNRL,53,703,Health and fitness,Hadoop,0,0.11413759328493679,0
+1,SBERT-MiniLM-L6-v2,MNRL,54,716,Health and fitness,Health and fitness,1,0.5964702521177875,1
+1,SBERT-MiniLM-L6-v2,MNRL,54,1017,Health and fitness,Blockchain,0,-0.02359387622628427,0
+1,SBERT-MiniLM-L6-v2,MNRL,54,449,Health and fitness,Advocate,0,0.1324964809340911,0
+1,SBERT-MiniLM-L6-v2,MNRL,58,1006,Civil Engineer,Civil Engineer,1,0.6523878288335283,1
+1,SBERT-MiniLM-L6-v2,MNRL,58,587,Civil Engineer,DevOps Engineer,0,0.17125547421669915,0
+1,SBERT-MiniLM-L6-v2,MNRL,58,1035,Civil Engineer,Mechanical Engineer,0,0.32191297181586853,0
+1,SBERT-MiniLM-L6-v2,MNRL,59,519,Civil Engineer,Civil Engineer,1,0.5269950833321367,1
+1,SBERT-MiniLM-L6-v2,MNRL,59,1033,Civil Engineer,Arts,0,0.2282155821156351,0
+1,SBERT-MiniLM-L6-v2,MNRL,59,790,Civil Engineer,Mechanical Engineer,0,0.4390095665821375,1
+1,SBERT-MiniLM-L6-v2,MNRL,66,769,Java Developer,Java Developer,1,0.16795548113198472,0
+1,SBERT-MiniLM-L6-v2,MNRL,66,1106,Java Developer,Health and fitness,0,0.18287162220292122,0
+1,SBERT-MiniLM-L6-v2,MNRL,66,457,Java Developer,Advocate,0,0.001400722290867053,0
+1,SBERT-MiniLM-L6-v2,MNRL,69,760,Java Developer,Java Developer,1,0.42850117789826164,1
+1,SBERT-MiniLM-L6-v2,MNRL,69,1017,Java Developer,Blockchain,0,0.25329003018601565,0
+1,SBERT-MiniLM-L6-v2,MNRL,69,543,Java Developer,Data Science,0,0.07954414519380049,0
+1,SBERT-MiniLM-L6-v2,MNRL,75,483,Business Analyst,Business Analyst,1,0.44318927885826065,1
+1,SBERT-MiniLM-L6-v2,MNRL,75,959,Business Analyst,Testing,0,0.2483927063407254,0
+1,SBERT-MiniLM-L6-v2,MNRL,75,637,Business Analyst,ETL Developer,0,0.39190673511154533,1
+1,SBERT-MiniLM-L6-v2,MNRL,78,474,Business Analyst,Business Analyst,1,0.531662162354945,1
+1,SBERT-MiniLM-L6-v2,MNRL,78,1086,Business Analyst,Automation Testing,0,0.3752529103038177,1
+1,SBERT-MiniLM-L6-v2,MNRL,78,654,Business Analyst,Electrical Engineering,0,0.12445058383700933,0
+1,SBERT-MiniLM-L6-v2,MNRL,84,911,SAP Developer,SAP Developer,1,0.2933167414574164,0
+1,SBERT-MiniLM-L6-v2,MNRL,84,759,SAP Developer,Java Developer,0,0.13627156267240967,0
+1,SBERT-MiniLM-L6-v2,MNRL,84,1016,SAP Developer,Arts,0,-0.019941147315532214,0
+1,SBERT-MiniLM-L6-v2,MNRL,85,907,SAP Developer,SAP Developer,1,0.46074612579297014,1
+1,SBERT-MiniLM-L6-v2,MNRL,85,1005,SAP Developer,Testing,0,0.3033571780415216,0
+1,SBERT-MiniLM-L6-v2,MNRL,85,1108,SAP Developer,HR,0,0.1943596948531938,0
+1,SBERT-MiniLM-L6-v2,MNRL,88,1038,Automation Testing,Automation Testing,1,0.5553406854849464,1
+1,SBERT-MiniLM-L6-v2,MNRL,88,824,Automation Testing,Network Security Engineer,0,0.23733418550923252,0
+1,SBERT-MiniLM-L6-v2,MNRL,88,1114,Automation Testing,Java Developer,0,0.22660036102031536,0
+1,SBERT-MiniLM-L6-v2,MNRL,89,1038,Automation Testing,Automation Testing,1,0.5184041285439643,1
+1,SBERT-MiniLM-L6-v2,MNRL,89,745,Automation Testing,Java Developer,0,0.36983506940102345,1
+1,SBERT-MiniLM-L6-v2,MNRL,89,797,Automation Testing,Mechanical Engineer,0,0.14015670287938728,0
+1,SBERT-MiniLM-L6-v2,MNRL,92,1086,Automation Testing,Automation Testing,1,0.42547622427690374,1
+1,SBERT-MiniLM-L6-v2,MNRL,92,646,Automation Testing,Electrical Engineering,0,0.1351647331467689,0
+1,SBERT-MiniLM-L6-v2,MNRL,92,1109,Automation Testing,Arts,0,-0.07052429328440464,0
+1,SBERT-MiniLM-L6-v2,MNRL,94,645,Electrical Engineering,Electrical Engineering,1,0.48471804605942587,1
+1,SBERT-MiniLM-L6-v2,MNRL,94,1080,Electrical Engineering,Database,0,-0.015586513577295567,0
+1,SBERT-MiniLM-L6-v2,MNRL,94,748,Electrical Engineering,Java Developer,0,0.19263090741867409,0
+1,SBERT-MiniLM-L6-v2,MNRL,95,650,Electrical Engineering,Electrical Engineering,1,0.4348808136705142,1
+1,SBERT-MiniLM-L6-v2,MNRL,95,909,Electrical Engineering,SAP Developer,0,0.16883545800808933,0
+1,SBERT-MiniLM-L6-v2,MNRL,95,491,Electrical Engineering,Business Analyst,0,0.1452718294001685,0
+1,SBERT-MiniLM-L6-v2,MNRL,99,855,Operations Manager,Operations Manager,1,0.5321587291543366,1
+1,SBERT-MiniLM-L6-v2,MNRL,99,1056,Operations Manager,Blockchain,0,0.13563657347870378,0
+1,SBERT-MiniLM-L6-v2,MNRL,99,444,Operations Manager,Advocate,0,0.38854456100857904,1
+1,SBERT-MiniLM-L6-v2,MNRL,102,851,Operations Manager,Operations Manager,1,0.16083219009950844,0
+1,SBERT-MiniLM-L6-v2,MNRL,102,799,Operations Manager,Mechanical Engineer,0,0.30987470351408597,0
+1,SBERT-MiniLM-L6-v2,MNRL,102,871,Operations Manager,PMO,0,0.4947582790557458,1
+1,SBERT-MiniLM-L6-v2,MNRL,103,899,Python Developer,Python Developer,1,0.3262556714021305,0
+1,SBERT-MiniLM-L6-v2,MNRL,103,711,Python Developer,Hadoop,0,0.4334036699337484,1
+1,SBERT-MiniLM-L6-v2,MNRL,103,768,Python Developer,Java Developer,0,0.29931331544290785,0
+1,SBERT-MiniLM-L6-v2,MNRL,105,900,Python Developer,Python Developer,1,0.45097318175052076,1
+1,SBERT-MiniLM-L6-v2,MNRL,105,622,Python Developer,DotNet Developer,0,0.20607745008157305,0
+1,SBERT-MiniLM-L6-v2,MNRL,105,534,Python Developer,Data Science,0,0.19110502633335713,0
+1,SBERT-MiniLM-L6-v2,MNRL,107,900,Python Developer,Python Developer,1,0.2821714406033385,0
+1,SBERT-MiniLM-L6-v2,MNRL,107,584,Python Developer,DevOps Engineer,0,0.23673589023492253,0
+1,SBERT-MiniLM-L6-v2,MNRL,107,621,Python Developer,DotNet Developer,0,0.1724484345982082,0
+1,SBERT-MiniLM-L6-v2,MNRL,110,592,DevOps Engineer,DevOps Engineer,1,0.18625273401451872,0
+1,SBERT-MiniLM-L6-v2,MNRL,110,762,DevOps Engineer,Java Developer,0,0.37782101704775745,1
+1,SBERT-MiniLM-L6-v2,MNRL,110,906,DevOps Engineer,SAP Developer,0,0.21890799092388152,0
+1,SBERT-MiniLM-L6-v2,MNRL,114,592,DevOps Engineer,DevOps Engineer,1,0.33482516626227293,0
+1,SBERT-MiniLM-L6-v2,MNRL,114,446,DevOps Engineer,Advocate,0,0.14224632333548223,0
+1,SBERT-MiniLM-L6-v2,MNRL,114,865,DevOps Engineer,PMO,0,0.4156178106440017,1
+1,SBERT-MiniLM-L6-v2,MNRL,117,818,Network Security Engineer,Network Security Engineer,1,0.5240923491231567,1
+1,SBERT-MiniLM-L6-v2,MNRL,117,1115,Network Security Engineer,Python Developer,0,0.1303300947778252,0
+1,SBERT-MiniLM-L6-v2,MNRL,117,734,Network Security Engineer,Health and fitness,0,0.038907079941411564,0
+1,SBERT-MiniLM-L6-v2,MNRL,120,1050,Network Security Engineer,Network Security Engineer,1,0.27566591182100064,0
+1,SBERT-MiniLM-L6-v2,MNRL,120,902,Network Security Engineer,SAP Developer,0,0.06562444129213052,0
+1,SBERT-MiniLM-L6-v2,MNRL,120,1056,Network Security Engineer,Blockchain,0,0.2636179860284398,0
+1,SBERT-MiniLM-L6-v2,MNRL,123,1096,PMO,PMO,1,0.3021334107261216,0
+1,SBERT-MiniLM-L6-v2,MNRL,123,494,PMO,Business Analyst,0,0.52192854203293,1
+1,SBERT-MiniLM-L6-v2,MNRL,123,637,PMO,ETL Developer,0,0.379753435824407,1
+1,SBERT-MiniLM-L6-v2,MNRL,125,562,Database,Database,1,0.3715841359305617,1
+1,SBERT-MiniLM-L6-v2,MNRL,125,546,Database,Data Science,0,0.3911196393093907,1
+1,SBERT-MiniLM-L6-v2,MNRL,125,728,Database,Health and fitness,0,0.1091987757608833,0
+1,SBERT-MiniLM-L6-v2,MNRL,130,572,Database,Database,1,0.25799618677469593,0
+1,SBERT-MiniLM-L6-v2,MNRL,130,640,Database,ETL Developer,0,0.18645346123616355,0
+1,SBERT-MiniLM-L6-v2,MNRL,130,898,Database,Python Developer,0,0.1258813419671814,0
+1,SBERT-MiniLM-L6-v2,MNRL,138,712,Hadoop,Hadoop,1,0.40413660889006137,1
+1,SBERT-MiniLM-L6-v2,MNRL,138,1017,Hadoop,Blockchain,0,0.21710244082772115,0
+1,SBERT-MiniLM-L6-v2,MNRL,138,501,Hadoop,Civil Engineer,0,0.0173914044669689,0
+1,SBERT-MiniLM-L6-v2,MNRL,145,639,ETL Developer,ETL Developer,1,0.6055789945677786,1
+1,SBERT-MiniLM-L6-v2,MNRL,145,1086,ETL Developer,Automation Testing,0,0.21107930031696423,0
+1,SBERT-MiniLM-L6-v2,MNRL,145,961,ETL Developer,Testing,0,0.25965455590236547,0
+1,SBERT-MiniLM-L6-v2,MNRL,147,604,DotNet Developer,DotNet Developer,1,0.2657122356038779,0
+1,SBERT-MiniLM-L6-v2,MNRL,147,691,DotNet Developer,HR,0,0.05091094269502657,0
+1,SBERT-MiniLM-L6-v2,MNRL,147,952,DotNet Developer,Testing,0,0.2865323845344791,0
+1,SBERT-MiniLM-L6-v2,MNRL,149,623,DotNet Developer,DotNet Developer,1,0.438130728266671,1
+1,SBERT-MiniLM-L6-v2,MNRL,149,488,DotNet Developer,Business Analyst,0,0.2909751416698355,0
+1,SBERT-MiniLM-L6-v2,MNRL,149,1057,DotNet Developer,Arts,0,0.12393464255602009,0
+1,SBERT-MiniLM-L6-v2,MNRL,150,618,DotNet Developer,DotNet Developer,1,0.31129141833766694,0
+1,SBERT-MiniLM-L6-v2,MNRL,150,961,DotNet Developer,Testing,0,0.2590285493309902,0
+1,SBERT-MiniLM-L6-v2,MNRL,150,770,DotNet Developer,Java Developer,0,0.12116490526430883,0
+1,SBERT-MiniLM-L6-v2,MNRL,152,605,DotNet Developer,DotNet Developer,1,0.4384317118839562,1
+1,SBERT-MiniLM-L6-v2,MNRL,152,731,DotNet Developer,Health and fitness,0,0.17663287257425841,0
+1,SBERT-MiniLM-L6-v2,MNRL,152,1038,DotNet Developer,Automation Testing,0,0.25911878095357166,0
+1,SBERT-MiniLM-L6-v2,MNRL,163,945,Testing,Testing,1,0.43122744067647334,1
+1,SBERT-MiniLM-L6-v2,MNRL,163,978,Testing,Web Designing,0,0.012108024866262949,0
+1,SBERT-MiniLM-L6-v2,MNRL,163,639,Testing,ETL Developer,0,0.07057924564104526,0
+1,JobBERT-v2,MNRL,5,538,Data Science,Data Science,1,0.6848402819009218,1
+1,JobBERT-v2,MNRL,5,706,Data Science,Hadoop,0,0.5491819448452901,1
+1,JobBERT-v2,MNRL,5,1052,Data Science,Java Developer,0,0.2515915595057909,0
+1,JobBERT-v2,MNRL,11,694,HR,HR,1,0.7118778794244661,1
+1,JobBERT-v2,MNRL,11,566,HR,Database,0,0.25143066192101615,0
+1,JobBERT-v2,MNRL,11,624,HR,DotNet Developer,0,0.11871680856723675,0
+1,JobBERT-v2,MNRL,12,695,HR,HR,1,0.6483610360128961,1
+1,JobBERT-v2,MNRL,12,895,HR,Python Developer,0,0.12855257290534167,0
+1,JobBERT-v2,MNRL,12,1056,HR,Blockchain,0,0.10962324803184617,0
+1,JobBERT-v2,MNRL,14,689,HR,HR,1,0.47177397099525015,1
+1,JobBERT-v2,MNRL,14,491,HR,Business Analyst,0,0.12718546822688276,0
+1,JobBERT-v2,MNRL,14,788,HR,Mechanical Engineer,0,0.13965334795121204,0
+1,JobBERT-v2,MNRL,16,672,HR,HR,1,0.35929832768499065,0
+1,JobBERT-v2,MNRL,16,588,HR,DevOps Engineer,0,0.23741460300877792,0
+1,JobBERT-v2,MNRL,16,1067,HR,Advocate,0,0.08714216169163484,0
+1,JobBERT-v2,MNRL,19,674,HR,HR,1,0.12856958067284097,0
+1,JobBERT-v2,MNRL,19,836,HR,Operations Manager,0,0.2479030291544375,0
+1,JobBERT-v2,MNRL,19,1009,HR,ETL Developer,0,0.3269824117868091,0
+1,JobBERT-v2,MNRL,29,461,Advocate,Advocate,1,0.6115465369398805,1
+1,JobBERT-v2,MNRL,29,537,Advocate,Data Science,0,0.23026654601974564,0
+1,JobBERT-v2,MNRL,29,761,Advocate,Java Developer,0,0.10455525777318084,0
+1,JobBERT-v2,MNRL,31,1043,Arts,Arts,1,0.5661770598497897,1
+1,JobBERT-v2,MNRL,31,902,Arts,SAP Developer,0,0.13068456095067593,0
+1,JobBERT-v2,MNRL,31,684,Arts,HR,0,0.25711074163843217,0
+1,JobBERT-v2,MNRL,33,1029,Arts,Arts,1,0.5110114046735188,1
+1,JobBERT-v2,MNRL,33,608,Arts,DotNet Developer,0,0.07071186564637932,0
+1,JobBERT-v2,MNRL,33,445,Arts,Advocate,0,0.23830818468604137,0
+1,JobBERT-v2,MNRL,35,1098,Arts,Arts,1,0.4976313647240966,1
+1,JobBERT-v2,MNRL,35,646,Arts,Electrical Engineering,0,0.3002988718101432,0
+1,JobBERT-v2,MNRL,35,1088,Arts,Python Developer,0,0.24060486362657002,0
+1,JobBERT-v2,MNRL,39,983,Web Designing,Web Designing,1,0.5711977931457166,1
+1,JobBERT-v2,MNRL,39,818,Web Designing,Network Security Engineer,0,0.3203008727003337,0
+1,JobBERT-v2,MNRL,39,942,Web Designing,Sales,0,0.3201146724790357,0
+1,JobBERT-v2,MNRL,40,787,Mechanical Engineer,Mechanical Engineer,1,0.4418395623283977,1
+1,JobBERT-v2,MNRL,40,1017,Mechanical Engineer,Blockchain,0,0.1142526984230508,0
+1,JobBERT-v2,MNRL,40,1076,Mechanical Engineer,Sales,0,0.3454487831589753,0
+1,JobBERT-v2,MNRL,42,794,Mechanical Engineer,Mechanical Engineer,1,0.5167591805346253,1
+1,JobBERT-v2,MNRL,42,823,Mechanical Engineer,Network Security Engineer,0,0.0831403139458819,0
+1,JobBERT-v2,MNRL,42,1017,Mechanical Engineer,Blockchain,0,0.1663398790330605,0
+1,JobBERT-v2,MNRL,44,777,Mechanical Engineer,Mechanical Engineer,1,0.6561518589396318,1
+1,JobBERT-v2,MNRL,44,540,Mechanical Engineer,Data Science,0,0.211282779082888,0
+1,JobBERT-v2,MNRL,44,637,Mechanical Engineer,ETL Developer,0,0.25234080259055264,0
+1,JobBERT-v2,MNRL,47,936,Sales,Sales,1,0.5509589381552739,1
+1,JobBERT-v2,MNRL,47,981,Sales,Web Designing,0,0.1728633792379085,0
+1,JobBERT-v2,MNRL,47,1096,Sales,PMO,0,0.11134144957720007,0
+1,JobBERT-v2,MNRL,51,737,Health and fitness,Health and fitness,1,0.7742200515003601,1
+1,JobBERT-v2,MNRL,51,652,Health and fitness,Electrical Engineering,0,0.1972962514922413,0
+1,JobBERT-v2,MNRL,51,537,Health and fitness,Data Science,0,0.13634022101210805,0
+1,JobBERT-v2,MNRL,53,730,Health and fitness,Health and fitness,1,0.6120603145309479,1
+1,JobBERT-v2,MNRL,53,926,Health and fitness,Sales,0,0.3222610220394887,0
+1,JobBERT-v2,MNRL,53,703,Health and fitness,Hadoop,0,0.09767244732458752,0
+1,JobBERT-v2,MNRL,54,716,Health and fitness,Health and fitness,1,0.6159203001637898,1
+1,JobBERT-v2,MNRL,54,1017,Health and fitness,Blockchain,0,0.0405852054898833,0
+1,JobBERT-v2,MNRL,54,449,Health and fitness,Advocate,0,0.1526952312484292,0
+1,JobBERT-v2,MNRL,58,1006,Civil Engineer,Civil Engineer,1,0.7345264432534483,1
+1,JobBERT-v2,MNRL,58,587,Civil Engineer,DevOps Engineer,0,0.27101344154449053,0
+1,JobBERT-v2,MNRL,58,1035,Civil Engineer,Mechanical Engineer,0,0.23342558451862022,0
+1,JobBERT-v2,MNRL,59,519,Civil Engineer,Civil Engineer,1,0.6627593301129495,1
+1,JobBERT-v2,MNRL,59,1033,Civil Engineer,Arts,0,0.18837179897833747,0
+1,JobBERT-v2,MNRL,59,790,Civil Engineer,Mechanical Engineer,0,0.4580369801217577,1
+1,JobBERT-v2,MNRL,66,769,Java Developer,Java Developer,1,0.462060727544241,1
+1,JobBERT-v2,MNRL,66,1106,Java Developer,Health and fitness,0,0.1884149774591668,0
+1,JobBERT-v2,MNRL,66,457,Java Developer,Advocate,0,0.15230867918799973,0
+1,JobBERT-v2,MNRL,69,760,Java Developer,Java Developer,1,0.527639179531651,1
+1,JobBERT-v2,MNRL,69,1017,Java Developer,Blockchain,0,0.44572316506856213,1
+1,JobBERT-v2,MNRL,69,543,Java Developer,Data Science,0,0.014343428938372076,0
+1,JobBERT-v2,MNRL,75,483,Business Analyst,Business Analyst,1,0.5901294324442865,1
+1,JobBERT-v2,MNRL,75,959,Business Analyst,Testing,0,0.3859031376676577,1
+1,JobBERT-v2,MNRL,75,637,Business Analyst,ETL Developer,0,0.5094161794647101,1
+1,JobBERT-v2,MNRL,78,474,Business Analyst,Business Analyst,1,0.622548780296303,1
+1,JobBERT-v2,MNRL,78,1086,Business Analyst,Automation Testing,0,0.5465059399666863,1
+1,JobBERT-v2,MNRL,78,654,Business Analyst,Electrical Engineering,0,0.3091435800204539,0
+1,JobBERT-v2,MNRL,84,911,SAP Developer,SAP Developer,1,0.6485693684999656,1
+1,JobBERT-v2,MNRL,84,759,SAP Developer,Java Developer,0,0.2567524291896322,0
+1,JobBERT-v2,MNRL,84,1016,SAP Developer,Arts,0,0.17359449975070157,0
+1,JobBERT-v2,MNRL,85,907,SAP Developer,SAP Developer,1,0.6326056965546666,1
+1,JobBERT-v2,MNRL,85,1005,SAP Developer,Testing,0,0.23513136955789307,0
+1,JobBERT-v2,MNRL,85,1108,SAP Developer,HR,0,0.12125308942310783,0
+1,JobBERT-v2,MNRL,88,1038,Automation Testing,Automation Testing,1,0.7535749316665373,1
+1,JobBERT-v2,MNRL,88,824,Automation Testing,Network Security Engineer,0,0.3415096110158761,0
+1,JobBERT-v2,MNRL,88,1114,Automation Testing,Java Developer,0,0.2852515238471498,0
+1,JobBERT-v2,MNRL,89,1038,Automation Testing,Automation Testing,1,0.7052515061680769,1
+1,JobBERT-v2,MNRL,89,745,Automation Testing,Java Developer,0,0.36838871926440653,0
+1,JobBERT-v2,MNRL,89,797,Automation Testing,Mechanical Engineer,0,0.3122130631111772,0
+1,JobBERT-v2,MNRL,92,1086,Automation Testing,Automation Testing,1,0.6478333562086964,1
+1,JobBERT-v2,MNRL,92,646,Automation Testing,Electrical Engineering,0,0.32892768226538793,0
+1,JobBERT-v2,MNRL,92,1109,Automation Testing,Arts,0,0.2431809485031247,0
+1,JobBERT-v2,MNRL,94,645,Electrical Engineering,Electrical Engineering,1,0.7290263382010082,1
+1,JobBERT-v2,MNRL,94,1080,Electrical Engineering,Database,0,0.19147970979628548,0
+1,JobBERT-v2,MNRL,94,748,Electrical Engineering,Java Developer,0,0.2569970089454586,0
+1,JobBERT-v2,MNRL,95,650,Electrical Engineering,Electrical Engineering,1,0.5844993512654958,1
+1,JobBERT-v2,MNRL,95,909,Electrical Engineering,SAP Developer,0,0.16894237647365287,0
+1,JobBERT-v2,MNRL,95,491,Electrical Engineering,Business Analyst,0,0.10807769355493774,0
+1,JobBERT-v2,MNRL,99,855,Operations Manager,Operations Manager,1,0.552196097139215,1
+1,JobBERT-v2,MNRL,99,1056,Operations Manager,Blockchain,0,0.213596333052204,0
+1,JobBERT-v2,MNRL,99,444,Operations Manager,Advocate,0,0.3183464655782685,0
+1,JobBERT-v2,MNRL,102,851,Operations Manager,Operations Manager,1,0.25507394897750346,0
+1,JobBERT-v2,MNRL,102,799,Operations Manager,Mechanical Engineer,0,0.4228330340417761,1
+1,JobBERT-v2,MNRL,102,871,Operations Manager,PMO,0,0.43486605783207855,1
+1,JobBERT-v2,MNRL,103,899,Python Developer,Python Developer,1,0.6267824335666278,1
+1,JobBERT-v2,MNRL,103,711,Python Developer,Hadoop,0,0.4671746945136006,1
+1,JobBERT-v2,MNRL,103,768,Python Developer,Java Developer,0,0.5448456045777644,1
+1,JobBERT-v2,MNRL,105,900,Python Developer,Python Developer,1,0.5013708049025294,1
+1,JobBERT-v2,MNRL,105,622,Python Developer,DotNet Developer,0,0.3614931484284366,0
+1,JobBERT-v2,MNRL,105,534,Python Developer,Data Science,0,0.27973940554625787,0
+1,JobBERT-v2,MNRL,107,900,Python Developer,Python Developer,1,0.40626201651493465,1
+1,JobBERT-v2,MNRL,107,584,Python Developer,DevOps Engineer,0,0.3987970079987406,1
+1,JobBERT-v2,MNRL,107,621,Python Developer,DotNet Developer,0,0.3916083492315442,1
+1,JobBERT-v2,MNRL,110,592,DevOps Engineer,DevOps Engineer,1,0.5063023722388657,1
+1,JobBERT-v2,MNRL,110,762,DevOps Engineer,Java Developer,0,0.4364212891264105,1
+1,JobBERT-v2,MNRL,110,906,DevOps Engineer,SAP Developer,0,0.27881521926454333,0
+1,JobBERT-v2,MNRL,114,592,DevOps Engineer,DevOps Engineer,1,0.48166770754504123,1
+1,JobBERT-v2,MNRL,114,446,DevOps Engineer,Advocate,0,0.1196685974261607,0
+1,JobBERT-v2,MNRL,114,865,DevOps Engineer,PMO,0,0.5389549292239116,1
+1,JobBERT-v2,MNRL,117,818,Network Security Engineer,Network Security Engineer,1,0.7013095942008043,1
+1,JobBERT-v2,MNRL,117,1115,Network Security Engineer,Python Developer,0,0.1706576882697281,0
+1,JobBERT-v2,MNRL,117,734,Network Security Engineer,Health and fitness,0,0.12926530949756632,0
+1,JobBERT-v2,MNRL,120,1050,Network Security Engineer,Network Security Engineer,1,0.2012235159868681,0
+1,JobBERT-v2,MNRL,120,902,Network Security Engineer,SAP Developer,0,0.32641448582051974,0
+1,JobBERT-v2,MNRL,120,1056,Network Security Engineer,Blockchain,0,0.21583893509884264,0
+1,JobBERT-v2,MNRL,123,1096,PMO,PMO,1,0.41052757796449973,1
+1,JobBERT-v2,MNRL,123,494,PMO,Business Analyst,0,0.6030704510005713,1
+1,JobBERT-v2,MNRL,123,637,PMO,ETL Developer,0,0.43449624151099975,1
+1,JobBERT-v2,MNRL,125,562,Database,Database,1,0.5771563820225657,1
+1,JobBERT-v2,MNRL,125,546,Database,Data Science,0,0.40933969897824,1
+1,JobBERT-v2,MNRL,125,728,Database,Health and fitness,0,0.1888407797071287,0
+1,JobBERT-v2,MNRL,130,572,Database,Database,1,0.41020555077277226,1
+1,JobBERT-v2,MNRL,130,640,Database,ETL Developer,0,0.42566372201389635,1
+1,JobBERT-v2,MNRL,130,898,Database,Python Developer,0,0.23226158755869356,0
+1,JobBERT-v2,MNRL,138,712,Hadoop,Hadoop,1,0.7156322636681204,1
+1,JobBERT-v2,MNRL,138,1017,Hadoop,Blockchain,0,0.29567956829800757,0
+1,JobBERT-v2,MNRL,138,501,Hadoop,Civil Engineer,0,0.24558244792939243,0
+1,JobBERT-v2,MNRL,145,639,ETL Developer,ETL Developer,1,0.7880970445823564,1
+1,JobBERT-v2,MNRL,145,1086,ETL Developer,Automation Testing,0,0.25119319297293763,0
+1,JobBERT-v2,MNRL,145,961,ETL Developer,Testing,0,0.3043309536058355,0
+1,JobBERT-v2,MNRL,147,604,DotNet Developer,DotNet Developer,1,0.6442689490078161,1
+1,JobBERT-v2,MNRL,147,691,DotNet Developer,HR,0,0.18979360414527402,0
+1,JobBERT-v2,MNRL,147,952,DotNet Developer,Testing,0,0.33969144366578397,0
+1,JobBERT-v2,MNRL,149,623,DotNet Developer,DotNet Developer,1,0.6427127752470569,1
+1,JobBERT-v2,MNRL,149,488,DotNet Developer,Business Analyst,0,0.2824680712397111,0
+1,JobBERT-v2,MNRL,149,1057,DotNet Developer,Arts,0,0.15433598241254354,0
+1,JobBERT-v2,MNRL,150,618,DotNet Developer,DotNet Developer,1,0.42547515649040624,1
+1,JobBERT-v2,MNRL,150,961,DotNet Developer,Testing,0,0.3699633052715107,1
+1,JobBERT-v2,MNRL,150,770,DotNet Developer,Java Developer,0,0.27431413761522255,0
+1,JobBERT-v2,MNRL,152,605,DotNet Developer,DotNet Developer,1,0.7493264325041391,1
+1,JobBERT-v2,MNRL,152,731,DotNet Developer,Health and fitness,0,0.2680885724564393,0
+1,JobBERT-v2,MNRL,152,1038,DotNet Developer,Automation Testing,0,0.3606731426128368,0
+1,JobBERT-v2,MNRL,163,945,Testing,Testing,1,0.6373800250924287,1
+1,JobBERT-v2,MNRL,163,978,Testing,Web Designing,0,0.24694193920490193,0
+1,JobBERT-v2,MNRL,163,639,Testing,ETL Developer,0,0.08375147385893161,0
+2,SBERT-mpnet-base-v2,MNRL,2,536,Data Science,Data Science,1,0.3498228055651286,0
+2,SBERT-mpnet-base-v2,MNRL,2,1080,Data Science,Database,0,0.23559989757643027,0
+2,SBERT-mpnet-base-v2,MNRL,2,1036,Data Science,Sales,0,0.2862492916198121,0
+2,SBERT-mpnet-base-v2,MNRL,3,553,Data Science,Data Science,1,0.5608220697348345,1
+2,SBERT-mpnet-base-v2,MNRL,3,468,Data Science,Advocate,0,0.06085712428701649,0
+2,SBERT-mpnet-base-v2,MNRL,3,786,Data Science,Mechanical Engineer,0,0.17074759803865933,0
+2,SBERT-mpnet-base-v2,MNRL,5,534,Data Science,Data Science,1,0.39979117026237054,0
+2,SBERT-mpnet-base-v2,MNRL,5,901,Data Science,SAP Developer,0,0.08205527066725417,0
+2,SBERT-mpnet-base-v2,MNRL,5,516,Data Science,Civil Engineer,0,0.15555823405815636,0
+2,SBERT-mpnet-base-v2,MNRL,6,540,Data Science,Data Science,1,0.5759292142390913,1
+2,SBERT-mpnet-base-v2,MNRL,6,1114,Data Science,Java Developer,0,0.2514576415014602,0
+2,SBERT-mpnet-base-v2,MNRL,6,897,Data Science,Python Developer,0,0.43871010445064645,1
+2,SBERT-mpnet-base-v2,MNRL,12,689,HR,HR,1,0.7038741524451149,1
+2,SBERT-mpnet-base-v2,MNRL,12,907,HR,SAP Developer,0,0.28876730205102197,0
+2,SBERT-mpnet-base-v2,MNRL,12,511,HR,Civil Engineer,0,0.07299069508220943,0
+2,SBERT-mpnet-base-v2,MNRL,13,677,HR,HR,1,0.6022355721439925,1
+2,SBERT-mpnet-base-v2,MNRL,13,537,HR,Data Science,0,0.2549294847619217,0
+2,SBERT-mpnet-base-v2,MNRL,13,870,HR,PMO,0,0.14714956274683622,0
+2,SBERT-mpnet-base-v2,MNRL,14,678,HR,HR,1,0.6102796161509854,1
+2,SBERT-mpnet-base-v2,MNRL,14,634,HR,ETL Developer,0,0.17137337692809246,0
+2,SBERT-mpnet-base-v2,MNRL,14,743,HR,Health and fitness,0,0.22990815919269159,0
+2,SBERT-mpnet-base-v2,MNRL,23,446,Advocate,Advocate,1,0.6013015170888082,1
+2,SBERT-mpnet-base-v2,MNRL,23,932,Advocate,Sales,0,0.12082836980888104,0
+2,SBERT-mpnet-base-v2,MNRL,23,844,Advocate,Operations Manager,0,0.11709006360205623,0
+2,SBERT-mpnet-base-v2,MNRL,24,460,Advocate,Advocate,1,0.39365417684771126,0
+2,SBERT-mpnet-base-v2,MNRL,24,1110,Advocate,Electrical Engineering,0,0.18831172611568758,0
+2,SBERT-mpnet-base-v2,MNRL,24,1022,Advocate,Arts,0,0.19521381898764734,0
+2,SBERT-mpnet-base-v2,MNRL,25,448,Advocate,Advocate,1,0.6247769325315248,1
+2,SBERT-mpnet-base-v2,MNRL,25,861,Advocate,Operations Manager,0,0.13583566658090993,0
+2,SBERT-mpnet-base-v2,MNRL,25,901,Advocate,SAP Developer,0,0.018449030951950177,0
+2,SBERT-mpnet-base-v2,MNRL,29,451,Advocate,Advocate,1,0.5763875262414244,1
+2,SBERT-mpnet-base-v2,MNRL,29,598,Advocate,DevOps Engineer,0,0.020168203843242048,0
+2,SBERT-mpnet-base-v2,MNRL,29,530,Advocate,Data Science,0,0.08390938498855706,0
+2,SBERT-mpnet-base-v2,MNRL,35,1081,Arts,Arts,1,0.3055725062649212,0
+2,SBERT-mpnet-base-v2,MNRL,35,1024,Arts,Operations Manager,0,0.1993742353465682,0
+2,SBERT-mpnet-base-v2,MNRL,35,910,Arts,SAP Developer,0,0.15787429502201084,0
+2,SBERT-mpnet-base-v2,MNRL,41,786,Mechanical Engineer,Mechanical Engineer,1,0.40240991891239275,0
+2,SBERT-mpnet-base-v2,MNRL,41,1005,Mechanical Engineer,Testing,0,0.12219377039902378,0
+2,SBERT-mpnet-base-v2,MNRL,41,1058,Mechanical Engineer,Civil Engineer,0,0.3875292879915081,0
+2,SBERT-mpnet-base-v2,MNRL,42,798,Mechanical Engineer,Mechanical Engineer,1,0.41473311955307834,1
+2,SBERT-mpnet-base-v2,MNRL,42,996,Mechanical Engineer,Web Designing,0,0.10717774967239713,0
+2,SBERT-mpnet-base-v2,MNRL,42,909,Mechanical Engineer,SAP Developer,0,0.11735883082804782,0
+2,SBERT-mpnet-base-v2,MNRL,44,801,Mechanical Engineer,Mechanical Engineer,1,0.44122155792957174,1
+2,SBERT-mpnet-base-v2,MNRL,44,915,Mechanical Engineer,Sales,0,0.17200250165518657,0
+2,SBERT-mpnet-base-v2,MNRL,44,1099,Mechanical Engineer,DevOps Engineer,0,0.22873533810246408,0
+2,SBERT-mpnet-base-v2,MNRL,45,1084,Sales,Sales,1,0.41998566032527007,1
+2,SBERT-mpnet-base-v2,MNRL,45,522,Sales,Civil Engineer,0,0.024882023914563674,0
+2,SBERT-mpnet-base-v2,MNRL,45,1017,Sales,Blockchain,0,0.052517149050866796,0
+2,SBERT-mpnet-base-v2,MNRL,48,1048,Sales,Sales,1,0.4720287553313052,1
+2,SBERT-mpnet-base-v2,MNRL,48,475,Sales,Business Analyst,0,0.2853849395817201,0
+2,SBERT-mpnet-base-v2,MNRL,48,943,Sales,Testing,0,0.03884965739532536,0
+2,SBERT-mpnet-base-v2,MNRL,54,1046,Health and fitness,Health and fitness,1,0.2120820446208253,0
+2,SBERT-mpnet-base-v2,MNRL,54,566,Health and fitness,Database,0,0.07318329565929543,0
+2,SBERT-mpnet-base-v2,MNRL,54,872,Health and fitness,PMO,0,0.18925282825611836,0
+2,SBERT-mpnet-base-v2,MNRL,64,751,Java Developer,Java Developer,1,0.5702021899251764,1
+2,SBERT-mpnet-base-v2,MNRL,64,907,Java Developer,SAP Developer,0,0.2333356756757888,0
+2,SBERT-mpnet-base-v2,MNRL,64,552,Java Developer,Data Science,0,0.2097985893803405,0
+2,SBERT-mpnet-base-v2,MNRL,65,748,Java Developer,Java Developer,1,0.6835176844721806,1
+2,SBERT-mpnet-base-v2,MNRL,65,1070,Java Developer,Health and fitness,0,0.20149636810701163,0
+2,SBERT-mpnet-base-v2,MNRL,65,603,Java Developer,DevOps Engineer,0,0.3091794313745806,0
+2,SBERT-mpnet-base-v2,MNRL,66,770,Java Developer,Java Developer,1,0.49556360258392734,1
+2,SBERT-mpnet-base-v2,MNRL,66,569,Java Developer,Database,0,0.039809607602799134,0
+2,SBERT-mpnet-base-v2,MNRL,66,527,Java Developer,Civil Engineer,0,0.17507012130434912,0
+2,SBERT-mpnet-base-v2,MNRL,77,473,Business Analyst,Business Analyst,1,0.6387771944945457,1
+2,SBERT-mpnet-base-v2,MNRL,77,602,Business Analyst,DevOps Engineer,0,0.37206582632059226,0
+2,SBERT-mpnet-base-v2,MNRL,77,1029,Business Analyst,Arts,0,0.14830121453564807,0
+2,SBERT-mpnet-base-v2,MNRL,78,490,Business Analyst,Business Analyst,1,0.5197824239395502,1
+2,SBERT-mpnet-base-v2,MNRL,78,1038,Business Analyst,Automation Testing,0,0.44587149545064486,1
+2,SBERT-mpnet-base-v2,MNRL,78,1043,Business Analyst,Arts,0,0.13989121123200904,0
+2,SBERT-mpnet-base-v2,MNRL,79,483,Business Analyst,Business Analyst,1,0.3481101064761665,0
+2,SBERT-mpnet-base-v2,MNRL,79,648,Business Analyst,Electrical Engineering,0,0.11931728553613233,0
+2,SBERT-mpnet-base-v2,MNRL,79,1102,Business Analyst,Sales,0,0.16381747373148403,0
+2,SBERT-mpnet-base-v2,MNRL,85,905,SAP Developer,SAP Developer,1,0.648367101100744,1
+2,SBERT-mpnet-base-v2,MNRL,85,1056,SAP Developer,Blockchain,0,0.12950572806345592,0
+2,SBERT-mpnet-base-v2,MNRL,85,961,SAP Developer,Testing,0,0.22193412866182377,0
+2,SBERT-mpnet-base-v2,MNRL,91,1038,Automation Testing,Automation Testing,1,0.45768201138038234,1
+2,SBERT-mpnet-base-v2,MNRL,91,443,Automation Testing,Advocate,0,0.044599732492382665,0
+2,SBERT-mpnet-base-v2,MNRL,91,973,Automation Testing,Web Designing,0,0.18171137697542813,0
+2,SBERT-mpnet-base-v2,MNRL,93,1038,Automation Testing,Automation Testing,1,0.6125409741969451,1
+2,SBERT-mpnet-base-v2,MNRL,93,1056,Automation Testing,Blockchain,0,0.0053570115735974,0
+2,SBERT-mpnet-base-v2,MNRL,93,1016,Automation Testing,Arts,0,0.22957519523147266,0
+2,SBERT-mpnet-base-v2,MNRL,94,1069,Electrical Engineering,Electrical Engineering,1,0.5182730517847384,1
+2,SBERT-mpnet-base-v2,MNRL,94,874,Electrical Engineering,PMO,0,0.1481151519545697,0
+2,SBERT-mpnet-base-v2,MNRL,94,904,Electrical Engineering,SAP Developer,0,0.19083426352183902,0
+2,SBERT-mpnet-base-v2,MNRL,98,650,Electrical Engineering,Electrical Engineering,1,0.5483929514788427,1
+2,SBERT-mpnet-base-v2,MNRL,98,635,Electrical Engineering,ETL Developer,0,0.04813760828839213,0
+2,SBERT-mpnet-base-v2,MNRL,98,1115,Electrical Engineering,Python Developer,0,0.180426534157517,0
+2,SBERT-mpnet-base-v2,MNRL,99,836,Operations Manager,Operations Manager,1,0.38510072296378656,0
+2,SBERT-mpnet-base-v2,MNRL,99,1090,Operations Manager,PMO,0,0.3725437476172279,0
+2,SBERT-mpnet-base-v2,MNRL,99,510,Operations Manager,Civil Engineer,0,0.16728194005940555,0
+2,SBERT-mpnet-base-v2,MNRL,100,855,Operations Manager,Operations Manager,1,0.5789003694377689,1
+2,SBERT-mpnet-base-v2,MNRL,100,1055,Operations Manager,Health and fitness,0,0.2508698125164756,0
+2,SBERT-mpnet-base-v2,MNRL,100,1090,Operations Manager,PMO,0,0.27947450617770325,0
+2,SBERT-mpnet-base-v2,MNRL,106,895,Python Developer,Python Developer,1,0.6118992835425524,1
+2,SBERT-mpnet-base-v2,MNRL,106,1038,Python Developer,Automation Testing,0,0.2848841438311614,0
+2,SBERT-mpnet-base-v2,MNRL,106,1050,Python Developer,Network Security Engineer,0,0.19808134431459515,0
+2,SBERT-mpnet-base-v2,MNRL,111,588,DevOps Engineer,DevOps Engineer,1,0.6717527770192402,1
+2,SBERT-mpnet-base-v2,MNRL,111,948,DevOps Engineer,Testing,0,0.29924827159221995,0
+2,SBERT-mpnet-base-v2,MNRL,111,633,DevOps Engineer,DotNet Developer,0,0.5015956183673334,1
+2,SBERT-mpnet-base-v2,MNRL,112,595,DevOps Engineer,DevOps Engineer,1,0.447906078807123,1
+2,SBERT-mpnet-base-v2,MNRL,112,499,DevOps Engineer,Business Analyst,0,0.28621326391130064,0
+2,SBERT-mpnet-base-v2,MNRL,112,1017,DevOps Engineer,Blockchain,0,0.34259263953357705,0
+2,SBERT-mpnet-base-v2,MNRL,114,579,DevOps Engineer,DevOps Engineer,1,0.3597142263718229,0
+2,SBERT-mpnet-base-v2,MNRL,114,865,DevOps Engineer,PMO,0,0.3474872055735126,0
+2,SBERT-mpnet-base-v2,MNRL,114,912,DevOps Engineer,SAP Developer,0,0.2945263130130275,0
+2,SBERT-mpnet-base-v2,MNRL,115,601,DevOps Engineer,DevOps Engineer,1,0.397097683284945,0
+2,SBERT-mpnet-base-v2,MNRL,115,811,DevOps Engineer,Network Security Engineer,0,0.14801774013906888,0
+2,SBERT-mpnet-base-v2,MNRL,115,1000,DevOps Engineer,Web Designing,0,0.15173361331324756,0
+2,SBERT-mpnet-base-v2,MNRL,134,563,Database,Database,1,0.7100373487836077,1
+2,SBERT-mpnet-base-v2,MNRL,134,834,Database,Network Security Engineer,0,0.18986127295192978,0
+2,SBERT-mpnet-base-v2,MNRL,134,1002,Database,Web Designing,0,0.13801780783102682,0
+2,SBERT-mpnet-base-v2,MNRL,138,709,Hadoop,Hadoop,1,0.45526032436466934,1
+2,SBERT-mpnet-base-v2,MNRL,138,637,Hadoop,ETL Developer,0,0.5543050856552914,1
+2,SBERT-mpnet-base-v2,MNRL,138,609,Hadoop,DotNet Developer,0,0.15459962813430075,0
+2,SBERT-mpnet-base-v2,MNRL,139,707,Hadoop,Hadoop,1,0.6010115178822416,1
+2,SBERT-mpnet-base-v2,MNRL,139,586,Hadoop,DevOps Engineer,0,0.31217502255439084,0
+2,SBERT-mpnet-base-v2,MNRL,139,499,Hadoop,Business Analyst,0,0.2279978277479236,0
+2,SBERT-mpnet-base-v2,MNRL,140,703,Hadoop,Hadoop,1,0.5836767198215181,1
+2,SBERT-mpnet-base-v2,MNRL,140,1057,Hadoop,Arts,0,0.15447350082303332,0
+2,SBERT-mpnet-base-v2,MNRL,140,599,Hadoop,DevOps Engineer,0,0.2804857498676325,0
+2,SBERT-mpnet-base-v2,MNRL,141,701,Hadoop,Hadoop,1,0.7114889647452755,1
+2,SBERT-mpnet-base-v2,MNRL,141,1054,Hadoop,DotNet Developer,0,0.38145378091564597,0
+2,SBERT-mpnet-base-v2,MNRL,141,539,Hadoop,Data Science,0,0.5072289999266331,1
+2,SBERT-mpnet-base-v2,MNRL,143,1014,ETL Developer,ETL Developer,1,0.5323685753180905,1
+2,SBERT-mpnet-base-v2,MNRL,143,676,ETL Developer,HR,0,0.10360014502465806,0
+2,SBERT-mpnet-base-v2,MNRL,143,723,ETL Developer,Health and fitness,0,0.03513329323049073,0
+2,SBERT-mpnet-base-v2,MNRL,144,639,ETL Developer,ETL Developer,1,0.5766074529633473,1
+2,SBERT-mpnet-base-v2,MNRL,144,1086,ETL Developer,Automation Testing,0,0.27637915927155643,0
+2,SBERT-mpnet-base-v2,MNRL,144,875,ETL Developer,PMO,0,0.18217949213244064,0
+2,SBERT-mpnet-base-v2,MNRL,145,636,ETL Developer,ETL Developer,1,0.4784418197459968,1
+2,SBERT-mpnet-base-v2,MNRL,145,468,ETL Developer,Advocate,0,0.029690880309226786,0
+2,SBERT-mpnet-base-v2,MNRL,145,1086,ETL Developer,Automation Testing,0,0.17123147665305866,0
+2,SBERT-mpnet-base-v2,MNRL,149,627,DotNet Developer,DotNet Developer,1,0.5278983365307263,1
+2,SBERT-mpnet-base-v2,MNRL,149,738,DotNet Developer,Health and fitness,0,0.14784854323404067,0
+2,SBERT-mpnet-base-v2,MNRL,149,1041,DotNet Developer,Python Developer,0,0.3743524805866356,0
+2,SBERT-mpnet-base-v2,MNRL,153,628,DotNet Developer,DotNet Developer,1,0.4952567210570878,1
+2,SBERT-mpnet-base-v2,MNRL,153,600,DotNet Developer,DevOps Engineer,0,0.32379643140724185,0
+2,SBERT-mpnet-base-v2,MNRL,153,737,DotNet Developer,Health and fitness,0,0.09627858715722079,0
+2,SBERT-mpnet-base-v2,MNRL,156,1017,Blockchain,Blockchain,1,0.6446251668887664,1
+2,SBERT-mpnet-base-v2,MNRL,156,1107,Blockchain,Civil Engineer,0,0.24220034579430058,0
+2,SBERT-mpnet-base-v2,MNRL,156,1009,Blockchain,ETL Developer,0,0.1869000024315081,0
+2,SBERT-mpnet-base-v2,MNRL,157,1017,Blockchain,Blockchain,1,0.5896171678588769,1
+2,SBERT-mpnet-base-v2,MNRL,157,1021,Blockchain,PMO,0,0.19299961418614622,0
+2,SBERT-mpnet-base-v2,MNRL,157,466,Blockchain,Advocate,0,0.09524452258727908,0
+2,SBERT-mpnet-base-v2,MNRL,159,1071,Testing,Testing,1,0.2606635082760551,0
+2,SBERT-mpnet-base-v2,MNRL,159,841,Testing,Operations Manager,0,0.15038454003481763,0
+2,SBERT-mpnet-base-v2,MNRL,159,559,Testing,Data Science,0,0.12990146808227748,0
+2,SBERT-mpnet-base-v2,MNRL,160,947,Testing,Testing,1,0.3033910723763704,0
+2,SBERT-mpnet-base-v2,MNRL,160,795,Testing,Mechanical Engineer,0,0.28051041239559793,0
+2,SBERT-mpnet-base-v2,MNRL,160,1009,Testing,ETL Developer,0,0.15826404604549998,0
+2,SBERT-MiniLM-L6-v2,MNRL,2,536,Data Science,Data Science,1,0.23837604494932216,0
+2,SBERT-MiniLM-L6-v2,MNRL,2,1080,Data Science,Database,0,0.23532843456163152,0
+2,SBERT-MiniLM-L6-v2,MNRL,2,1036,Data Science,Sales,0,0.26129664476720127,0
+2,SBERT-MiniLM-L6-v2,MNRL,3,553,Data Science,Data Science,1,0.4770949844568595,1
+2,SBERT-MiniLM-L6-v2,MNRL,3,468,Data Science,Advocate,0,-0.07091074889092583,0
+2,SBERT-MiniLM-L6-v2,MNRL,3,786,Data Science,Mechanical Engineer,0,0.1577362186927575,0
+2,SBERT-MiniLM-L6-v2,MNRL,5,534,Data Science,Data Science,1,0.31450803615431305,0
+2,SBERT-MiniLM-L6-v2,MNRL,5,901,Data Science,SAP Developer,0,0.13553449717980934,0
+2,SBERT-MiniLM-L6-v2,MNRL,5,516,Data Science,Civil Engineer,0,0.1795409291334632,0
+2,SBERT-MiniLM-L6-v2,MNRL,6,540,Data Science,Data Science,1,0.5207186320152369,1
+2,SBERT-MiniLM-L6-v2,MNRL,6,1114,Data Science,Java Developer,0,0.20618681172991765,0
+2,SBERT-MiniLM-L6-v2,MNRL,6,897,Data Science,Python Developer,0,0.3020729340343913,0
+2,SBERT-MiniLM-L6-v2,MNRL,12,689,HR,HR,1,0.4471465904093118,1
+2,SBERT-MiniLM-L6-v2,MNRL,12,907,HR,SAP Developer,0,0.2575487470568392,0
+2,SBERT-MiniLM-L6-v2,MNRL,12,511,HR,Civil Engineer,0,0.3399194519258675,1
+2,SBERT-MiniLM-L6-v2,MNRL,13,677,HR,HR,1,0.4004026838124015,1
+2,SBERT-MiniLM-L6-v2,MNRL,13,537,HR,Data Science,0,0.2517940866296871,0
+2,SBERT-MiniLM-L6-v2,MNRL,13,870,HR,PMO,0,0.13777678966607726,0
+2,SBERT-MiniLM-L6-v2,MNRL,14,678,HR,HR,1,0.4619825974851572,1
+2,SBERT-MiniLM-L6-v2,MNRL,14,634,HR,ETL Developer,0,0.0967344684733525,0
+2,SBERT-MiniLM-L6-v2,MNRL,14,743,HR,Health and fitness,0,0.18301708730920754,0
+2,SBERT-MiniLM-L6-v2,MNRL,23,446,Advocate,Advocate,1,0.5372862323234011,1
+2,SBERT-MiniLM-L6-v2,MNRL,23,932,Advocate,Sales,0,0.09266083433070642,0
+2,SBERT-MiniLM-L6-v2,MNRL,23,844,Advocate,Operations Manager,0,0.11515656280133274,0
+2,SBERT-MiniLM-L6-v2,MNRL,24,460,Advocate,Advocate,1,0.4464301865237305,1
+2,SBERT-MiniLM-L6-v2,MNRL,24,1110,Advocate,Electrical Engineering,0,0.10212512075792057,0
+2,SBERT-MiniLM-L6-v2,MNRL,24,1022,Advocate,Arts,0,0.09622331932944199,0
+2,SBERT-MiniLM-L6-v2,MNRL,25,448,Advocate,Advocate,1,0.4488700151069416,1
+2,SBERT-MiniLM-L6-v2,MNRL,25,861,Advocate,Operations Manager,0,0.09359262732053772,0
+2,SBERT-MiniLM-L6-v2,MNRL,25,901,Advocate,SAP Developer,0,0.11639813986525678,0
+2,SBERT-MiniLM-L6-v2,MNRL,29,451,Advocate,Advocate,1,0.29749831071650185,0
+2,SBERT-MiniLM-L6-v2,MNRL,29,598,Advocate,DevOps Engineer,0,-0.005727558687721932,0
+2,SBERT-MiniLM-L6-v2,MNRL,29,530,Advocate,Data Science,0,0.15401556056720722,0
+2,SBERT-MiniLM-L6-v2,MNRL,35,1081,Arts,Arts,1,0.20975331689701315,0
+2,SBERT-MiniLM-L6-v2,MNRL,35,1024,Arts,Operations Manager,0,0.07355601212445438,0
+2,SBERT-MiniLM-L6-v2,MNRL,35,910,Arts,SAP Developer,0,0.12028808113950902,0
+2,SBERT-MiniLM-L6-v2,MNRL,41,786,Mechanical Engineer,Mechanical Engineer,1,0.2954869481539148,0
+2,SBERT-MiniLM-L6-v2,MNRL,41,1005,Mechanical Engineer,Testing,0,0.09532231995154569,0
+2,SBERT-MiniLM-L6-v2,MNRL,41,1058,Mechanical Engineer,Civil Engineer,0,0.29700503228684505,0
+2,SBERT-MiniLM-L6-v2,MNRL,42,798,Mechanical Engineer,Mechanical Engineer,1,0.295432534980501,0
+2,SBERT-MiniLM-L6-v2,MNRL,42,996,Mechanical Engineer,Web Designing,0,0.03412493986504798,0
+2,SBERT-MiniLM-L6-v2,MNRL,42,909,Mechanical Engineer,SAP Developer,0,0.05726634022568851,0
+2,SBERT-MiniLM-L6-v2,MNRL,44,801,Mechanical Engineer,Mechanical Engineer,1,0.25630453185327673,0
+2,SBERT-MiniLM-L6-v2,MNRL,44,915,Mechanical Engineer,Sales,0,0.1673980479060702,0
+2,SBERT-MiniLM-L6-v2,MNRL,44,1099,Mechanical Engineer,DevOps Engineer,0,0.06709509027606478,0
+2,SBERT-MiniLM-L6-v2,MNRL,45,1084,Sales,Sales,1,0.3249844369117863,0
+2,SBERT-MiniLM-L6-v2,MNRL,45,522,Sales,Civil Engineer,0,0.15031499711491075,0
+2,SBERT-MiniLM-L6-v2,MNRL,45,1017,Sales,Blockchain,0,0.003942276426572259,0
+2,SBERT-MiniLM-L6-v2,MNRL,48,1048,Sales,Sales,1,0.34272916939553266,1
+2,SBERT-MiniLM-L6-v2,MNRL,48,475,Sales,Business Analyst,0,0.3353599191141188,1
+2,SBERT-MiniLM-L6-v2,MNRL,48,943,Sales,Testing,0,0.048825759215947104,0
+2,SBERT-MiniLM-L6-v2,MNRL,54,1046,Health and fitness,Health and fitness,1,0.14635455428845898,0
+2,SBERT-MiniLM-L6-v2,MNRL,54,566,Health and fitness,Database,0,0.1445700731765254,0
+2,SBERT-MiniLM-L6-v2,MNRL,54,872,Health and fitness,PMO,0,0.21347469939986558,0
+2,SBERT-MiniLM-L6-v2,MNRL,64,751,Java Developer,Java Developer,1,0.5488748923255261,1
+2,SBERT-MiniLM-L6-v2,MNRL,64,907,Java Developer,SAP Developer,0,0.19279465776140792,0
+2,SBERT-MiniLM-L6-v2,MNRL,64,552,Java Developer,Data Science,0,0.1966647021629819,0
+2,SBERT-MiniLM-L6-v2,MNRL,65,748,Java Developer,Java Developer,1,0.4565369142645161,1
+2,SBERT-MiniLM-L6-v2,MNRL,65,1070,Java Developer,Health and fitness,0,0.1063915561215711,0
+2,SBERT-MiniLM-L6-v2,MNRL,65,603,Java Developer,DevOps Engineer,0,0.24367489369591697,0
+2,SBERT-MiniLM-L6-v2,MNRL,66,770,Java Developer,Java Developer,1,0.4629226722456707,1
+2,SBERT-MiniLM-L6-v2,MNRL,66,569,Java Developer,Database,0,0.07776017653388251,0
+2,SBERT-MiniLM-L6-v2,MNRL,66,527,Java Developer,Civil Engineer,0,0.12274428096106516,0
+2,SBERT-MiniLM-L6-v2,MNRL,77,473,Business Analyst,Business Analyst,1,0.4869639193719534,1
+2,SBERT-MiniLM-L6-v2,MNRL,77,602,Business Analyst,DevOps Engineer,0,0.28384028770759373,0
+2,SBERT-MiniLM-L6-v2,MNRL,77,1029,Business Analyst,Arts,0,0.013961006858591522,0
+2,SBERT-MiniLM-L6-v2,MNRL,78,490,Business Analyst,Business Analyst,1,0.3097871581460606,0
+2,SBERT-MiniLM-L6-v2,MNRL,78,1038,Business Analyst,Automation Testing,0,0.4300573497462995,1
+2,SBERT-MiniLM-L6-v2,MNRL,78,1043,Business Analyst,Arts,0,-0.03136065861094517,0
+2,SBERT-MiniLM-L6-v2,MNRL,79,483,Business Analyst,Business Analyst,1,0.36358697265116413,1
+2,SBERT-MiniLM-L6-v2,MNRL,79,648,Business Analyst,Electrical Engineering,0,0.19481909166164327,0
+2,SBERT-MiniLM-L6-v2,MNRL,79,1102,Business Analyst,Sales,0,0.21349390904724988,0
+2,SBERT-MiniLM-L6-v2,MNRL,85,905,SAP Developer,SAP Developer,1,0.5745929032688163,1
+2,SBERT-MiniLM-L6-v2,MNRL,85,1056,SAP Developer,Blockchain,0,0.2571478929197027,0
+2,SBERT-MiniLM-L6-v2,MNRL,85,961,SAP Developer,Testing,0,0.301125407014154,0
+2,SBERT-MiniLM-L6-v2,MNRL,91,1038,Automation Testing,Automation Testing,1,0.5178948679689992,1
+2,SBERT-MiniLM-L6-v2,MNRL,91,443,Automation Testing,Advocate,0,0.03434995091981449,0
+2,SBERT-MiniLM-L6-v2,MNRL,91,973,Automation Testing,Web Designing,0,0.17204373051416505,0
+2,SBERT-MiniLM-L6-v2,MNRL,93,1038,Automation Testing,Automation Testing,1,0.4992169524792272,1
+2,SBERT-MiniLM-L6-v2,MNRL,93,1056,Automation Testing,Blockchain,0,0.016950587185553978,0
+2,SBERT-MiniLM-L6-v2,MNRL,93,1016,Automation Testing,Arts,0,0.04352629808362306,0
+2,SBERT-MiniLM-L6-v2,MNRL,94,1069,Electrical Engineering,Electrical Engineering,1,0.5120998740856448,1
+2,SBERT-MiniLM-L6-v2,MNRL,94,874,Electrical Engineering,PMO,0,0.1640076030280761,0
+2,SBERT-MiniLM-L6-v2,MNRL,94,904,Electrical Engineering,SAP Developer,0,0.21619615224542185,0
+2,SBERT-MiniLM-L6-v2,MNRL,98,650,Electrical Engineering,Electrical Engineering,1,0.33796062067166394,1
+2,SBERT-MiniLM-L6-v2,MNRL,98,635,Electrical Engineering,ETL Developer,0,-0.030109206386537548,0
+2,SBERT-MiniLM-L6-v2,MNRL,98,1115,Electrical Engineering,Python Developer,0,-0.025374224143556216,0
+2,SBERT-MiniLM-L6-v2,MNRL,99,836,Operations Manager,Operations Manager,1,0.25702592415955755,0
+2,SBERT-MiniLM-L6-v2,MNRL,99,1090,Operations Manager,PMO,0,0.38508241268892024,1
+2,SBERT-MiniLM-L6-v2,MNRL,99,510,Operations Manager,Civil Engineer,0,0.19687398712500928,0
+2,SBERT-MiniLM-L6-v2,MNRL,100,855,Operations Manager,Operations Manager,1,0.36030582871326405,1
+2,SBERT-MiniLM-L6-v2,MNRL,100,1055,Operations Manager,Health and fitness,0,0.06769838020190329,0
+2,SBERT-MiniLM-L6-v2,MNRL,100,1090,Operations Manager,PMO,0,0.2587402271991077,0
+2,SBERT-MiniLM-L6-v2,MNRL,106,895,Python Developer,Python Developer,1,0.5375240392696934,1
+2,SBERT-MiniLM-L6-v2,MNRL,106,1038,Python Developer,Automation Testing,0,0.20986630370597376,0
+2,SBERT-MiniLM-L6-v2,MNRL,106,1050,Python Developer,Network Security Engineer,0,0.11156488446598783,0
+2,SBERT-MiniLM-L6-v2,MNRL,111,588,DevOps Engineer,DevOps Engineer,1,0.571782002274084,1
+2,SBERT-MiniLM-L6-v2,MNRL,111,948,DevOps Engineer,Testing,0,0.3569755902253772,1
+2,SBERT-MiniLM-L6-v2,MNRL,111,633,DevOps Engineer,DotNet Developer,0,0.5267486116197866,1
+2,SBERT-MiniLM-L6-v2,MNRL,112,595,DevOps Engineer,DevOps Engineer,1,0.37878255690449,1
+2,SBERT-MiniLM-L6-v2,MNRL,112,499,DevOps Engineer,Business Analyst,0,0.12743443437589916,0
+2,SBERT-MiniLM-L6-v2,MNRL,112,1017,DevOps Engineer,Blockchain,0,0.20464781881589852,0
+2,SBERT-MiniLM-L6-v2,MNRL,114,579,DevOps Engineer,DevOps Engineer,1,0.4451127105860336,1
+2,SBERT-MiniLM-L6-v2,MNRL,114,865,DevOps Engineer,PMO,0,0.35943142398643596,1
+2,SBERT-MiniLM-L6-v2,MNRL,114,912,DevOps Engineer,SAP Developer,0,0.2811527673910948,0
+2,SBERT-MiniLM-L6-v2,MNRL,115,601,DevOps Engineer,DevOps Engineer,1,0.3677364547394247,1
+2,SBERT-MiniLM-L6-v2,MNRL,115,811,DevOps Engineer,Network Security Engineer,0,0.13310903229460627,0
+2,SBERT-MiniLM-L6-v2,MNRL,115,1000,DevOps Engineer,Web Designing,0,0.00575893938953488,0
+2,SBERT-MiniLM-L6-v2,MNRL,134,563,Database,Database,1,0.5275489479488983,1
+2,SBERT-MiniLM-L6-v2,MNRL,134,834,Database,Network Security Engineer,0,0.26330281706068426,0
+2,SBERT-MiniLM-L6-v2,MNRL,134,1002,Database,Web Designing,0,0.17525180678049299,0
+2,SBERT-MiniLM-L6-v2,MNRL,138,709,Hadoop,Hadoop,1,0.36509770738435027,1
+2,SBERT-MiniLM-L6-v2,MNRL,138,637,Hadoop,ETL Developer,0,0.3241216590871616,0
+2,SBERT-MiniLM-L6-v2,MNRL,138,609,Hadoop,DotNet Developer,0,0.08806540948976668,0
+2,SBERT-MiniLM-L6-v2,MNRL,139,707,Hadoop,Hadoop,1,0.49096891713210017,1
+2,SBERT-MiniLM-L6-v2,MNRL,139,586,Hadoop,DevOps Engineer,0,0.41079266291621463,1
+2,SBERT-MiniLM-L6-v2,MNRL,139,499,Hadoop,Business Analyst,0,0.05121559953026145,0
+2,SBERT-MiniLM-L6-v2,MNRL,140,703,Hadoop,Hadoop,1,0.619351290798067,1
+2,SBERT-MiniLM-L6-v2,MNRL,140,1057,Hadoop,Arts,0,0.05328751230474601,0
+2,SBERT-MiniLM-L6-v2,MNRL,140,599,Hadoop,DevOps Engineer,0,0.3660862165592952,1
+2,SBERT-MiniLM-L6-v2,MNRL,141,701,Hadoop,Hadoop,1,0.5555880916368877,1
+2,SBERT-MiniLM-L6-v2,MNRL,141,1054,Hadoop,DotNet Developer,0,0.31814911560979625,0
+2,SBERT-MiniLM-L6-v2,MNRL,141,539,Hadoop,Data Science,0,0.36317958068013667,1
+2,SBERT-MiniLM-L6-v2,MNRL,143,1014,ETL Developer,ETL Developer,1,0.528675744210707,1
+2,SBERT-MiniLM-L6-v2,MNRL,143,676,ETL Developer,HR,0,0.1236186418594822,0
+2,SBERT-MiniLM-L6-v2,MNRL,143,723,ETL Developer,Health and fitness,0,0.09240846110601957,0
+2,SBERT-MiniLM-L6-v2,MNRL,144,639,ETL Developer,ETL Developer,1,0.4436612021969402,1
+2,SBERT-MiniLM-L6-v2,MNRL,144,1086,ETL Developer,Automation Testing,0,0.26268213603625573,0
+2,SBERT-MiniLM-L6-v2,MNRL,144,875,ETL Developer,PMO,0,0.27250303809893456,0
+2,SBERT-MiniLM-L6-v2,MNRL,145,636,ETL Developer,ETL Developer,1,0.38946487157537707,1
+2,SBERT-MiniLM-L6-v2,MNRL,145,468,ETL Developer,Advocate,0,0.027272296164938856,0
+2,SBERT-MiniLM-L6-v2,MNRL,145,1086,ETL Developer,Automation Testing,0,0.20310968147337,0
+2,SBERT-MiniLM-L6-v2,MNRL,149,627,DotNet Developer,DotNet Developer,1,0.4215738334979712,1
+2,SBERT-MiniLM-L6-v2,MNRL,149,738,DotNet Developer,Health and fitness,0,0.13664256725603513,0
+2,SBERT-MiniLM-L6-v2,MNRL,149,1041,DotNet Developer,Python Developer,0,0.22294771298114222,0
+2,SBERT-MiniLM-L6-v2,MNRL,153,628,DotNet Developer,DotNet Developer,1,0.4467262159739137,1
+2,SBERT-MiniLM-L6-v2,MNRL,153,600,DotNet Developer,DevOps Engineer,0,0.17725122168208554,0
+2,SBERT-MiniLM-L6-v2,MNRL,153,737,DotNet Developer,Health and fitness,0,-0.009030599993029888,0
+2,SBERT-MiniLM-L6-v2,MNRL,156,1017,Blockchain,Blockchain,1,0.4643575891191193,1
+2,SBERT-MiniLM-L6-v2,MNRL,156,1107,Blockchain,Civil Engineer,0,0.211724298383894,0
+2,SBERT-MiniLM-L6-v2,MNRL,156,1009,Blockchain,ETL Developer,0,0.20584847620906033,0
+2,SBERT-MiniLM-L6-v2,MNRL,157,1017,Blockchain,Blockchain,1,0.4767493502118338,1
+2,SBERT-MiniLM-L6-v2,MNRL,157,1021,Blockchain,PMO,0,0.05764161076169874,0
+2,SBERT-MiniLM-L6-v2,MNRL,157,466,Blockchain,Advocate,0,-0.003772769936978057,0
+2,SBERT-MiniLM-L6-v2,MNRL,159,1071,Testing,Testing,1,0.19324003158345807,0
+2,SBERT-MiniLM-L6-v2,MNRL,159,841,Testing,Operations Manager,0,0.13280135826130104,0
+2,SBERT-MiniLM-L6-v2,MNRL,159,559,Testing,Data Science,0,0.0407275671174471,0
+2,SBERT-MiniLM-L6-v2,MNRL,160,947,Testing,Testing,1,0.09062703355957852,0
+2,SBERT-MiniLM-L6-v2,MNRL,160,795,Testing,Mechanical Engineer,0,0.11240484169615747,0
+2,SBERT-MiniLM-L6-v2,MNRL,160,1009,Testing,ETL Developer,0,0.1836564716581551,0
+2,JobBERT-v2,MNRL,2,536,Data Science,Data Science,1,0.41640979200036127,0
+2,JobBERT-v2,MNRL,2,1080,Data Science,Database,0,0.3001011751128233,0
+2,JobBERT-v2,MNRL,2,1036,Data Science,Sales,0,0.27506861223823886,0
+2,JobBERT-v2,MNRL,3,553,Data Science,Data Science,1,0.7027071026422821,1
+2,JobBERT-v2,MNRL,3,468,Data Science,Advocate,0,0.1161955345191035,0
+2,JobBERT-v2,MNRL,3,786,Data Science,Mechanical Engineer,0,0.17708659438996463,0
+2,JobBERT-v2,MNRL,5,534,Data Science,Data Science,1,0.3802042451554878,0
+2,JobBERT-v2,MNRL,5,901,Data Science,SAP Developer,0,0.178569875196689,0
+2,JobBERT-v2,MNRL,5,516,Data Science,Civil Engineer,0,0.15865856086123817,0
+2,JobBERT-v2,MNRL,6,540,Data Science,Data Science,1,0.615832172098662,1
+2,JobBERT-v2,MNRL,6,1114,Data Science,Java Developer,0,0.2606225590761866,0
+2,JobBERT-v2,MNRL,6,897,Data Science,Python Developer,0,0.41039082757965495,0
+2,JobBERT-v2,MNRL,12,689,HR,HR,1,0.6325756834659753,1
+2,JobBERT-v2,MNRL,12,907,HR,SAP Developer,0,0.19772549917519416,0
+2,JobBERT-v2,MNRL,12,511,HR,Civil Engineer,0,0.126828635518171,0
+2,JobBERT-v2,MNRL,13,677,HR,HR,1,0.5342616648310204,1
+2,JobBERT-v2,MNRL,13,537,HR,Data Science,0,0.4121491542126775,0
+2,JobBERT-v2,MNRL,13,870,HR,PMO,0,0.211143017939736,0
+2,JobBERT-v2,MNRL,14,678,HR,HR,1,0.6875486180624747,1
+2,JobBERT-v2,MNRL,14,634,HR,ETL Developer,0,0.15625221511895335,0
+2,JobBERT-v2,MNRL,14,743,HR,Health and fitness,0,0.259536476607175,0
+2,JobBERT-v2,MNRL,23,446,Advocate,Advocate,1,0.510905394914636,1
+2,JobBERT-v2,MNRL,23,932,Advocate,Sales,0,0.21699882166168152,0
+2,JobBERT-v2,MNRL,23,844,Advocate,Operations Manager,0,0.192714231488112,0
+2,JobBERT-v2,MNRL,24,460,Advocate,Advocate,1,0.4736121116852528,1
+2,JobBERT-v2,MNRL,24,1110,Advocate,Electrical Engineering,0,0.19737899862772118,0
+2,JobBERT-v2,MNRL,24,1022,Advocate,Arts,0,0.10155840167353956,0
+2,JobBERT-v2,MNRL,25,448,Advocate,Advocate,1,0.6452640800926965,1
+2,JobBERT-v2,MNRL,25,861,Advocate,Operations Manager,0,0.20373609045638633,0
+2,JobBERT-v2,MNRL,25,901,Advocate,SAP Developer,0,0.14751538310940876,0
+2,JobBERT-v2,MNRL,29,451,Advocate,Advocate,1,0.4769115867982897,1
+2,JobBERT-v2,MNRL,29,598,Advocate,DevOps Engineer,0,0.1313956032616458,0
+2,JobBERT-v2,MNRL,29,530,Advocate,Data Science,0,0.17131521334769995,0
+2,JobBERT-v2,MNRL,35,1081,Arts,Arts,1,0.40969864944863077,0
+2,JobBERT-v2,MNRL,35,1024,Arts,Operations Manager,0,0.23780423377449106,0
+2,JobBERT-v2,MNRL,35,910,Arts,SAP Developer,0,0.24772745858753173,0
+2,JobBERT-v2,MNRL,41,786,Mechanical Engineer,Mechanical Engineer,1,0.35577559504156436,0
+2,JobBERT-v2,MNRL,41,1005,Mechanical Engineer,Testing,0,0.2109426342396532,0
+2,JobBERT-v2,MNRL,41,1058,Mechanical Engineer,Civil Engineer,0,0.40943210751442205,0
+2,JobBERT-v2,MNRL,42,798,Mechanical Engineer,Mechanical Engineer,1,0.45487463612434054,1
+2,JobBERT-v2,MNRL,42,996,Mechanical Engineer,Web Designing,0,0.1804788227140888,0
+2,JobBERT-v2,MNRL,42,909,Mechanical Engineer,SAP Developer,0,0.1392220272135134,0
+2,JobBERT-v2,MNRL,44,801,Mechanical Engineer,Mechanical Engineer,1,0.5282331706197312,1
+2,JobBERT-v2,MNRL,44,915,Mechanical Engineer,Sales,0,0.2132591987086226,0
+2,JobBERT-v2,MNRL,44,1099,Mechanical Engineer,DevOps Engineer,0,0.27923148013668553,0
+2,JobBERT-v2,MNRL,45,1084,Sales,Sales,1,0.4730422056399285,1
+2,JobBERT-v2,MNRL,45,522,Sales,Civil Engineer,0,0.13098481411936588,0
+2,JobBERT-v2,MNRL,45,1017,Sales,Blockchain,0,0.1518623889513435,0
+2,JobBERT-v2,MNRL,48,1048,Sales,Sales,1,0.3923075563377829,0
+2,JobBERT-v2,MNRL,48,475,Sales,Business Analyst,0,0.22337206338868557,0
+2,JobBERT-v2,MNRL,48,943,Sales,Testing,0,0.11835533858161493,0
+2,JobBERT-v2,MNRL,54,1046,Health and fitness,Health and fitness,1,0.24857733908585522,0
+2,JobBERT-v2,MNRL,54,566,Health and fitness,Database,0,0.1467672836583171,0
+2,JobBERT-v2,MNRL,54,872,Health and fitness,PMO,0,0.1929548773305064,0
+2,JobBERT-v2,MNRL,64,751,Java Developer,Java Developer,1,0.6273774107888396,1
+2,JobBERT-v2,MNRL,64,907,Java Developer,SAP Developer,0,0.17986342401295216,0
+2,JobBERT-v2,MNRL,64,552,Java Developer,Data Science,0,0.19917291538076531,0
+2,JobBERT-v2,MNRL,65,748,Java Developer,Java Developer,1,0.7245140002025714,1
+2,JobBERT-v2,MNRL,65,1070,Java Developer,Health and fitness,0,0.11992555520755728,0
+2,JobBERT-v2,MNRL,65,603,Java Developer,DevOps Engineer,0,0.3941260260982174,0
+2,JobBERT-v2,MNRL,66,770,Java Developer,Java Developer,1,0.5854101458486412,1
+2,JobBERT-v2,MNRL,66,569,Java Developer,Database,0,0.2537848895583931,0
+2,JobBERT-v2,MNRL,66,527,Java Developer,Civil Engineer,0,0.14139557872521125,0
+2,JobBERT-v2,MNRL,77,473,Business Analyst,Business Analyst,1,0.6239674924104517,1
+2,JobBERT-v2,MNRL,77,602,Business Analyst,DevOps Engineer,0,0.32668903372599584,0
+2,JobBERT-v2,MNRL,77,1029,Business Analyst,Arts,0,0.13952127829072594,0
+2,JobBERT-v2,MNRL,78,490,Business Analyst,Business Analyst,1,0.66668940248523,1
+2,JobBERT-v2,MNRL,78,1038,Business Analyst,Automation Testing,0,0.4930270065657408,1
+2,JobBERT-v2,MNRL,78,1043,Business Analyst,Arts,0,0.16599244645952702,0
+2,JobBERT-v2,MNRL,79,483,Business Analyst,Business Analyst,1,0.543470295159454,1
+2,JobBERT-v2,MNRL,79,648,Business Analyst,Electrical Engineering,0,0.13422656590993823,0
+2,JobBERT-v2,MNRL,79,1102,Business Analyst,Sales,0,0.15901738279372596,0
+2,JobBERT-v2,MNRL,85,905,SAP Developer,SAP Developer,1,0.650168006808846,1
+2,JobBERT-v2,MNRL,85,1056,SAP Developer,Blockchain,0,0.21570004244452945,0
+2,JobBERT-v2,MNRL,85,961,SAP Developer,Testing,0,0.23274521774003679,0
+2,JobBERT-v2,MNRL,91,1038,Automation Testing,Automation Testing,1,0.6453626034969546,1
+2,JobBERT-v2,MNRL,91,443,Automation Testing,Advocate,0,0.09334672277177382,0
+2,JobBERT-v2,MNRL,91,973,Automation Testing,Web Designing,0,0.2096172333777937,0
+2,JobBERT-v2,MNRL,93,1038,Automation Testing,Automation Testing,1,0.7244126995763817,1
+2,JobBERT-v2,MNRL,93,1056,Automation Testing,Blockchain,0,0.22916483632145185,0
+2,JobBERT-v2,MNRL,93,1016,Automation Testing,Arts,0,0.2633877506056754,0
+2,JobBERT-v2,MNRL,94,1069,Electrical Engineering,Electrical Engineering,1,0.5413118853280209,1
+2,JobBERT-v2,MNRL,94,874,Electrical Engineering,PMO,0,0.2318875351172888,0
+2,JobBERT-v2,MNRL,94,904,Electrical Engineering,SAP Developer,0,0.23164593059551006,0
+2,JobBERT-v2,MNRL,98,650,Electrical Engineering,Electrical Engineering,1,0.37285243326958084,0
+2,JobBERT-v2,MNRL,98,635,Electrical Engineering,ETL Developer,0,0.20682758666939893,0
+2,JobBERT-v2,MNRL,98,1115,Electrical Engineering,Python Developer,0,0.22540460214792463,0
+2,JobBERT-v2,MNRL,99,836,Operations Manager,Operations Manager,1,0.4042601609996765,0
+2,JobBERT-v2,MNRL,99,1090,Operations Manager,PMO,0,0.44708702296891883,1
+2,JobBERT-v2,MNRL,99,510,Operations Manager,Civil Engineer,0,0.12648460197094755,0
+2,JobBERT-v2,MNRL,100,855,Operations Manager,Operations Manager,1,0.572318672139908,1
+2,JobBERT-v2,MNRL,100,1055,Operations Manager,Health and fitness,0,0.13183071075308878,0
+2,JobBERT-v2,MNRL,100,1090,Operations Manager,PMO,0,0.39123799442751744,0
+2,JobBERT-v2,MNRL,106,895,Python Developer,Python Developer,1,0.7121305537229119,1
+2,JobBERT-v2,MNRL,106,1038,Python Developer,Automation Testing,0,0.34352046928661323,0
+2,JobBERT-v2,MNRL,106,1050,Python Developer,Network Security Engineer,0,0.16564346444171124,0
+2,JobBERT-v2,MNRL,111,588,DevOps Engineer,DevOps Engineer,1,0.6822872057573764,1
+2,JobBERT-v2,MNRL,111,948,DevOps Engineer,Testing,0,0.4741272103389004,1
+2,JobBERT-v2,MNRL,111,633,DevOps Engineer,DotNet Developer,0,0.48781989231424233,1
+2,JobBERT-v2,MNRL,112,595,DevOps Engineer,DevOps Engineer,1,0.48697141272977146,1
+2,JobBERT-v2,MNRL,112,499,DevOps Engineer,Business Analyst,0,0.35911985952422976,0
+2,JobBERT-v2,MNRL,112,1017,DevOps Engineer,Blockchain,0,0.3393439335349603,0
+2,JobBERT-v2,MNRL,114,579,DevOps Engineer,DevOps Engineer,1,0.38918194026829617,0
+2,JobBERT-v2,MNRL,114,865,DevOps Engineer,PMO,0,0.47493276360955244,1
+2,JobBERT-v2,MNRL,114,912,DevOps Engineer,SAP Developer,0,0.23637494823846855,0
+2,JobBERT-v2,MNRL,115,601,DevOps Engineer,DevOps Engineer,1,0.3431964028642714,0
+2,JobBERT-v2,MNRL,115,811,DevOps Engineer,Network Security Engineer,0,0.17749974890634,0
+2,JobBERT-v2,MNRL,115,1000,DevOps Engineer,Web Designing,0,0.18169567544381135,0
+2,JobBERT-v2,MNRL,134,563,Database,Database,1,0.8178458386094141,1
+2,JobBERT-v2,MNRL,134,834,Database,Network Security Engineer,0,0.22567647398865356,0
+2,JobBERT-v2,MNRL,134,1002,Database,Web Designing,0,0.3714223189594883,0
+2,JobBERT-v2,MNRL,138,709,Hadoop,Hadoop,1,0.5543911032615333,1
+2,JobBERT-v2,MNRL,138,637,Hadoop,ETL Developer,0,0.5273105057986618,1
+2,JobBERT-v2,MNRL,138,609,Hadoop,DotNet Developer,0,0.16443868329570205,0
+2,JobBERT-v2,MNRL,139,707,Hadoop,Hadoop,1,0.6335739780907189,1
+2,JobBERT-v2,MNRL,139,586,Hadoop,DevOps Engineer,0,0.34685646088988686,0
+2,JobBERT-v2,MNRL,139,499,Hadoop,Business Analyst,0,0.28121496905953713,0
+2,JobBERT-v2,MNRL,140,703,Hadoop,Hadoop,1,0.66865293580127,1
+2,JobBERT-v2,MNRL,140,1057,Hadoop,Arts,0,0.21173830525005408,0
+2,JobBERT-v2,MNRL,140,599,Hadoop,DevOps Engineer,0,0.30946639254163,0
+2,JobBERT-v2,MNRL,141,701,Hadoop,Hadoop,1,0.7309029744442327,1
+2,JobBERT-v2,MNRL,141,1054,Hadoop,DotNet Developer,0,0.38182572486379907,0
+2,JobBERT-v2,MNRL,141,539,Hadoop,Data Science,0,0.5918308879465332,1
+2,JobBERT-v2,MNRL,143,1014,ETL Developer,ETL Developer,1,0.5083546969946299,1
+2,JobBERT-v2,MNRL,143,676,ETL Developer,HR,0,0.11503465991975023,0
+2,JobBERT-v2,MNRL,143,723,ETL Developer,Health and fitness,0,0.09967979080911807,0
+2,JobBERT-v2,MNRL,144,639,ETL Developer,ETL Developer,1,0.7436684508340443,1
+2,JobBERT-v2,MNRL,144,1086,ETL Developer,Automation Testing,0,0.2907446668219526,0
+2,JobBERT-v2,MNRL,144,875,ETL Developer,PMO,0,0.17601243914147596,0
+2,JobBERT-v2,MNRL,145,636,ETL Developer,ETL Developer,1,0.5970660565914092,1
+2,JobBERT-v2,MNRL,145,468,ETL Developer,Advocate,0,0.19702474931367486,0
+2,JobBERT-v2,MNRL,145,1086,ETL Developer,Automation Testing,0,0.2229909846619789,0
+2,JobBERT-v2,MNRL,149,627,DotNet Developer,DotNet Developer,1,0.8133072597001794,1
+2,JobBERT-v2,MNRL,149,738,DotNet Developer,Health and fitness,0,0.16101785797994878,0
+2,JobBERT-v2,MNRL,149,1041,DotNet Developer,Python Developer,0,0.46529375602068124,1
+2,JobBERT-v2,MNRL,153,628,DotNet Developer,DotNet Developer,1,0.7994467408410403,1
+2,JobBERT-v2,MNRL,153,600,DotNet Developer,DevOps Engineer,0,0.2725428578495272,0
+2,JobBERT-v2,MNRL,153,737,DotNet Developer,Health and fitness,0,0.20793570253796334,0
+2,JobBERT-v2,MNRL,156,1017,Blockchain,Blockchain,1,0.6405229194398587,1
+2,JobBERT-v2,MNRL,156,1107,Blockchain,Civil Engineer,0,0.16432197015605624,0
+2,JobBERT-v2,MNRL,156,1009,Blockchain,ETL Developer,0,0.29768888772195884,0
+2,JobBERT-v2,MNRL,157,1017,Blockchain,Blockchain,1,0.6871245764480683,1
+2,JobBERT-v2,MNRL,157,1021,Blockchain,PMO,0,0.07894595715348013,0
+2,JobBERT-v2,MNRL,157,466,Blockchain,Advocate,0,0.22033559855888293,0
+2,JobBERT-v2,MNRL,159,1071,Testing,Testing,1,0.29651795979559437,0
+2,JobBERT-v2,MNRL,159,841,Testing,Operations Manager,0,0.20869842325067312,0
+2,JobBERT-v2,MNRL,159,559,Testing,Data Science,0,0.08188141700404775,0
+2,JobBERT-v2,MNRL,160,947,Testing,Testing,1,0.4241010443668006,0
+2,JobBERT-v2,MNRL,160,795,Testing,Mechanical Engineer,0,0.3070920967893109,0
+2,JobBERT-v2,MNRL,160,1009,Testing,ETL Developer,0,0.22485190930658128,0
+3,SBERT-mpnet-base-v2,MNRL,3,546,Data Science,Data Science,1,0.6094527234330872,1
+3,SBERT-mpnet-base-v2,MNRL,3,988,Data Science,Web Designing,0,0.11225048400784497,0
+3,SBERT-mpnet-base-v2,MNRL,3,735,Data Science,Health and fitness,0,0.1386703628895457,0
+3,SBERT-mpnet-base-v2,MNRL,4,539,Data Science,Data Science,1,0.5622783870102696,1
+3,SBERT-mpnet-base-v2,MNRL,4,686,Data Science,HR,0,0.11056297733303758,0
+3,SBERT-mpnet-base-v2,MNRL,4,1063,Data Science,Database,0,0.4972225263430672,1
+3,SBERT-mpnet-base-v2,MNRL,5,532,Data Science,Data Science,1,0.5478485510945372,1
+3,SBERT-mpnet-base-v2,MNRL,5,624,Data Science,DotNet Developer,0,0.14223700432241448,0
+3,SBERT-mpnet-base-v2,MNRL,5,926,Data Science,Sales,0,0.05180552520639463,0
+3,SBERT-mpnet-base-v2,MNRL,6,538,Data Science,Data Science,1,0.7709803999773387,1
+3,SBERT-mpnet-base-v2,MNRL,6,775,Data Science,Mechanical Engineer,0,0.2233610729576235,0
+3,SBERT-mpnet-base-v2,MNRL,6,682,Data Science,HR,0,0.346018998293198,1
+3,SBERT-mpnet-base-v2,MNRL,8,544,Data Science,Data Science,1,0.4042608720093114,1
+3,SBERT-mpnet-base-v2,MNRL,8,1070,Data Science,Health and fitness,0,0.2740633383369253,0
+3,SBERT-mpnet-base-v2,MNRL,8,959,Data Science,Testing,0,0.33612516662139674,0
+3,SBERT-mpnet-base-v2,MNRL,12,677,HR,HR,1,0.5056392315679694,1
+3,SBERT-mpnet-base-v2,MNRL,12,1038,HR,Automation Testing,0,0.13657023388349823,0
+3,SBERT-mpnet-base-v2,MNRL,12,771,HR,Java Developer,0,0.15703743862150132,0
+3,SBERT-mpnet-base-v2,MNRL,14,696,HR,HR,1,0.5947831642805931,1
+3,SBERT-mpnet-base-v2,MNRL,14,497,HR,Business Analyst,0,0.2833620568586066,0
+3,SBERT-mpnet-base-v2,MNRL,14,540,HR,Data Science,0,0.15520528378291362,0
+3,SBERT-mpnet-base-v2,MNRL,15,697,HR,HR,1,0.5798090536846429,1
+3,SBERT-mpnet-base-v2,MNRL,15,837,HR,Operations Manager,0,0.25900391072401224,0
+3,SBERT-mpnet-base-v2,MNRL,15,1010,HR,Sales,0,0.11549228991144607,0
+3,SBERT-mpnet-base-v2,MNRL,24,458,Advocate,Advocate,1,0.34568383805061,1
+3,SBERT-mpnet-base-v2,MNRL,24,645,Advocate,Electrical Engineering,0,0.2801537035347862,0
+3,SBERT-mpnet-base-v2,MNRL,24,1001,Advocate,Web Designing,0,0.2011773857336583,0
+3,SBERT-mpnet-base-v2,MNRL,25,443,Advocate,Advocate,1,0.592562805843352,1
+3,SBERT-mpnet-base-v2,MNRL,25,933,Advocate,Sales,0,0.1258532922100587,0
+3,SBERT-mpnet-base-v2,MNRL,25,758,Advocate,Java Developer,0,0.1821657662532303,0
+3,SBERT-mpnet-base-v2,MNRL,27,465,Advocate,Advocate,1,0.511093323310373,1
+3,SBERT-mpnet-base-v2,MNRL,27,635,Advocate,ETL Developer,0,0.04328954741119047,0
+3,SBERT-mpnet-base-v2,MNRL,27,897,Advocate,Python Developer,0,0.03920973437512043,0
+3,SBERT-mpnet-base-v2,MNRL,31,1109,Arts,Arts,1,0.49968031359167114,1
+3,SBERT-mpnet-base-v2,MNRL,31,468,Arts,Advocate,0,0.23916116023926012,0
+3,SBERT-mpnet-base-v2,MNRL,31,698,Arts,HR,0,0.19403565465393383,0
+3,SBERT-mpnet-base-v2,MNRL,34,1100,Arts,Arts,1,0.2169539162901015,0
+3,SBERT-mpnet-base-v2,MNRL,34,563,Arts,Database,0,0.17689663240146572,0
+3,SBERT-mpnet-base-v2,MNRL,34,1086,Arts,Automation Testing,0,0.11141162211893799,0
+3,SBERT-mpnet-base-v2,MNRL,38,979,Web Designing,Web Designing,1,0.5850239295998418,1
+3,SBERT-mpnet-base-v2,MNRL,38,606,Web Designing,DotNet Developer,0,0.3382127306709106,1
+3,SBERT-mpnet-base-v2,MNRL,38,901,Web Designing,SAP Developer,0,0.14502078394467427,0
+3,SBERT-mpnet-base-v2,MNRL,40,1083,Mechanical Engineer,Mechanical Engineer,1,0.6147411237326087,1
+3,SBERT-mpnet-base-v2,MNRL,40,560,Mechanical Engineer,Database,0,0.24771288380355644,0
+3,SBERT-mpnet-base-v2,MNRL,40,1012,Mechanical Engineer,Health and fitness,0,0.3245337067213058,0
+3,SBERT-mpnet-base-v2,MNRL,41,799,Mechanical Engineer,Mechanical Engineer,1,0.4020178436355948,1
+3,SBERT-mpnet-base-v2,MNRL,41,1038,Mechanical Engineer,Automation Testing,0,0.49058415422755913,1
+3,SBERT-mpnet-base-v2,MNRL,41,902,Mechanical Engineer,SAP Developer,0,0.23264695868031973,0
+3,SBERT-mpnet-base-v2,MNRL,42,1039,Mechanical Engineer,Mechanical Engineer,1,0.5814245973871751,1
+3,SBERT-mpnet-base-v2,MNRL,42,825,Mechanical Engineer,Network Security Engineer,0,0.1194399585194241,0
+3,SBERT-mpnet-base-v2,MNRL,42,868,Mechanical Engineer,PMO,0,0.2616793222761027,0
+3,SBERT-mpnet-base-v2,MNRL,43,1023,Mechanical Engineer,Mechanical Engineer,1,0.5517687788737827,1
+3,SBERT-mpnet-base-v2,MNRL,43,874,Mechanical Engineer,PMO,0,0.17752471701674713,0
+3,SBERT-mpnet-base-v2,MNRL,43,840,Mechanical Engineer,Operations Manager,0,0.23746698503254235,0
+3,SBERT-mpnet-base-v2,MNRL,47,933,Sales,Sales,1,0.5780783685038076,1
+3,SBERT-mpnet-base-v2,MNRL,47,734,Sales,Health and fitness,0,0.2868997103091367,0
+3,SBERT-mpnet-base-v2,MNRL,47,479,Sales,Business Analyst,0,0.20907970347415314,0
+3,SBERT-mpnet-base-v2,MNRL,51,729,Health and fitness,Health and fitness,1,0.48383197930618255,1
+3,SBERT-mpnet-base-v2,MNRL,51,637,Health and fitness,ETL Developer,0,-0.012558245461669308,0
+3,SBERT-mpnet-base-v2,MNRL,51,562,Health and fitness,Database,0,0.059476496847620734,0
+3,SBERT-mpnet-base-v2,MNRL,53,727,Health and fitness,Health and fitness,1,0.5957619580041071,1
+3,SBERT-mpnet-base-v2,MNRL,53,768,Health and fitness,Java Developer,0,0.18619305096546668,0
+3,SBERT-mpnet-base-v2,MNRL,53,1009,Health and fitness,ETL Developer,0,0.039562650504602316,0
+3,SBERT-mpnet-base-v2,MNRL,57,509,Civil Engineer,Civil Engineer,1,0.6552721334658539,1
+3,SBERT-mpnet-base-v2,MNRL,57,443,Civil Engineer,Advocate,0,0.12255102356512511,0
+3,SBERT-mpnet-base-v2,MNRL,57,489,Civil Engineer,Business Analyst,0,0.07071380114129662,0
+3,SBERT-mpnet-base-v2,MNRL,58,1075,Civil Engineer,Civil Engineer,1,0.3171618128086932,0
+3,SBERT-mpnet-base-v2,MNRL,58,593,Civil Engineer,DevOps Engineer,0,0.24753607308536893,0
+3,SBERT-mpnet-base-v2,MNRL,58,1073,Civil Engineer,Arts,0,0.27704838824902844,0
+3,SBERT-mpnet-base-v2,MNRL,65,1040,Java Developer,Java Developer,1,0.4574745242846714,1
+3,SBERT-mpnet-base-v2,MNRL,65,514,Java Developer,Civil Engineer,0,0.19994327456260202,0
+3,SBERT-mpnet-base-v2,MNRL,65,1017,Java Developer,Blockchain,0,0.3701857979078425,1
+3,SBERT-mpnet-base-v2,MNRL,67,759,Java Developer,Java Developer,1,0.4822937307711586,1
+3,SBERT-mpnet-base-v2,MNRL,67,636,Java Developer,ETL Developer,0,-0.004073991277476697,0
+3,SBERT-mpnet-base-v2,MNRL,67,735,Java Developer,Health and fitness,0,0.09054812591371059,0
+3,SBERT-mpnet-base-v2,MNRL,70,748,Java Developer,Java Developer,1,0.5893563285929313,1
+3,SBERT-mpnet-base-v2,MNRL,70,1053,Java Developer,Python Developer,0,0.2956410119928178,0
+3,SBERT-mpnet-base-v2,MNRL,70,538,Java Developer,Data Science,0,0.07993927215214558,0
+3,SBERT-mpnet-base-v2,MNRL,72,761,Java Developer,Java Developer,1,0.4421163832047272,1
+3,SBERT-mpnet-base-v2,MNRL,72,882,Java Developer,PMO,0,0.2062961086601101,0
+3,SBERT-mpnet-base-v2,MNRL,72,570,Java Developer,Database,0,0.24629267613294098,0
+3,SBERT-mpnet-base-v2,MNRL,73,753,Java Developer,Java Developer,1,0.4600143080228543,1
+3,SBERT-mpnet-base-v2,MNRL,73,1041,Java Developer,Python Developer,0,0.27985919754859784,0
+3,SBERT-mpnet-base-v2,MNRL,73,980,Java Developer,Web Designing,0,0.4107299108818565,1
+3,SBERT-mpnet-base-v2,MNRL,76,471,Business Analyst,Business Analyst,1,0.5290821908901464,1
+3,SBERT-mpnet-base-v2,MNRL,76,839,Business Analyst,Operations Manager,0,0.24213400348586034,0
+3,SBERT-mpnet-base-v2,MNRL,76,713,Business Analyst,Hadoop,0,0.40712160003049347,1
+3,SBERT-mpnet-base-v2,MNRL,77,474,Business Analyst,Business Analyst,1,0.6404356988485554,1
+3,SBERT-mpnet-base-v2,MNRL,77,452,Business Analyst,Advocate,0,0.29939531077136217,0
+3,SBERT-mpnet-base-v2,MNRL,77,572,Business Analyst,Database,0,0.272706012318642,0
+3,SBERT-mpnet-base-v2,MNRL,78,492,Business Analyst,Business Analyst,1,0.5405648544924457,1
+3,SBERT-mpnet-base-v2,MNRL,78,642,Business Analyst,Electrical Engineering,0,0.29431520162609615,0
+3,SBERT-mpnet-base-v2,MNRL,78,897,Business Analyst,Python Developer,0,0.369919230676135,1
+3,SBERT-mpnet-base-v2,MNRL,82,904,SAP Developer,SAP Developer,1,0.6353427189770684,1
+3,SBERT-mpnet-base-v2,MNRL,82,748,SAP Developer,Java Developer,0,0.36312571361747314,1
+3,SBERT-mpnet-base-v2,MNRL,82,1029,SAP Developer,Arts,0,0.17148598725944836,0
+3,SBERT-mpnet-base-v2,MNRL,83,904,SAP Developer,SAP Developer,1,0.8216693515226188,1
+3,SBERT-mpnet-base-v2,MNRL,83,596,SAP Developer,DevOps Engineer,0,0.2737308788103829,0
+3,SBERT-mpnet-base-v2,MNRL,83,694,SAP Developer,HR,0,0.14980733114428219,0
+3,SBERT-mpnet-base-v2,MNRL,84,904,SAP Developer,SAP Developer,1,0.568645224260163,1
+3,SBERT-mpnet-base-v2,MNRL,84,474,SAP Developer,Business Analyst,0,0.4023317504261851,1
+3,SBERT-mpnet-base-v2,MNRL,84,1014,SAP Developer,ETL Developer,0,0.28434804497525173,0
+3,SBERT-mpnet-base-v2,MNRL,87,1038,Automation Testing,Automation Testing,1,0.6934125737916519,1
+3,SBERT-mpnet-base-v2,MNRL,87,923,Automation Testing,Sales,0,0.06562376303025792,0
+3,SBERT-mpnet-base-v2,MNRL,87,899,Automation Testing,Python Developer,0,0.3783475210497303,1
+3,SBERT-mpnet-base-v2,MNRL,88,1086,Automation Testing,Automation Testing,1,0.6678279373613946,1
+3,SBERT-mpnet-base-v2,MNRL,88,677,Automation Testing,HR,0,0.23319085086440344,0
+3,SBERT-mpnet-base-v2,MNRL,88,559,Automation Testing,Data Science,0,0.21119945750043959,0
+3,SBERT-mpnet-base-v2,MNRL,98,642,Electrical Engineering,Electrical Engineering,1,0.5058343163787875,1
+3,SBERT-mpnet-base-v2,MNRL,98,1013,Electrical Engineering,Network Security Engineer,0,0.30427459076166624,0
+3,SBERT-mpnet-base-v2,MNRL,98,519,Electrical Engineering,Civil Engineer,0,0.24169534804081802,0
+3,SBERT-mpnet-base-v2,MNRL,108,896,Python Developer,Python Developer,1,0.5280818729310428,1
+3,SBERT-mpnet-base-v2,MNRL,108,1017,Python Developer,Blockchain,0,0.32629211490419063,0
+3,SBERT-mpnet-base-v2,MNRL,108,1072,Python Developer,Operations Manager,0,0.14666307704960563,0
+3,SBERT-mpnet-base-v2,MNRL,115,578,DevOps Engineer,DevOps Engineer,1,0.4288666225828587,1
+3,SBERT-mpnet-base-v2,MNRL,115,896,DevOps Engineer,Python Developer,0,0.360882227365638,1
+3,SBERT-mpnet-base-v2,MNRL,115,841,DevOps Engineer,Operations Manager,0,0.3121947002296701,0
+3,SBERT-mpnet-base-v2,MNRL,117,810,Network Security Engineer,Network Security Engineer,1,0.5463845183122592,1
+3,SBERT-mpnet-base-v2,MNRL,117,1037,Network Security Engineer,Advocate,0,0.1478142666752737,0
+3,SBERT-mpnet-base-v2,MNRL,117,1054,Network Security Engineer,DotNet Developer,0,0.18500302265623886,0
+3,SBERT-mpnet-base-v2,MNRL,125,568,Database,Database,1,0.8541567836888495,1
+3,SBERT-mpnet-base-v2,MNRL,125,1098,Database,Arts,0,0.1515438556171166,0
+3,SBERT-mpnet-base-v2,MNRL,125,618,Database,DotNet Developer,0,0.21799590918945844,0
+3,SBERT-mpnet-base-v2,MNRL,126,1063,Database,Database,1,0.44596643563738403,1
+3,SBERT-mpnet-base-v2,MNRL,126,1057,Database,Arts,0,0.19043026927880935,0
+3,SBERT-mpnet-base-v2,MNRL,126,981,Database,Web Designing,0,0.18949067509302545,0
+3,SBERT-mpnet-base-v2,MNRL,132,570,Database,Database,1,0.4619802087537076,1
+3,SBERT-mpnet-base-v2,MNRL,132,452,Database,Advocate,0,0.11530443558211803,0
+3,SBERT-mpnet-base-v2,MNRL,132,1086,Database,Automation Testing,0,0.2743293606558529,0
+3,SBERT-mpnet-base-v2,MNRL,141,701,Hadoop,Hadoop,1,0.7692702660481269,1
+3,SBERT-mpnet-base-v2,MNRL,141,865,Hadoop,PMO,0,0.27578891281449713,0
+3,SBERT-mpnet-base-v2,MNRL,141,967,Hadoop,Testing,0,0.24056750091786164,0
+3,SBERT-mpnet-base-v2,MNRL,143,640,ETL Developer,ETL Developer,1,0.42460286986235213,1
+3,SBERT-mpnet-base-v2,MNRL,143,835,ETL Developer,Operations Manager,0,0.08245557056873404,0
+3,SBERT-mpnet-base-v2,MNRL,143,1114,ETL Developer,Java Developer,0,0.4414476462037867,1
+3,SBERT-mpnet-base-v2,MNRL,151,613,DotNet Developer,DotNet Developer,1,0.5882631077272659,1
+3,SBERT-mpnet-base-v2,MNRL,151,703,DotNet Developer,Hadoop,0,0.020721695465282453,0
+3,SBERT-mpnet-base-v2,MNRL,151,900,DotNet Developer,Python Developer,0,0.19371464312803463,0
+3,SBERT-mpnet-base-v2,MNRL,157,1017,Blockchain,Blockchain,1,0.5819039070583322,1
+3,SBERT-mpnet-base-v2,MNRL,157,961,Blockchain,Testing,0,0.34232339511432514,1
+3,SBERT-mpnet-base-v2,MNRL,157,504,Blockchain,Civil Engineer,0,0.17692452514858273,0
+3,SBERT-mpnet-base-v2,MNRL,158,1017,Blockchain,Blockchain,1,0.4933045154385125,1
+3,SBERT-mpnet-base-v2,MNRL,158,965,Blockchain,Testing,0,0.2688567408103497,0
+3,SBERT-mpnet-base-v2,MNRL,158,778,Blockchain,Mechanical Engineer,0,0.3559150214427006,1
+3,SBERT-mpnet-base-v2,MNRL,163,962,Testing,Testing,1,0.37851259433564016,1
+3,SBERT-mpnet-base-v2,MNRL,163,760,Testing,Java Developer,0,0.06771958976074861,0
+3,SBERT-mpnet-base-v2,MNRL,163,1105,Testing,Arts,0,0.14229304184688818,0
+3,SBERT-mpnet-base-v2,MNRL,164,968,Testing,Testing,1,0.23120275034678556,0
+3,SBERT-mpnet-base-v2,MNRL,164,817,Testing,Network Security Engineer,0,0.22969597665227848,0
+3,SBERT-mpnet-base-v2,MNRL,164,440,Testing,Advocate,0,0.10109757314336845,0
+3,SBERT-MiniLM-L6-v2,MNRL,3,546,Data Science,Data Science,1,0.5749479772500642,1
+3,SBERT-MiniLM-L6-v2,MNRL,3,988,Data Science,Web Designing,0,0.07401142817903911,0
+3,SBERT-MiniLM-L6-v2,MNRL,3,735,Data Science,Health and fitness,0,0.19021277505002077,0
+3,SBERT-MiniLM-L6-v2,MNRL,4,539,Data Science,Data Science,1,0.4189153180448322,1
+3,SBERT-MiniLM-L6-v2,MNRL,4,686,Data Science,HR,0,0.18352062536913166,0
+3,SBERT-MiniLM-L6-v2,MNRL,4,1063,Data Science,Database,0,0.39418133663938415,1
+3,SBERT-MiniLM-L6-v2,MNRL,5,532,Data Science,Data Science,1,0.3490221112471556,1
+3,SBERT-MiniLM-L6-v2,MNRL,5,624,Data Science,DotNet Developer,0,0.16039862039401542,0
+3,SBERT-MiniLM-L6-v2,MNRL,5,926,Data Science,Sales,0,0.07088308463767513,0
+3,SBERT-MiniLM-L6-v2,MNRL,6,538,Data Science,Data Science,1,0.6766098127232969,1
+3,SBERT-MiniLM-L6-v2,MNRL,6,775,Data Science,Mechanical Engineer,0,0.17650903022266673,0
+3,SBERT-MiniLM-L6-v2,MNRL,6,682,Data Science,HR,0,0.35396520372951557,1
+3,SBERT-MiniLM-L6-v2,MNRL,8,544,Data Science,Data Science,1,0.17576610670587128,0
+3,SBERT-MiniLM-L6-v2,MNRL,8,1070,Data Science,Health and fitness,0,0.15842774185000158,0
+3,SBERT-MiniLM-L6-v2,MNRL,8,959,Data Science,Testing,0,0.2849633749676995,0
+3,SBERT-MiniLM-L6-v2,MNRL,12,677,HR,HR,1,0.3906350897689872,1
+3,SBERT-MiniLM-L6-v2,MNRL,12,1038,HR,Automation Testing,0,0.03773005740376256,0
+3,SBERT-MiniLM-L6-v2,MNRL,12,771,HR,Java Developer,0,0.12806407078358348,0
+3,SBERT-MiniLM-L6-v2,MNRL,14,696,HR,HR,1,0.3778000325645763,1
+3,SBERT-MiniLM-L6-v2,MNRL,14,497,HR,Business Analyst,0,0.22081733585649488,0
+3,SBERT-MiniLM-L6-v2,MNRL,14,540,HR,Data Science,0,0.08537008299045933,0
+3,SBERT-MiniLM-L6-v2,MNRL,15,697,HR,HR,1,0.5193132143083068,1
+3,SBERT-MiniLM-L6-v2,MNRL,15,837,HR,Operations Manager,0,0.21479927904669088,0
+3,SBERT-MiniLM-L6-v2,MNRL,15,1010,HR,Sales,0,0.1832011811183967,0
+3,SBERT-MiniLM-L6-v2,MNRL,24,458,Advocate,Advocate,1,0.20689743821551343,0
+3,SBERT-MiniLM-L6-v2,MNRL,24,645,Advocate,Electrical Engineering,0,0.20052239022138196,0
+3,SBERT-MiniLM-L6-v2,MNRL,24,1001,Advocate,Web Designing,0,0.23263918063895644,0
+3,SBERT-MiniLM-L6-v2,MNRL,25,443,Advocate,Advocate,1,0.4289509944761618,1
+3,SBERT-MiniLM-L6-v2,MNRL,25,933,Advocate,Sales,0,0.08330800753323148,0
+3,SBERT-MiniLM-L6-v2,MNRL,25,758,Advocate,Java Developer,0,0.19404908822502254,0
+3,SBERT-MiniLM-L6-v2,MNRL,27,465,Advocate,Advocate,1,0.4648515885664335,1
+3,SBERT-MiniLM-L6-v2,MNRL,27,635,Advocate,ETL Developer,0,0.08604894590725352,0
+3,SBERT-MiniLM-L6-v2,MNRL,27,897,Advocate,Python Developer,0,0.08820306245040925,0
+3,SBERT-MiniLM-L6-v2,MNRL,31,1109,Arts,Arts,1,0.39071183081421146,1
+3,SBERT-MiniLM-L6-v2,MNRL,31,468,Arts,Advocate,0,0.13542707476507962,0
+3,SBERT-MiniLM-L6-v2,MNRL,31,698,Arts,HR,0,0.24517262290373507,0
+3,SBERT-MiniLM-L6-v2,MNRL,34,1100,Arts,Arts,1,0.05196612446448839,0
+3,SBERT-MiniLM-L6-v2,MNRL,34,563,Arts,Database,0,-0.05415596371753567,0
+3,SBERT-MiniLM-L6-v2,MNRL,34,1086,Arts,Automation Testing,0,0.06294743154071988,0
+3,SBERT-MiniLM-L6-v2,MNRL,38,979,Web Designing,Web Designing,1,0.34114738344002954,1
+3,SBERT-MiniLM-L6-v2,MNRL,38,606,Web Designing,DotNet Developer,0,0.1943226414316976,0
+3,SBERT-MiniLM-L6-v2,MNRL,38,901,Web Designing,SAP Developer,0,0.14944146630664848,0
+3,SBERT-MiniLM-L6-v2,MNRL,40,1083,Mechanical Engineer,Mechanical Engineer,1,0.4456864902034707,1
+3,SBERT-MiniLM-L6-v2,MNRL,40,560,Mechanical Engineer,Database,0,0.1790826943319507,0
+3,SBERT-MiniLM-L6-v2,MNRL,40,1012,Mechanical Engineer,Health and fitness,0,0.192687647571242,0
+3,SBERT-MiniLM-L6-v2,MNRL,41,799,Mechanical Engineer,Mechanical Engineer,1,0.2774146188850975,0
+3,SBERT-MiniLM-L6-v2,MNRL,41,1038,Mechanical Engineer,Automation Testing,0,0.28058299295124134,0
+3,SBERT-MiniLM-L6-v2,MNRL,41,902,Mechanical Engineer,SAP Developer,0,0.1848664564516403,0
+3,SBERT-MiniLM-L6-v2,MNRL,42,1039,Mechanical Engineer,Mechanical Engineer,1,0.4001201451772228,1
+3,SBERT-MiniLM-L6-v2,MNRL,42,825,Mechanical Engineer,Network Security Engineer,0,0.12714811192277098,0
+3,SBERT-MiniLM-L6-v2,MNRL,42,868,Mechanical Engineer,PMO,0,0.12686807146754284,0
+3,SBERT-MiniLM-L6-v2,MNRL,43,1023,Mechanical Engineer,Mechanical Engineer,1,0.38739710095558705,1
+3,SBERT-MiniLM-L6-v2,MNRL,43,874,Mechanical Engineer,PMO,0,0.09314661019542703,0
+3,SBERT-MiniLM-L6-v2,MNRL,43,840,Mechanical Engineer,Operations Manager,0,0.19951467945086832,0
+3,SBERT-MiniLM-L6-v2,MNRL,47,933,Sales,Sales,1,0.4908842760085438,1
+3,SBERT-MiniLM-L6-v2,MNRL,47,734,Sales,Health and fitness,0,0.40946194339734077,1
+3,SBERT-MiniLM-L6-v2,MNRL,47,479,Sales,Business Analyst,0,0.25743312960879083,0
+3,SBERT-MiniLM-L6-v2,MNRL,51,729,Health and fitness,Health and fitness,1,0.38277716000735085,1
+3,SBERT-MiniLM-L6-v2,MNRL,51,637,Health and fitness,ETL Developer,0,-0.07736007125818371,0
+3,SBERT-MiniLM-L6-v2,MNRL,51,562,Health and fitness,Database,0,0.01781087549596457,0
+3,SBERT-MiniLM-L6-v2,MNRL,53,727,Health and fitness,Health and fitness,1,0.5389956959024388,1
+3,SBERT-MiniLM-L6-v2,MNRL,53,768,Health and fitness,Java Developer,0,0.14188103082057504,0
+3,SBERT-MiniLM-L6-v2,MNRL,53,1009,Health and fitness,ETL Developer,0,0.16003169200200515,0
+3,SBERT-MiniLM-L6-v2,MNRL,57,509,Civil Engineer,Civil Engineer,1,0.5949224514397599,1
+3,SBERT-MiniLM-L6-v2,MNRL,57,443,Civil Engineer,Advocate,0,0.12281066861845766,0
+3,SBERT-MiniLM-L6-v2,MNRL,57,489,Civil Engineer,Business Analyst,0,0.012198447507204923,0
+3,SBERT-MiniLM-L6-v2,MNRL,58,1075,Civil Engineer,Civil Engineer,1,0.3477472406598634,1
+3,SBERT-MiniLM-L6-v2,MNRL,58,593,Civil Engineer,DevOps Engineer,0,0.18602989437786865,0
+3,SBERT-MiniLM-L6-v2,MNRL,58,1073,Civil Engineer,Arts,0,0.23722436263007157,0
+3,SBERT-MiniLM-L6-v2,MNRL,65,1040,Java Developer,Java Developer,1,0.38018618709512103,1
+3,SBERT-MiniLM-L6-v2,MNRL,65,514,Java Developer,Civil Engineer,0,0.030466713807151935,0
+3,SBERT-MiniLM-L6-v2,MNRL,65,1017,Java Developer,Blockchain,0,0.2915858339872399,0
+3,SBERT-MiniLM-L6-v2,MNRL,67,759,Java Developer,Java Developer,1,0.2740114439965031,0
+3,SBERT-MiniLM-L6-v2,MNRL,67,636,Java Developer,ETL Developer,0,-0.007811874927912447,0
+3,SBERT-MiniLM-L6-v2,MNRL,67,735,Java Developer,Health and fitness,0,0.10198437680470833,0
+3,SBERT-MiniLM-L6-v2,MNRL,70,748,Java Developer,Java Developer,1,0.4298535062415385,1
+3,SBERT-MiniLM-L6-v2,MNRL,70,1053,Java Developer,Python Developer,0,0.12455542443969114,0
+3,SBERT-MiniLM-L6-v2,MNRL,70,538,Java Developer,Data Science,0,0.09312545086949625,0
+3,SBERT-MiniLM-L6-v2,MNRL,72,761,Java Developer,Java Developer,1,0.45129496022259846,1
+3,SBERT-MiniLM-L6-v2,MNRL,72,882,Java Developer,PMO,0,0.09965277255643575,0
+3,SBERT-MiniLM-L6-v2,MNRL,72,570,Java Developer,Database,0,0.19818296629641052,0
+3,SBERT-MiniLM-L6-v2,MNRL,73,753,Java Developer,Java Developer,1,0.4487977997064316,1
+3,SBERT-MiniLM-L6-v2,MNRL,73,1041,Java Developer,Python Developer,0,0.21612038407574513,0
+3,SBERT-MiniLM-L6-v2,MNRL,73,980,Java Developer,Web Designing,0,0.3584433619724818,1
+3,SBERT-MiniLM-L6-v2,MNRL,76,471,Business Analyst,Business Analyst,1,0.26098002032136935,0
+3,SBERT-MiniLM-L6-v2,MNRL,76,839,Business Analyst,Operations Manager,0,0.31296839290001366,1
+3,SBERT-MiniLM-L6-v2,MNRL,76,713,Business Analyst,Hadoop,0,0.3427805425741268,1
+3,SBERT-MiniLM-L6-v2,MNRL,77,474,Business Analyst,Business Analyst,1,0.5689860789150489,1
+3,SBERT-MiniLM-L6-v2,MNRL,77,452,Business Analyst,Advocate,0,0.22166325107307824,0
+3,SBERT-MiniLM-L6-v2,MNRL,77,572,Business Analyst,Database,0,0.1699331723928914,0
+3,SBERT-MiniLM-L6-v2,MNRL,78,492,Business Analyst,Business Analyst,1,0.47777981857421514,1
+3,SBERT-MiniLM-L6-v2,MNRL,78,642,Business Analyst,Electrical Engineering,0,0.03996207605263869,0
+3,SBERT-MiniLM-L6-v2,MNRL,78,897,Business Analyst,Python Developer,0,0.22388648885006546,0
+3,SBERT-MiniLM-L6-v2,MNRL,82,904,SAP Developer,SAP Developer,1,0.48924678105806485,1
+3,SBERT-MiniLM-L6-v2,MNRL,82,748,SAP Developer,Java Developer,0,0.28329479841081434,0
+3,SBERT-MiniLM-L6-v2,MNRL,82,1029,SAP Developer,Arts,0,0.003227372699491846,0
+3,SBERT-MiniLM-L6-v2,MNRL,83,904,SAP Developer,SAP Developer,1,0.6304898134141305,1
+3,SBERT-MiniLM-L6-v2,MNRL,83,596,SAP Developer,DevOps Engineer,0,0.34978574752119845,1
+3,SBERT-MiniLM-L6-v2,MNRL,83,694,SAP Developer,HR,0,0.12924240152383912,0
+3,SBERT-MiniLM-L6-v2,MNRL,84,904,SAP Developer,SAP Developer,1,0.3494972732719518,1
+3,SBERT-MiniLM-L6-v2,MNRL,84,474,SAP Developer,Business Analyst,0,0.2812725055324048,0
+3,SBERT-MiniLM-L6-v2,MNRL,84,1014,SAP Developer,ETL Developer,0,0.26033750646774295,0
+3,SBERT-MiniLM-L6-v2,MNRL,87,1038,Automation Testing,Automation Testing,1,0.588949957570771,1
+3,SBERT-MiniLM-L6-v2,MNRL,87,923,Automation Testing,Sales,0,0.10623578813469971,0
+3,SBERT-MiniLM-L6-v2,MNRL,87,899,Automation Testing,Python Developer,0,0.2211316110665951,0
+3,SBERT-MiniLM-L6-v2,MNRL,88,1086,Automation Testing,Automation Testing,1,0.5827699034409078,1
+3,SBERT-MiniLM-L6-v2,MNRL,88,677,Automation Testing,HR,0,0.05390372880862876,0
+3,SBERT-MiniLM-L6-v2,MNRL,88,559,Automation Testing,Data Science,0,0.0841725836713834,0
+3,SBERT-MiniLM-L6-v2,MNRL,98,642,Electrical Engineering,Electrical Engineering,1,0.30970309585528355,1
+3,SBERT-MiniLM-L6-v2,MNRL,98,1013,Electrical Engineering,Network Security Engineer,0,0.0840181548800605,0
+3,SBERT-MiniLM-L6-v2,MNRL,98,519,Electrical Engineering,Civil Engineer,0,0.16465269579440872,0
+3,SBERT-MiniLM-L6-v2,MNRL,108,896,Python Developer,Python Developer,1,0.4620614777588086,1
+3,SBERT-MiniLM-L6-v2,MNRL,108,1017,Python Developer,Blockchain,0,0.3460822766111016,1
+3,SBERT-MiniLM-L6-v2,MNRL,108,1072,Python Developer,Operations Manager,0,0.17116767948840145,0
+3,SBERT-MiniLM-L6-v2,MNRL,115,578,DevOps Engineer,DevOps Engineer,1,0.34150025717367016,1
+3,SBERT-MiniLM-L6-v2,MNRL,115,896,DevOps Engineer,Python Developer,0,0.32534003293250785,1
+3,SBERT-MiniLM-L6-v2,MNRL,115,841,DevOps Engineer,Operations Manager,0,0.26940898552530096,0
+3,SBERT-MiniLM-L6-v2,MNRL,117,810,Network Security Engineer,Network Security Engineer,1,0.48361557339409145,1
+3,SBERT-MiniLM-L6-v2,MNRL,117,1037,Network Security Engineer,Advocate,0,0.03501988635841934,0
+3,SBERT-MiniLM-L6-v2,MNRL,117,1054,Network Security Engineer,DotNet Developer,0,0.12917824384327256,0
+3,SBERT-MiniLM-L6-v2,MNRL,125,568,Database,Database,1,0.7413049993840071,1
+3,SBERT-MiniLM-L6-v2,MNRL,125,1098,Database,Arts,0,-0.05871600164354747,0
+3,SBERT-MiniLM-L6-v2,MNRL,125,618,Database,DotNet Developer,0,0.2903843051513369,0
+3,SBERT-MiniLM-L6-v2,MNRL,126,1063,Database,Database,1,0.3420190957786583,1
+3,SBERT-MiniLM-L6-v2,MNRL,126,1057,Database,Arts,0,0.014648754468408843,0
+3,SBERT-MiniLM-L6-v2,MNRL,126,981,Database,Web Designing,0,0.06847952533440337,0
+3,SBERT-MiniLM-L6-v2,MNRL,132,570,Database,Database,1,0.3829371219900525,1
+3,SBERT-MiniLM-L6-v2,MNRL,132,452,Database,Advocate,0,0.16089863631314183,0
+3,SBERT-MiniLM-L6-v2,MNRL,132,1086,Database,Automation Testing,0,0.2035333843524512,0
+3,SBERT-MiniLM-L6-v2,MNRL,141,701,Hadoop,Hadoop,1,0.5914533610426849,1
+3,SBERT-MiniLM-L6-v2,MNRL,141,865,Hadoop,PMO,0,0.15228901127721278,0
+3,SBERT-MiniLM-L6-v2,MNRL,141,967,Hadoop,Testing,0,0.21254369053838307,0
+3,SBERT-MiniLM-L6-v2,MNRL,143,640,ETL Developer,ETL Developer,1,0.36130009007371716,1
+3,SBERT-MiniLM-L6-v2,MNRL,143,835,ETL Developer,Operations Manager,0,0.11496519280743783,0
+3,SBERT-MiniLM-L6-v2,MNRL,143,1114,ETL Developer,Java Developer,0,0.3271830584260126,1
+3,SBERT-MiniLM-L6-v2,MNRL,151,613,DotNet Developer,DotNet Developer,1,0.42705909851913515,1
+3,SBERT-MiniLM-L6-v2,MNRL,151,703,DotNet Developer,Hadoop,0,0.24475633094451935,0
+3,SBERT-MiniLM-L6-v2,MNRL,151,900,DotNet Developer,Python Developer,0,0.21684441692562853,0
+3,SBERT-MiniLM-L6-v2,MNRL,157,1017,Blockchain,Blockchain,1,0.47478132213454377,1
+3,SBERT-MiniLM-L6-v2,MNRL,157,961,Blockchain,Testing,0,0.26767493930786035,0
+3,SBERT-MiniLM-L6-v2,MNRL,157,504,Blockchain,Civil Engineer,0,0.02170514592063988,0
+3,SBERT-MiniLM-L6-v2,MNRL,158,1017,Blockchain,Blockchain,1,0.31579291775588686,1
+3,SBERT-MiniLM-L6-v2,MNRL,158,965,Blockchain,Testing,0,0.11683850117378816,0
+3,SBERT-MiniLM-L6-v2,MNRL,158,778,Blockchain,Mechanical Engineer,0,0.3012455965617312,1
+3,SBERT-MiniLM-L6-v2,MNRL,163,962,Testing,Testing,1,0.3242971857207977,1
+3,SBERT-MiniLM-L6-v2,MNRL,163,760,Testing,Java Developer,0,0.11793976124485128,0
+3,SBERT-MiniLM-L6-v2,MNRL,163,1105,Testing,Arts,0,-0.00974347943773669,0
+3,SBERT-MiniLM-L6-v2,MNRL,164,968,Testing,Testing,1,0.2014312154486408,0
+3,SBERT-MiniLM-L6-v2,MNRL,164,817,Testing,Network Security Engineer,0,0.18288750884465071,0
+3,SBERT-MiniLM-L6-v2,MNRL,164,440,Testing,Advocate,0,0.11802397425234079,0
+3,JobBERT-v2,MNRL,3,546,Data Science,Data Science,1,0.6686337455485353,1
+3,JobBERT-v2,MNRL,3,988,Data Science,Web Designing,0,0.11178263695394983,0
+3,JobBERT-v2,MNRL,3,735,Data Science,Health and fitness,0,0.259712381645223,0
+3,JobBERT-v2,MNRL,4,539,Data Science,Data Science,1,0.6154352097688328,1
+3,JobBERT-v2,MNRL,4,686,Data Science,HR,0,0.2690354795279456,0
+3,JobBERT-v2,MNRL,4,1063,Data Science,Database,0,0.6125024004180128,1
+3,JobBERT-v2,MNRL,5,532,Data Science,Data Science,1,0.6441909414696063,1
+3,JobBERT-v2,MNRL,5,624,Data Science,DotNet Developer,0,0.15946448895542234,0
+3,JobBERT-v2,MNRL,5,926,Data Science,Sales,0,0.19226904520730348,0
+3,JobBERT-v2,MNRL,6,538,Data Science,Data Science,1,0.9043070636559774,1
+3,JobBERT-v2,MNRL,6,775,Data Science,Mechanical Engineer,0,0.2349348794358973,0
+3,JobBERT-v2,MNRL,6,682,Data Science,HR,0,0.4781654848947076,1
+3,JobBERT-v2,MNRL,8,544,Data Science,Data Science,1,0.47589194864697004,1
+3,JobBERT-v2,MNRL,8,1070,Data Science,Health and fitness,0,0.30786456894379066,0
+3,JobBERT-v2,MNRL,8,959,Data Science,Testing,0,0.33961349959261683,0
+3,JobBERT-v2,MNRL,12,677,HR,HR,1,0.7324716576222455,1
+3,JobBERT-v2,MNRL,12,1038,HR,Automation Testing,0,0.20052659700076586,0
+3,JobBERT-v2,MNRL,12,771,HR,Java Developer,0,0.20285674628131348,0
+3,JobBERT-v2,MNRL,14,696,HR,HR,1,0.633180408638618,1
+3,JobBERT-v2,MNRL,14,497,HR,Business Analyst,0,0.23649347644211444,0
+3,JobBERT-v2,MNRL,14,540,HR,Data Science,0,0.15975908496391603,0
+3,JobBERT-v2,MNRL,15,697,HR,HR,1,0.6740543643115111,1
+3,JobBERT-v2,MNRL,15,837,HR,Operations Manager,0,0.3375867292199029,0
+3,JobBERT-v2,MNRL,15,1010,HR,Sales,0,0.0970649531045041,0
+3,JobBERT-v2,MNRL,24,458,Advocate,Advocate,1,0.30996894669705316,0
+3,JobBERT-v2,MNRL,24,645,Advocate,Electrical Engineering,0,0.27120300127113023,0
+3,JobBERT-v2,MNRL,24,1001,Advocate,Web Designing,0,0.22684384927341456,0
+3,JobBERT-v2,MNRL,25,443,Advocate,Advocate,1,0.4850504371324492,1
+3,JobBERT-v2,MNRL,25,933,Advocate,Sales,0,0.13398146198052527,0
+3,JobBERT-v2,MNRL,25,758,Advocate,Java Developer,0,0.13704695878487783,0
+3,JobBERT-v2,MNRL,27,465,Advocate,Advocate,1,0.5690578618908779,1
+3,JobBERT-v2,MNRL,27,635,Advocate,ETL Developer,0,0.14429534998283372,0
+3,JobBERT-v2,MNRL,27,897,Advocate,Python Developer,0,0.14441540106567957,0
+3,JobBERT-v2,MNRL,31,1109,Arts,Arts,1,0.5209045133351904,1
+3,JobBERT-v2,MNRL,31,468,Arts,Advocate,0,0.15719204248291901,0
+3,JobBERT-v2,MNRL,31,698,Arts,HR,0,0.22705603694542212,0
+3,JobBERT-v2,MNRL,34,1100,Arts,Arts,1,0.2061923290575049,0
+3,JobBERT-v2,MNRL,34,563,Arts,Database,0,0.21218612290966854,0
+3,JobBERT-v2,MNRL,34,1086,Arts,Automation Testing,0,0.14695714218136416,0
+3,JobBERT-v2,MNRL,38,979,Web Designing,Web Designing,1,0.5427995171769496,1
+3,JobBERT-v2,MNRL,38,606,Web Designing,DotNet Developer,0,0.4790924287907286,1
+3,JobBERT-v2,MNRL,38,901,Web Designing,SAP Developer,0,0.19228850123111293,0
+3,JobBERT-v2,MNRL,40,1083,Mechanical Engineer,Mechanical Engineer,1,0.48544090298135295,1
+3,JobBERT-v2,MNRL,40,560,Mechanical Engineer,Database,0,0.18587183118544187,0
+3,JobBERT-v2,MNRL,40,1012,Mechanical Engineer,Health and fitness,0,0.18572149587532424,0
+3,JobBERT-v2,MNRL,41,799,Mechanical Engineer,Mechanical Engineer,1,0.5042736692441191,1
+3,JobBERT-v2,MNRL,41,1038,Mechanical Engineer,Automation Testing,0,0.3272979551805887,0
+3,JobBERT-v2,MNRL,41,902,Mechanical Engineer,SAP Developer,0,0.3473356140050947,0
+3,JobBERT-v2,MNRL,42,1039,Mechanical Engineer,Mechanical Engineer,1,0.5261919799759526,1
+3,JobBERT-v2,MNRL,42,825,Mechanical Engineer,Network Security Engineer,0,0.11737446855314135,0
+3,JobBERT-v2,MNRL,42,868,Mechanical Engineer,PMO,0,0.29423763014301524,0
+3,JobBERT-v2,MNRL,43,1023,Mechanical Engineer,Mechanical Engineer,1,0.5220909849555068,1
+3,JobBERT-v2,MNRL,43,874,Mechanical Engineer,PMO,0,0.16124888271293672,0
+3,JobBERT-v2,MNRL,43,840,Mechanical Engineer,Operations Manager,0,0.2538790889769481,0
+3,JobBERT-v2,MNRL,47,933,Sales,Sales,1,0.5799978308990565,1
+3,JobBERT-v2,MNRL,47,734,Sales,Health and fitness,0,0.42854974653668965,1
+3,JobBERT-v2,MNRL,47,479,Sales,Business Analyst,0,0.15363055681657123,0
+3,JobBERT-v2,MNRL,51,729,Health and fitness,Health and fitness,1,0.5260613802549092,1
+3,JobBERT-v2,MNRL,51,637,Health and fitness,ETL Developer,0,0.12448812343552447,0
+3,JobBERT-v2,MNRL,51,562,Health and fitness,Database,0,0.20963971384198227,0
+3,JobBERT-v2,MNRL,53,727,Health and fitness,Health and fitness,1,0.6647014642544311,1
+3,JobBERT-v2,MNRL,53,768,Health and fitness,Java Developer,0,0.1004560786670074,0
+3,JobBERT-v2,MNRL,53,1009,Health and fitness,ETL Developer,0,-0.002303524816522936,0
+3,JobBERT-v2,MNRL,57,509,Civil Engineer,Civil Engineer,1,0.7087860119325566,1
+3,JobBERT-v2,MNRL,57,443,Civil Engineer,Advocate,0,0.22721778966553913,0
+3,JobBERT-v2,MNRL,57,489,Civil Engineer,Business Analyst,0,0.19547927001212573,0
+3,JobBERT-v2,MNRL,58,1075,Civil Engineer,Civil Engineer,1,0.2757805874138593,0
+3,JobBERT-v2,MNRL,58,593,Civil Engineer,DevOps Engineer,0,0.17721557663017887,0
+3,JobBERT-v2,MNRL,58,1073,Civil Engineer,Arts,0,0.13493667847247162,0
+3,JobBERT-v2,MNRL,65,1040,Java Developer,Java Developer,1,0.38795446372458925,1
+3,JobBERT-v2,MNRL,65,514,Java Developer,Civil Engineer,0,0.2600442487139577,0
+3,JobBERT-v2,MNRL,65,1017,Java Developer,Blockchain,0,0.32594059062588104,0
+3,JobBERT-v2,MNRL,67,759,Java Developer,Java Developer,1,0.5608897754572781,1
+3,JobBERT-v2,MNRL,67,636,Java Developer,ETL Developer,0,0.23128705740566743,0
+3,JobBERT-v2,MNRL,67,735,Java Developer,Health and fitness,0,0.1854588062088223,0
+3,JobBERT-v2,MNRL,70,748,Java Developer,Java Developer,1,0.7009856056118232,1
+3,JobBERT-v2,MNRL,70,1053,Java Developer,Python Developer,0,0.43150448380233175,1
+3,JobBERT-v2,MNRL,70,538,Java Developer,Data Science,0,0.25271440004443624,0
+3,JobBERT-v2,MNRL,72,761,Java Developer,Java Developer,1,0.5760831641693089,1
+3,JobBERT-v2,MNRL,72,882,Java Developer,PMO,0,0.18209274842610823,0
+3,JobBERT-v2,MNRL,72,570,Java Developer,Database,0,0.19277027337548458,0
+3,JobBERT-v2,MNRL,73,753,Java Developer,Java Developer,1,0.5082134455030254,1
+3,JobBERT-v2,MNRL,73,1041,Java Developer,Python Developer,0,0.287230488968579,0
+3,JobBERT-v2,MNRL,73,980,Java Developer,Web Designing,0,0.28412137869381626,0
+3,JobBERT-v2,MNRL,76,471,Business Analyst,Business Analyst,1,0.5418328288155585,1
+3,JobBERT-v2,MNRL,76,839,Business Analyst,Operations Manager,0,0.3033449156273772,0
+3,JobBERT-v2,MNRL,76,713,Business Analyst,Hadoop,0,0.4118737266435306,1
+3,JobBERT-v2,MNRL,77,474,Business Analyst,Business Analyst,1,0.6754688852008187,1
+3,JobBERT-v2,MNRL,77,452,Business Analyst,Advocate,0,0.22497639448117157,0
+3,JobBERT-v2,MNRL,77,572,Business Analyst,Database,0,0.21960767100677386,0
+3,JobBERT-v2,MNRL,78,492,Business Analyst,Business Analyst,1,0.6310350173801001,1
+3,JobBERT-v2,MNRL,78,642,Business Analyst,Electrical Engineering,0,0.15915719883507654,0
+3,JobBERT-v2,MNRL,78,897,Business Analyst,Python Developer,0,0.41906988844479914,1
+3,JobBERT-v2,MNRL,82,904,SAP Developer,SAP Developer,1,0.7514206720599476,1
+3,JobBERT-v2,MNRL,82,748,SAP Developer,Java Developer,0,0.31912538364591486,0
+3,JobBERT-v2,MNRL,82,1029,SAP Developer,Arts,0,0.13918474388902405,0
+3,JobBERT-v2,MNRL,83,904,SAP Developer,SAP Developer,1,0.8436952508824356,1
+3,JobBERT-v2,MNRL,83,596,SAP Developer,DevOps Engineer,0,0.26731660471427504,0
+3,JobBERT-v2,MNRL,83,694,SAP Developer,HR,0,0.153477757419841,0
+3,JobBERT-v2,MNRL,84,904,SAP Developer,SAP Developer,1,0.6867735622936211,1
+3,JobBERT-v2,MNRL,84,474,SAP Developer,Business Analyst,0,0.41590341427438926,1
+3,JobBERT-v2,MNRL,84,1014,SAP Developer,ETL Developer,0,0.1877281503299154,0
+3,JobBERT-v2,MNRL,87,1038,Automation Testing,Automation Testing,1,0.738238498220559,1
+3,JobBERT-v2,MNRL,87,923,Automation Testing,Sales,0,0.11645507643856788,0
+3,JobBERT-v2,MNRL,87,899,Automation Testing,Python Developer,0,0.3764924078707757,0
+3,JobBERT-v2,MNRL,88,1086,Automation Testing,Automation Testing,1,0.6572907961026307,1
+3,JobBERT-v2,MNRL,88,677,Automation Testing,HR,0,0.19957306491075055,0
+3,JobBERT-v2,MNRL,88,559,Automation Testing,Data Science,0,0.18450531391707042,0
+3,JobBERT-v2,MNRL,98,642,Electrical Engineering,Electrical Engineering,1,0.41165963029041924,1
+3,JobBERT-v2,MNRL,98,1013,Electrical Engineering,Network Security Engineer,0,0.19014024297814985,0
+3,JobBERT-v2,MNRL,98,519,Electrical Engineering,Civil Engineer,0,0.17371165917641807,0
+3,JobBERT-v2,MNRL,108,896,Python Developer,Python Developer,1,0.5457728751114559,1
+3,JobBERT-v2,MNRL,108,1017,Python Developer,Blockchain,0,0.2708998615450587,0
+3,JobBERT-v2,MNRL,108,1072,Python Developer,Operations Manager,0,0.125262313339715,0
+3,JobBERT-v2,MNRL,115,578,DevOps Engineer,DevOps Engineer,1,0.44795198928862245,1
+3,JobBERT-v2,MNRL,115,896,DevOps Engineer,Python Developer,0,0.33809961642523184,0
+3,JobBERT-v2,MNRL,115,841,DevOps Engineer,Operations Manager,0,0.32342721405673275,0
+3,JobBERT-v2,MNRL,117,810,Network Security Engineer,Network Security Engineer,1,0.6723846592495608,1
+3,JobBERT-v2,MNRL,117,1037,Network Security Engineer,Advocate,0,0.13834798063260367,0
+3,JobBERT-v2,MNRL,117,1054,Network Security Engineer,DotNet Developer,0,0.24218580057776307,0
+3,JobBERT-v2,MNRL,125,568,Database,Database,1,0.9371335247478206,1
+3,JobBERT-v2,MNRL,125,1098,Database,Arts,0,0.152111205436416,0
+3,JobBERT-v2,MNRL,125,618,Database,DotNet Developer,0,0.18488479642571398,0
+3,JobBERT-v2,MNRL,126,1063,Database,Database,1,0.5479136954729806,1
+3,JobBERT-v2,MNRL,126,1057,Database,Arts,0,0.11554364233136073,0
+3,JobBERT-v2,MNRL,126,981,Database,Web Designing,0,0.18887704232271624,0
+3,JobBERT-v2,MNRL,132,570,Database,Database,1,0.6272421551738466,1
+3,JobBERT-v2,MNRL,132,452,Database,Advocate,0,0.22575633991963717,0
+3,JobBERT-v2,MNRL,132,1086,Database,Automation Testing,0,0.31579732877583105,0
+3,JobBERT-v2,MNRL,141,701,Hadoop,Hadoop,1,0.7577378489637585,1
+3,JobBERT-v2,MNRL,141,865,Hadoop,PMO,0,0.2985072842779525,0
+3,JobBERT-v2,MNRL,141,967,Hadoop,Testing,0,0.26058408482528367,0
+3,JobBERT-v2,MNRL,143,640,ETL Developer,ETL Developer,1,0.49883963930853703,1
+3,JobBERT-v2,MNRL,143,835,ETL Developer,Operations Manager,0,0.1116858785093286,0
+3,JobBERT-v2,MNRL,143,1114,ETL Developer,Java Developer,0,0.2550753810871969,0
+3,JobBERT-v2,MNRL,151,613,DotNet Developer,DotNet Developer,1,0.7457403300114435,1
+3,JobBERT-v2,MNRL,151,703,DotNet Developer,Hadoop,0,0.03469696204297996,0
+3,JobBERT-v2,MNRL,151,900,DotNet Developer,Python Developer,0,0.23315858301692102,0
+3,JobBERT-v2,MNRL,157,1017,Blockchain,Blockchain,1,0.6316603081601958,1
+3,JobBERT-v2,MNRL,157,961,Blockchain,Testing,0,0.3467853501467305,0
+3,JobBERT-v2,MNRL,157,504,Blockchain,Civil Engineer,0,0.13112392406303938,0
+3,JobBERT-v2,MNRL,158,1017,Blockchain,Blockchain,1,0.5580628888666554,1
+3,JobBERT-v2,MNRL,158,965,Blockchain,Testing,0,0.29029387925022143,0
+3,JobBERT-v2,MNRL,158,778,Blockchain,Mechanical Engineer,0,0.4710030846062609,1
+3,JobBERT-v2,MNRL,163,962,Testing,Testing,1,0.5093243133579312,1
+3,JobBERT-v2,MNRL,163,760,Testing,Java Developer,0,0.11187014312261585,0
+3,JobBERT-v2,MNRL,163,1105,Testing,Arts,0,0.1570623575459084,0
+3,JobBERT-v2,MNRL,164,968,Testing,Testing,1,0.28930351918403896,0
+3,JobBERT-v2,MNRL,164,817,Testing,Network Security Engineer,0,0.19234434518318105,0
+3,JobBERT-v2,MNRL,164,440,Testing,Advocate,0,0.19176293187328697,0
+4,SBERT-mpnet-base-v2,MNRL,2,536,Data Science,Data Science,1,0.35576546080930466,0
+4,SBERT-mpnet-base-v2,MNRL,2,739,Data Science,Health and fitness,0,0.12059190600631378,0
+4,SBERT-mpnet-base-v2,MNRL,2,782,Data Science,Mechanical Engineer,0,0.2957558748423743,0
+4,SBERT-mpnet-base-v2,MNRL,5,550,Data Science,Data Science,1,0.4830133942224647,1
+4,SBERT-mpnet-base-v2,MNRL,5,731,Data Science,Health and fitness,0,0.06527277485875349,0
+4,SBERT-mpnet-base-v2,MNRL,5,874,Data Science,PMO,0,0.30542732111054444,0
+4,SBERT-mpnet-base-v2,MNRL,6,557,Data Science,Data Science,1,0.5882666354469861,1
+4,SBERT-mpnet-base-v2,MNRL,6,1002,Data Science,Web Designing,0,0.13503822342643843,0
+4,SBERT-mpnet-base-v2,MNRL,6,518,Data Science,Civil Engineer,0,0.19565804371337175,0
+4,SBERT-mpnet-base-v2,MNRL,11,695,HR,HR,1,0.538852684740896,1
+4,SBERT-mpnet-base-v2,MNRL,11,513,HR,Civil Engineer,0,0.12126984723275815,0
+4,SBERT-mpnet-base-v2,MNRL,11,594,HR,DevOps Engineer,0,-0.01644956183249613,0
+4,SBERT-mpnet-base-v2,MNRL,12,696,HR,HR,1,0.5915346354324617,1
+4,SBERT-mpnet-base-v2,MNRL,12,769,HR,Java Developer,0,0.2699704640779233,0
+4,SBERT-mpnet-base-v2,MNRL,12,846,HR,Operations Manager,0,0.4367884548173959,1
+4,SBERT-mpnet-base-v2,MNRL,14,700,HR,HR,1,0.5272619583028315,1
+4,SBERT-mpnet-base-v2,MNRL,14,833,HR,Network Security Engineer,0,0.1686949602956917,0
+4,SBERT-mpnet-base-v2,MNRL,14,905,HR,SAP Developer,0,0.3156573940747526,0
+4,SBERT-mpnet-base-v2,MNRL,16,697,HR,HR,1,0.2852096907767367,0
+4,SBERT-mpnet-base-v2,MNRL,16,751,HR,Java Developer,0,0.18643538770676701,0
+4,SBERT-mpnet-base-v2,MNRL,16,701,HR,Hadoop,0,0.20767000083868642,0
+4,SBERT-mpnet-base-v2,MNRL,18,674,HR,HR,1,0.42964531657521193,1
+4,SBERT-mpnet-base-v2,MNRL,18,637,HR,ETL Developer,0,0.33217744636971036,0
+4,SBERT-mpnet-base-v2,MNRL,18,1025,HR,Arts,0,0.16920453566814314,0
+4,SBERT-mpnet-base-v2,MNRL,19,688,HR,HR,1,0.26401918455164197,0
+4,SBERT-mpnet-base-v2,MNRL,19,1120,HR,Advocate,0,-0.006197843147567541,0
+4,SBERT-mpnet-base-v2,MNRL,19,1017,HR,Blockchain,0,0.31503118553002124,0
+4,SBERT-mpnet-base-v2,MNRL,20,467,Advocate,Advocate,1,0.5629487060745312,1
+4,SBERT-mpnet-base-v2,MNRL,20,730,Advocate,Health and fitness,0,0.194371187210962,0
+4,SBERT-mpnet-base-v2,MNRL,20,1113,Advocate,Operations Manager,0,0.25952137033011363,0
+4,SBERT-mpnet-base-v2,MNRL,24,457,Advocate,Advocate,1,0.5148749809797668,1
+4,SBERT-mpnet-base-v2,MNRL,24,1017,Advocate,Blockchain,0,0.2090992430533144,0
+4,SBERT-mpnet-base-v2,MNRL,24,666,Advocate,Electrical Engineering,0,0.2494338396216788,0
+4,SBERT-mpnet-base-v2,MNRL,25,460,Advocate,Advocate,1,0.3884360383175058,1
+4,SBERT-mpnet-base-v2,MNRL,25,638,Advocate,ETL Developer,0,0.19377792306907338,0
+4,SBERT-mpnet-base-v2,MNRL,25,1082,Advocate,Arts,0,0.18797750375019726,0
+4,SBERT-mpnet-base-v2,MNRL,26,469,Advocate,Advocate,1,0.3996257266891773,1
+4,SBERT-mpnet-base-v2,MNRL,26,755,Advocate,Java Developer,0,0.12732713032034662,0
+4,SBERT-mpnet-base-v2,MNRL,26,864,Advocate,Operations Manager,0,0.1140679816428154,0
+4,SBERT-mpnet-base-v2,MNRL,28,453,Advocate,Advocate,1,0.47262374981201444,1
+4,SBERT-mpnet-base-v2,MNRL,28,494,Advocate,Business Analyst,0,0.19273200055320877,0
+4,SBERT-mpnet-base-v2,MNRL,28,1041,Advocate,Python Developer,0,0.08161059755532336,0
+4,SBERT-mpnet-base-v2,MNRL,29,459,Advocate,Advocate,1,0.45652981948489935,1
+4,SBERT-mpnet-base-v2,MNRL,29,946,Advocate,Testing,0,0.11987800280984813,0
+4,SBERT-mpnet-base-v2,MNRL,29,1015,Advocate,Business Analyst,0,0.10835955946576073,0
+4,SBERT-mpnet-base-v2,MNRL,34,1112,Arts,Arts,1,0.17208792716382282,0
+4,SBERT-mpnet-base-v2,MNRL,34,787,Arts,Mechanical Engineer,0,0.14112041398566402,0
+4,SBERT-mpnet-base-v2,MNRL,34,1074,Arts,Sales,0,0.04842257976336168,0
+4,SBERT-mpnet-base-v2,MNRL,41,803,Mechanical Engineer,Mechanical Engineer,1,0.3907155119090637,1
+4,SBERT-mpnet-base-v2,MNRL,41,710,Mechanical Engineer,Hadoop,0,0.23016102270195904,0
+4,SBERT-mpnet-base-v2,MNRL,41,899,Mechanical Engineer,Python Developer,0,0.28675723444058215,0
+4,SBERT-mpnet-base-v2,MNRL,45,941,Sales,Sales,1,0.5259777258227868,1
+4,SBERT-mpnet-base-v2,MNRL,45,571,Sales,Database,0,0.1630538447354251,0
+4,SBERT-mpnet-base-v2,MNRL,45,1047,Sales,Arts,0,0.1541464972763261,0
+4,SBERT-mpnet-base-v2,MNRL,47,1031,Sales,Sales,1,0.487742681404994,1
+4,SBERT-mpnet-base-v2,MNRL,47,532,Sales,Data Science,0,0.14438913879673687,0
+4,SBERT-mpnet-base-v2,MNRL,47,796,Sales,Mechanical Engineer,0,0.12224958835044421,0
+4,SBERT-mpnet-base-v2,MNRL,48,1048,Sales,Sales,1,0.5353953412315141,1
+4,SBERT-mpnet-base-v2,MNRL,48,507,Sales,Civil Engineer,0,0.21818896230007467,0
+4,SBERT-mpnet-base-v2,MNRL,48,572,Sales,Database,0,0.30583350075803517,0
+4,SBERT-mpnet-base-v2,MNRL,61,501,Civil Engineer,Civil Engineer,1,0.39494387676940396,1
+4,SBERT-mpnet-base-v2,MNRL,61,746,Civil Engineer,Java Developer,0,0.1716541104685648,0
+4,SBERT-mpnet-base-v2,MNRL,61,1056,Civil Engineer,Blockchain,0,0.17157678640498478,0
+4,SBERT-mpnet-base-v2,MNRL,65,770,Java Developer,Java Developer,1,0.5946994982380707,1
+4,SBERT-mpnet-base-v2,MNRL,65,657,Java Developer,Electrical Engineering,0,0.24283129939929737,0
+4,SBERT-mpnet-base-v2,MNRL,65,499,Java Developer,Business Analyst,0,0.1935232948535381,0
+4,SBERT-mpnet-base-v2,MNRL,74,1040,Java Developer,Java Developer,1,0.43446415012285977,1
+4,SBERT-mpnet-base-v2,MNRL,74,874,Java Developer,PMO,0,0.21349837286196377,0
+4,SBERT-mpnet-base-v2,MNRL,74,838,Java Developer,Operations Manager,0,0.16480996171405563,0
+4,SBERT-mpnet-base-v2,MNRL,76,1044,Business Analyst,Business Analyst,1,0.5923332070809624,1
+4,SBERT-mpnet-base-v2,MNRL,76,514,Business Analyst,Civil Engineer,0,0.14404061034099697,0
+4,SBERT-mpnet-base-v2,MNRL,76,889,Business Analyst,PMO,0,0.3105809580600587,0
+4,SBERT-mpnet-base-v2,MNRL,77,486,Business Analyst,Business Analyst,1,0.5481593482373923,1
+4,SBERT-mpnet-base-v2,MNRL,77,852,Business Analyst,Operations Manager,0,0.4288411937292002,1
+4,SBERT-mpnet-base-v2,MNRL,77,512,Business Analyst,Civil Engineer,0,0.3323981217632828,0
+4,SBERT-mpnet-base-v2,MNRL,80,486,Business Analyst,Business Analyst,1,0.5056834838086235,1
+4,SBERT-mpnet-base-v2,MNRL,80,896,Business Analyst,Python Developer,0,0.02435672351127962,0
+4,SBERT-mpnet-base-v2,MNRL,80,510,Business Analyst,Civil Engineer,0,0.11208039893594442,0
+4,SBERT-mpnet-base-v2,MNRL,81,912,SAP Developer,SAP Developer,1,0.4477936213746477,1
+4,SBERT-mpnet-base-v2,MNRL,81,640,SAP Developer,ETL Developer,0,0.34607630976915377,0
+4,SBERT-mpnet-base-v2,MNRL,81,749,SAP Developer,Java Developer,0,0.3875466544735796,0
+4,SBERT-mpnet-base-v2,MNRL,83,902,SAP Developer,SAP Developer,1,0.7425042442433155,1
+4,SBERT-mpnet-base-v2,MNRL,83,921,SAP Developer,Sales,0,0.2880872415171369,0
+4,SBERT-mpnet-base-v2,MNRL,83,555,SAP Developer,Data Science,0,0.26244230933134005,0
+4,SBERT-mpnet-base-v2,MNRL,86,904,SAP Developer,SAP Developer,1,0.5786026008570803,1
+4,SBERT-mpnet-base-v2,MNRL,86,1086,SAP Developer,Automation Testing,0,0.27894308097864656,0
+4,SBERT-mpnet-base-v2,MNRL,86,861,SAP Developer,Operations Manager,0,0.3449374044071272,0
+4,SBERT-mpnet-base-v2,MNRL,89,1086,Automation Testing,Automation Testing,1,0.6262461888686762,1
+4,SBERT-mpnet-base-v2,MNRL,89,896,Automation Testing,Python Developer,0,0.3363137972995766,0
+4,SBERT-mpnet-base-v2,MNRL,89,1110,Automation Testing,Electrical Engineering,0,0.3024172508302888,0
+4,SBERT-mpnet-base-v2,MNRL,90,1038,Automation Testing,Automation Testing,1,0.6361754840748098,1
+4,SBERT-mpnet-base-v2,MNRL,90,841,Automation Testing,Operations Manager,0,0.21515088836501825,0
+4,SBERT-mpnet-base-v2,MNRL,90,899,Automation Testing,Python Developer,0,0.3479762217890227,0
+4,SBERT-mpnet-base-v2,MNRL,102,862,Operations Manager,Operations Manager,1,0.4124736537709876,1
+4,SBERT-mpnet-base-v2,MNRL,102,639,Operations Manager,ETL Developer,0,0.26844889269231065,0
+4,SBERT-mpnet-base-v2,MNRL,102,651,Operations Manager,Electrical Engineering,0,0.5694615108336576,1
+4,SBERT-mpnet-base-v2,MNRL,105,1053,Python Developer,Python Developer,1,0.2684226229968353,0
+4,SBERT-mpnet-base-v2,MNRL,105,681,Python Developer,HR,0,-0.03237590162031053,0
+4,SBERT-mpnet-base-v2,MNRL,105,623,Python Developer,DotNet Developer,0,0.2748540197726433,0
+4,SBERT-mpnet-base-v2,MNRL,108,1088,Python Developer,Python Developer,1,0.34263822035765223,0
+4,SBERT-mpnet-base-v2,MNRL,108,542,Python Developer,Data Science,0,0.49337355744645717,1
+4,SBERT-mpnet-base-v2,MNRL,108,1070,Python Developer,Health and fitness,0,0.23024011286161156,0
+4,SBERT-mpnet-base-v2,MNRL,110,587,DevOps Engineer,DevOps Engineer,1,0.6618834174327494,1
+4,SBERT-mpnet-base-v2,MNRL,110,1057,DevOps Engineer,Arts,0,0.22164799705699714,0
+4,SBERT-mpnet-base-v2,MNRL,110,1038,DevOps Engineer,Automation Testing,0,0.3702045473099376,0
+4,SBERT-mpnet-base-v2,MNRL,113,596,DevOps Engineer,DevOps Engineer,1,0.4790247746437193,1
+4,SBERT-mpnet-base-v2,MNRL,113,1086,DevOps Engineer,Automation Testing,0,0.3042138441620366,0
+4,SBERT-mpnet-base-v2,MNRL,113,631,DevOps Engineer,DotNet Developer,0,0.29965078401396444,0
+4,SBERT-mpnet-base-v2,MNRL,116,806,Network Security Engineer,Network Security Engineer,1,0.6827189499930768,1
+4,SBERT-mpnet-base-v2,MNRL,116,757,Network Security Engineer,Java Developer,0,0.15235463748846878,0
+4,SBERT-mpnet-base-v2,MNRL,116,1080,Network Security Engineer,Database,0,0.1909326351970866,0
+4,SBERT-mpnet-base-v2,MNRL,118,830,Network Security Engineer,Network Security Engineer,1,0.5229202402672778,1
+4,SBERT-mpnet-base-v2,MNRL,118,627,Network Security Engineer,DotNet Developer,0,0.2071971877845497,0
+4,SBERT-mpnet-base-v2,MNRL,118,1030,Network Security Engineer,Sales,0,0.3177562002438512,0
+4,SBERT-mpnet-base-v2,MNRL,119,828,Network Security Engineer,Network Security Engineer,1,0.7923215363769064,1
+4,SBERT-mpnet-base-v2,MNRL,119,1081,Network Security Engineer,Arts,0,0.14285175718379994,0
+4,SBERT-mpnet-base-v2,MNRL,119,554,Network Security Engineer,Data Science,0,0.25298879614804687,0
+4,SBERT-mpnet-base-v2,MNRL,121,1096,PMO,PMO,1,0.6369239738416752,1
+4,SBERT-mpnet-base-v2,MNRL,121,905,PMO,SAP Developer,0,0.3683481003708918,0
+4,SBERT-mpnet-base-v2,MNRL,121,1088,PMO,Python Developer,0,0.20122323908733844,0
+4,SBERT-mpnet-base-v2,MNRL,132,561,Database,Database,1,0.5999119545126348,1
+4,SBERT-mpnet-base-v2,MNRL,132,768,Database,Java Developer,0,0.3249833387080086,0
+4,SBERT-mpnet-base-v2,MNRL,132,682,Database,HR,0,0.2510457623627443,0
+4,SBERT-mpnet-base-v2,MNRL,134,563,Database,Database,1,0.6934549095053129,1
+4,SBERT-mpnet-base-v2,MNRL,134,945,Database,Testing,0,0.1592767508527783,0
+4,SBERT-mpnet-base-v2,MNRL,134,883,Database,PMO,0,0.16438976374257055,0
+4,SBERT-mpnet-base-v2,MNRL,138,713,Hadoop,Hadoop,1,0.6939885695669403,1
+4,SBERT-mpnet-base-v2,MNRL,138,728,Hadoop,Health and fitness,0,-0.07774107282168755,0
+4,SBERT-mpnet-base-v2,MNRL,138,1088,Hadoop,Python Developer,0,0.2889169947105824,0
+4,SBERT-mpnet-base-v2,MNRL,139,706,Hadoop,Hadoop,1,0.4795514357261422,1
+4,SBERT-mpnet-base-v2,MNRL,139,648,Hadoop,Electrical Engineering,0,0.10339922044898413,0
+4,SBERT-mpnet-base-v2,MNRL,139,892,Hadoop,PMO,0,0.26561766194268377,0
+4,SBERT-mpnet-base-v2,MNRL,140,706,Hadoop,Hadoop,1,0.4014792675382624,1
+4,SBERT-mpnet-base-v2,MNRL,140,898,Hadoop,Python Developer,0,0.24010688597479268,0
+4,SBERT-mpnet-base-v2,MNRL,140,1034,Hadoop,Operations Manager,0,0.04908092855546138,0
+4,SBERT-mpnet-base-v2,MNRL,146,640,ETL Developer,ETL Developer,1,0.5616840276588767,1
+4,SBERT-mpnet-base-v2,MNRL,146,458,ETL Developer,Advocate,0,0.18685729005684226,0
+4,SBERT-mpnet-base-v2,MNRL,146,1089,ETL Developer,DotNet Developer,0,0.334268735897146,0
+4,SBERT-mpnet-base-v2,MNRL,151,623,DotNet Developer,DotNet Developer,1,0.6237890320944217,1
+4,SBERT-mpnet-base-v2,MNRL,151,1014,DotNet Developer,ETL Developer,0,0.18111650782722372,0
+4,SBERT-mpnet-base-v2,MNRL,151,844,DotNet Developer,Operations Manager,0,0.2104809417240462,0
+4,SBERT-mpnet-base-v2,MNRL,152,607,DotNet Developer,DotNet Developer,1,0.4493133126226265,1
+4,SBERT-mpnet-base-v2,MNRL,152,653,DotNet Developer,Electrical Engineering,0,0.27520167202751894,0
+4,SBERT-mpnet-base-v2,MNRL,152,1061,DotNet Developer,PMO,0,0.4784553773641613,1
+4,SBERT-mpnet-base-v2,MNRL,154,1017,Blockchain,Blockchain,1,0.6932542149505606,1
+4,SBERT-mpnet-base-v2,MNRL,154,1058,Blockchain,Civil Engineer,0,0.20764522766189494,0
+4,SBERT-mpnet-base-v2,MNRL,154,914,Blockchain,Sales,0,0.27175462272877837,0
+4,SBERT-mpnet-base-v2,MNRL,159,1045,Testing,Testing,1,0.5025107498953492,1
+4,SBERT-mpnet-base-v2,MNRL,159,1101,Testing,Network Security Engineer,0,0.39059836672211046,1
+4,SBERT-mpnet-base-v2,MNRL,159,1017,Testing,Blockchain,0,0.0915260665657302,0
+4,SBERT-MiniLM-L6-v2,MNRL,2,536,Data Science,Data Science,1,0.2327254939391723,0
+4,SBERT-MiniLM-L6-v2,MNRL,2,739,Data Science,Health and fitness,0,0.11331936518157619,0
+4,SBERT-MiniLM-L6-v2,MNRL,2,782,Data Science,Mechanical Engineer,0,0.2519872165680976,1
+4,SBERT-MiniLM-L6-v2,MNRL,5,550,Data Science,Data Science,1,0.3425999398931984,1
+4,SBERT-MiniLM-L6-v2,MNRL,5,731,Data Science,Health and fitness,0,0.10638251993043442,0
+4,SBERT-MiniLM-L6-v2,MNRL,5,874,Data Science,PMO,0,0.1158290605665665,0
+4,SBERT-MiniLM-L6-v2,MNRL,6,557,Data Science,Data Science,1,0.5193797492058645,1
+4,SBERT-MiniLM-L6-v2,MNRL,6,1002,Data Science,Web Designing,0,0.10184758444881624,0
+4,SBERT-MiniLM-L6-v2,MNRL,6,518,Data Science,Civil Engineer,0,0.13143394011421103,0
+4,SBERT-MiniLM-L6-v2,MNRL,11,695,HR,HR,1,0.5377550244222592,1
+4,SBERT-MiniLM-L6-v2,MNRL,11,513,HR,Civil Engineer,0,0.11906407132311236,0
+4,SBERT-MiniLM-L6-v2,MNRL,11,594,HR,DevOps Engineer,0,0.006573439818169182,0
+4,SBERT-MiniLM-L6-v2,MNRL,12,696,HR,HR,1,0.39592661880293795,1
+4,SBERT-MiniLM-L6-v2,MNRL,12,769,HR,Java Developer,0,0.2943352521323411,1
+4,SBERT-MiniLM-L6-v2,MNRL,12,846,HR,Operations Manager,0,0.2594920378776931,1
+4,SBERT-MiniLM-L6-v2,MNRL,14,700,HR,HR,1,0.3610864911288954,1
+4,SBERT-MiniLM-L6-v2,MNRL,14,833,HR,Network Security Engineer,0,0.13529286527519493,0
+4,SBERT-MiniLM-L6-v2,MNRL,14,905,HR,SAP Developer,0,0.23002003494728435,0
+4,SBERT-MiniLM-L6-v2,MNRL,16,697,HR,HR,1,0.21373044519020246,0
+4,SBERT-MiniLM-L6-v2,MNRL,16,751,HR,Java Developer,0,0.2857964293489493,1
+4,SBERT-MiniLM-L6-v2,MNRL,16,701,HR,Hadoop,0,0.09719558890064613,0
+4,SBERT-MiniLM-L6-v2,MNRL,18,674,HR,HR,1,0.24065998918130801,0
+4,SBERT-MiniLM-L6-v2,MNRL,18,637,HR,ETL Developer,0,0.2470224824865113,1
+4,SBERT-MiniLM-L6-v2,MNRL,18,1025,HR,Arts,0,0.04382682295475074,0
+4,SBERT-MiniLM-L6-v2,MNRL,19,688,HR,HR,1,0.0987269933025931,0
+4,SBERT-MiniLM-L6-v2,MNRL,19,1120,HR,Advocate,0,0.07746685920413,0
+4,SBERT-MiniLM-L6-v2,MNRL,19,1017,HR,Blockchain,0,0.3323999422238823,1
+4,SBERT-MiniLM-L6-v2,MNRL,20,467,Advocate,Advocate,1,0.355651205866587,1
+4,SBERT-MiniLM-L6-v2,MNRL,20,730,Advocate,Health and fitness,0,0.10329352093888299,0
+4,SBERT-MiniLM-L6-v2,MNRL,20,1113,Advocate,Operations Manager,0,0.24031563534101583,0
+4,SBERT-MiniLM-L6-v2,MNRL,24,457,Advocate,Advocate,1,0.5048554684381442,1
+4,SBERT-MiniLM-L6-v2,MNRL,24,1017,Advocate,Blockchain,0,0.1569848434815347,0
+4,SBERT-MiniLM-L6-v2,MNRL,24,666,Advocate,Electrical Engineering,0,0.17562733928504332,0
+4,SBERT-MiniLM-L6-v2,MNRL,25,460,Advocate,Advocate,1,0.3850396312797627,1
+4,SBERT-MiniLM-L6-v2,MNRL,25,638,Advocate,ETL Developer,0,0.20471263431468126,0
+4,SBERT-MiniLM-L6-v2,MNRL,25,1082,Advocate,Arts,0,0.03376751069219223,0
+4,SBERT-MiniLM-L6-v2,MNRL,26,469,Advocate,Advocate,1,0.2952217656605327,1
+4,SBERT-MiniLM-L6-v2,MNRL,26,755,Advocate,Java Developer,0,0.19780649802674669,0
+4,SBERT-MiniLM-L6-v2,MNRL,26,864,Advocate,Operations Manager,0,0.060703704225584486,0
+4,SBERT-MiniLM-L6-v2,MNRL,28,453,Advocate,Advocate,1,0.31237170550670657,1
+4,SBERT-MiniLM-L6-v2,MNRL,28,494,Advocate,Business Analyst,0,0.13547846162057237,0
+4,SBERT-MiniLM-L6-v2,MNRL,28,1041,Advocate,Python Developer,0,0.06987961018727891,0
+4,SBERT-MiniLM-L6-v2,MNRL,29,459,Advocate,Advocate,1,0.2703898407104967,1
+4,SBERT-MiniLM-L6-v2,MNRL,29,946,Advocate,Testing,0,0.16288412672580585,0
+4,SBERT-MiniLM-L6-v2,MNRL,29,1015,Advocate,Business Analyst,0,0.06977489861098639,0
+4,SBERT-MiniLM-L6-v2,MNRL,34,1112,Arts,Arts,1,-0.01968929561719256,0
+4,SBERT-MiniLM-L6-v2,MNRL,34,787,Arts,Mechanical Engineer,0,0.13916431966583764,0
+4,SBERT-MiniLM-L6-v2,MNRL,34,1074,Arts,Sales,0,0.0009174419218285002,0
+4,SBERT-MiniLM-L6-v2,MNRL,41,803,Mechanical Engineer,Mechanical Engineer,1,0.350639265903492,1
+4,SBERT-MiniLM-L6-v2,MNRL,41,710,Mechanical Engineer,Hadoop,0,0.21281950796812452,0
+4,SBERT-MiniLM-L6-v2,MNRL,41,899,Mechanical Engineer,Python Developer,0,0.12557076807645043,0
+4,SBERT-MiniLM-L6-v2,MNRL,45,941,Sales,Sales,1,0.367666548283997,1
+4,SBERT-MiniLM-L6-v2,MNRL,45,571,Sales,Database,0,0.11321343563312669,0
+4,SBERT-MiniLM-L6-v2,MNRL,45,1047,Sales,Arts,0,0.0477508328458985,0
+4,SBERT-MiniLM-L6-v2,MNRL,47,1031,Sales,Sales,1,0.380895695187173,1
+4,SBERT-MiniLM-L6-v2,MNRL,47,532,Sales,Data Science,0,0.2936681370518906,1
+4,SBERT-MiniLM-L6-v2,MNRL,47,796,Sales,Mechanical Engineer,0,0.12168573872647828,0
+4,SBERT-MiniLM-L6-v2,MNRL,48,1048,Sales,Sales,1,0.4126468126731365,1
+4,SBERT-MiniLM-L6-v2,MNRL,48,507,Sales,Civil Engineer,0,0.1908737676269831,0
+4,SBERT-MiniLM-L6-v2,MNRL,48,572,Sales,Database,0,0.24793718127630976,1
+4,SBERT-MiniLM-L6-v2,MNRL,61,501,Civil Engineer,Civil Engineer,1,0.28525256238738295,1
+4,SBERT-MiniLM-L6-v2,MNRL,61,746,Civil Engineer,Java Developer,0,0.10069699121333638,0
+4,SBERT-MiniLM-L6-v2,MNRL,61,1056,Civil Engineer,Blockchain,0,0.17172330420356297,0
+4,SBERT-MiniLM-L6-v2,MNRL,65,770,Java Developer,Java Developer,1,0.43574611839021543,1
+4,SBERT-MiniLM-L6-v2,MNRL,65,657,Java Developer,Electrical Engineering,0,0.0539060623541916,0
+4,SBERT-MiniLM-L6-v2,MNRL,65,499,Java Developer,Business Analyst,0,-0.029555636548347395,0
+4,SBERT-MiniLM-L6-v2,MNRL,74,1040,Java Developer,Java Developer,1,0.43957043514437144,1
+4,SBERT-MiniLM-L6-v2,MNRL,74,874,Java Developer,PMO,0,0.1310968862134268,0
+4,SBERT-MiniLM-L6-v2,MNRL,74,838,Java Developer,Operations Manager,0,0.16923303929812933,0
+4,SBERT-MiniLM-L6-v2,MNRL,76,1044,Business Analyst,Business Analyst,1,0.3843963970476775,1
+4,SBERT-MiniLM-L6-v2,MNRL,76,514,Business Analyst,Civil Engineer,0,0.17693496737396414,0
+4,SBERT-MiniLM-L6-v2,MNRL,76,889,Business Analyst,PMO,0,0.380892631386218,1
+4,SBERT-MiniLM-L6-v2,MNRL,77,486,Business Analyst,Business Analyst,1,0.38374733348805024,1
+4,SBERT-MiniLM-L6-v2,MNRL,77,852,Business Analyst,Operations Manager,0,0.28881506251929695,1
+4,SBERT-MiniLM-L6-v2,MNRL,77,512,Business Analyst,Civil Engineer,0,0.25603670882184726,1
+4,SBERT-MiniLM-L6-v2,MNRL,80,486,Business Analyst,Business Analyst,1,0.388951229227955,1
+4,SBERT-MiniLM-L6-v2,MNRL,80,896,Business Analyst,Python Developer,0,0.05486047466835278,0
+4,SBERT-MiniLM-L6-v2,MNRL,80,510,Business Analyst,Civil Engineer,0,0.2058128425940895,0
+4,SBERT-MiniLM-L6-v2,MNRL,81,912,SAP Developer,SAP Developer,1,0.3594429120721323,1
+4,SBERT-MiniLM-L6-v2,MNRL,81,640,SAP Developer,ETL Developer,0,0.19264200492241815,0
+4,SBERT-MiniLM-L6-v2,MNRL,81,749,SAP Developer,Java Developer,0,0.23019077672898283,0
+4,SBERT-MiniLM-L6-v2,MNRL,83,902,SAP Developer,SAP Developer,1,0.7156272582100552,1
+4,SBERT-MiniLM-L6-v2,MNRL,83,921,SAP Developer,Sales,0,0.15861438447661055,0
+4,SBERT-MiniLM-L6-v2,MNRL,83,555,SAP Developer,Data Science,0,0.17239749720472233,0
+4,SBERT-MiniLM-L6-v2,MNRL,86,904,SAP Developer,SAP Developer,1,0.5189552643054947,1
+4,SBERT-MiniLM-L6-v2,MNRL,86,1086,SAP Developer,Automation Testing,0,0.2119859541691075,0
+4,SBERT-MiniLM-L6-v2,MNRL,86,861,SAP Developer,Operations Manager,0,0.24826286640207823,1
+4,SBERT-MiniLM-L6-v2,MNRL,89,1086,Automation Testing,Automation Testing,1,0.40608915730000883,1
+4,SBERT-MiniLM-L6-v2,MNRL,89,896,Automation Testing,Python Developer,0,0.2170093618310909,0
+4,SBERT-MiniLM-L6-v2,MNRL,89,1110,Automation Testing,Electrical Engineering,0,0.24951270994953093,1
+4,SBERT-MiniLM-L6-v2,MNRL,90,1038,Automation Testing,Automation Testing,1,0.5119884867501833,1
+4,SBERT-MiniLM-L6-v2,MNRL,90,841,Automation Testing,Operations Manager,0,0.11670756050762966,0
+4,SBERT-MiniLM-L6-v2,MNRL,90,899,Automation Testing,Python Developer,0,0.12568447706354519,0
+4,SBERT-MiniLM-L6-v2,MNRL,102,862,Operations Manager,Operations Manager,1,0.3725993341727923,1
+4,SBERT-MiniLM-L6-v2,MNRL,102,639,Operations Manager,ETL Developer,0,0.1609180931258743,0
+4,SBERT-MiniLM-L6-v2,MNRL,102,651,Operations Manager,Electrical Engineering,0,0.3214477642093735,1
+4,SBERT-MiniLM-L6-v2,MNRL,105,1053,Python Developer,Python Developer,1,0.20018142815581946,0
+4,SBERT-MiniLM-L6-v2,MNRL,105,681,Python Developer,HR,0,-0.08380145293575464,0
+4,SBERT-MiniLM-L6-v2,MNRL,105,623,Python Developer,DotNet Developer,0,0.02802746147962968,0
+4,SBERT-MiniLM-L6-v2,MNRL,108,1088,Python Developer,Python Developer,1,0.3351968406790112,1
+4,SBERT-MiniLM-L6-v2,MNRL,108,542,Python Developer,Data Science,0,0.2968937409618169,1
+4,SBERT-MiniLM-L6-v2,MNRL,108,1070,Python Developer,Health and fitness,0,0.2532200186344486,1
+4,SBERT-MiniLM-L6-v2,MNRL,110,587,DevOps Engineer,DevOps Engineer,1,0.3551911080537354,1
+4,SBERT-MiniLM-L6-v2,MNRL,110,1057,DevOps Engineer,Arts,0,0.07549807397245917,0
+4,SBERT-MiniLM-L6-v2,MNRL,110,1038,DevOps Engineer,Automation Testing,0,0.23148167236398565,0
+4,SBERT-MiniLM-L6-v2,MNRL,113,596,DevOps Engineer,DevOps Engineer,1,0.4726822227940275,1
+4,SBERT-MiniLM-L6-v2,MNRL,113,1086,DevOps Engineer,Automation Testing,0,0.21408863804450332,0
+4,SBERT-MiniLM-L6-v2,MNRL,113,631,DevOps Engineer,DotNet Developer,0,0.22830381404014943,0
+4,SBERT-MiniLM-L6-v2,MNRL,116,806,Network Security Engineer,Network Security Engineer,1,0.3950879725566205,1
+4,SBERT-MiniLM-L6-v2,MNRL,116,757,Network Security Engineer,Java Developer,0,0.1680455008216672,0
+4,SBERT-MiniLM-L6-v2,MNRL,116,1080,Network Security Engineer,Database,0,0.012844226711599495,0
+4,SBERT-MiniLM-L6-v2,MNRL,118,830,Network Security Engineer,Network Security Engineer,1,0.44396599123336533,1
+4,SBERT-MiniLM-L6-v2,MNRL,118,627,Network Security Engineer,DotNet Developer,0,0.13974993839734046,0
+4,SBERT-MiniLM-L6-v2,MNRL,118,1030,Network Security Engineer,Sales,0,0.22044324123903197,0
+4,SBERT-MiniLM-L6-v2,MNRL,119,828,Network Security Engineer,Network Security Engineer,1,0.6891793601674363,1
+4,SBERT-MiniLM-L6-v2,MNRL,119,1081,Network Security Engineer,Arts,0,-0.02407406594651262,0
+4,SBERT-MiniLM-L6-v2,MNRL,119,554,Network Security Engineer,Data Science,0,0.07155684698028601,0
+4,SBERT-MiniLM-L6-v2,MNRL,121,1096,PMO,PMO,1,0.5046889304855262,1
+4,SBERT-MiniLM-L6-v2,MNRL,121,905,PMO,SAP Developer,0,0.3592759180906567,1
+4,SBERT-MiniLM-L6-v2,MNRL,121,1088,PMO,Python Developer,0,0.15632528831731424,0
+4,SBERT-MiniLM-L6-v2,MNRL,132,561,Database,Database,1,0.4535098207045484,1
+4,SBERT-MiniLM-L6-v2,MNRL,132,768,Database,Java Developer,0,0.21549343831045142,0
+4,SBERT-MiniLM-L6-v2,MNRL,132,682,Database,HR,0,0.1987942473574562,0
+4,SBERT-MiniLM-L6-v2,MNRL,134,563,Database,Database,1,0.5302685529195286,1
+4,SBERT-MiniLM-L6-v2,MNRL,134,945,Database,Testing,0,0.1476683684714272,0
+4,SBERT-MiniLM-L6-v2,MNRL,134,883,Database,PMO,0,0.18734221503947152,0
+4,SBERT-MiniLM-L6-v2,MNRL,138,713,Hadoop,Hadoop,1,0.6926062022652231,1
+4,SBERT-MiniLM-L6-v2,MNRL,138,728,Hadoop,Health and fitness,0,-0.021596720755321267,0
+4,SBERT-MiniLM-L6-v2,MNRL,138,1088,Hadoop,Python Developer,0,0.07599581159989437,0
+4,SBERT-MiniLM-L6-v2,MNRL,139,706,Hadoop,Hadoop,1,0.39926002043292047,1
+4,SBERT-MiniLM-L6-v2,MNRL,139,648,Hadoop,Electrical Engineering,0,0.08917019690858467,0
+4,SBERT-MiniLM-L6-v2,MNRL,139,892,Hadoop,PMO,0,0.24328640216756175,1
+4,SBERT-MiniLM-L6-v2,MNRL,140,706,Hadoop,Hadoop,1,0.37811382360553863,1
+4,SBERT-MiniLM-L6-v2,MNRL,140,898,Hadoop,Python Developer,0,0.2629272398961511,1
+4,SBERT-MiniLM-L6-v2,MNRL,140,1034,Hadoop,Operations Manager,0,0.04941196597366922,0
+4,SBERT-MiniLM-L6-v2,MNRL,146,640,ETL Developer,ETL Developer,1,0.36994500718034,1
+4,SBERT-MiniLM-L6-v2,MNRL,146,458,ETL Developer,Advocate,0,0.16376705993275753,0
+4,SBERT-MiniLM-L6-v2,MNRL,146,1089,ETL Developer,DotNet Developer,0,0.15118770034252843,0
+4,SBERT-MiniLM-L6-v2,MNRL,151,623,DotNet Developer,DotNet Developer,1,0.4451210942031253,1
+4,SBERT-MiniLM-L6-v2,MNRL,151,1014,DotNet Developer,ETL Developer,0,0.18136350175188984,0
+4,SBERT-MiniLM-L6-v2,MNRL,151,844,DotNet Developer,Operations Manager,0,0.1204364496058383,0
+4,SBERT-MiniLM-L6-v2,MNRL,152,607,DotNet Developer,DotNet Developer,1,0.26373011477535385,1
+4,SBERT-MiniLM-L6-v2,MNRL,152,653,DotNet Developer,Electrical Engineering,0,0.1364498335007272,0
+4,SBERT-MiniLM-L6-v2,MNRL,152,1061,DotNet Developer,PMO,0,0.333382126924165,1
+4,SBERT-MiniLM-L6-v2,MNRL,154,1017,Blockchain,Blockchain,1,0.526969652862667,1
+4,SBERT-MiniLM-L6-v2,MNRL,154,1058,Blockchain,Civil Engineer,0,0.2115491928616748,0
+4,SBERT-MiniLM-L6-v2,MNRL,154,914,Blockchain,Sales,0,0.19340151642500947,0
+4,SBERT-MiniLM-L6-v2,MNRL,159,1045,Testing,Testing,1,0.38380654546253573,1
+4,SBERT-MiniLM-L6-v2,MNRL,159,1101,Testing,Network Security Engineer,0,0.2655582907861108,1
+4,SBERT-MiniLM-L6-v2,MNRL,159,1017,Testing,Blockchain,0,0.05942553439502511,0
+4,JobBERT-v2,MNRL,2,536,Data Science,Data Science,1,0.41638702227391156,1
+4,JobBERT-v2,MNRL,2,739,Data Science,Health and fitness,0,0.15371116647206126,0
+4,JobBERT-v2,MNRL,2,782,Data Science,Mechanical Engineer,0,0.20920799103023913,0
+4,JobBERT-v2,MNRL,5,550,Data Science,Data Science,1,0.2797233090660594,0
+4,JobBERT-v2,MNRL,5,731,Data Science,Health and fitness,0,0.1577232104099454,0
+4,JobBERT-v2,MNRL,5,874,Data Science,PMO,0,0.2338616603575733,0
+4,JobBERT-v2,MNRL,6,557,Data Science,Data Science,1,0.7787484607385216,1
+4,JobBERT-v2,MNRL,6,1002,Data Science,Web Designing,0,0.14434612981897885,0
+4,JobBERT-v2,MNRL,6,518,Data Science,Civil Engineer,0,0.1739410148013527,0
+4,JobBERT-v2,MNRL,11,695,HR,HR,1,0.6765188473414409,1
+4,JobBERT-v2,MNRL,11,513,HR,Civil Engineer,0,0.08493801724982478,0
+4,JobBERT-v2,MNRL,11,594,HR,DevOps Engineer,0,0.08386046904482836,0
+4,JobBERT-v2,MNRL,12,696,HR,HR,1,0.5039960399497748,1
+4,JobBERT-v2,MNRL,12,769,HR,Java Developer,0,0.20017661008886667,0
+4,JobBERT-v2,MNRL,12,846,HR,Operations Manager,0,0.31705094776770354,0
+4,JobBERT-v2,MNRL,14,700,HR,HR,1,0.6147056361068304,1
+4,JobBERT-v2,MNRL,14,833,HR,Network Security Engineer,0,0.01706902167993766,0
+4,JobBERT-v2,MNRL,14,905,HR,SAP Developer,0,0.15423497067024544,0
+4,JobBERT-v2,MNRL,16,697,HR,HR,1,0.24751432422049724,0
+4,JobBERT-v2,MNRL,16,751,HR,Java Developer,0,0.30376276921128825,0
+4,JobBERT-v2,MNRL,16,701,HR,Hadoop,0,0.17257166609556387,0
+4,JobBERT-v2,MNRL,18,674,HR,HR,1,0.4859535842419066,1
+4,JobBERT-v2,MNRL,18,637,HR,ETL Developer,0,0.20087896370899708,0
+4,JobBERT-v2,MNRL,18,1025,HR,Arts,0,0.1905134873723013,0
+4,JobBERT-v2,MNRL,19,688,HR,HR,1,0.23463827822093866,0
+4,JobBERT-v2,MNRL,19,1120,HR,Advocate,0,0.12001444721657682,0
+4,JobBERT-v2,MNRL,19,1017,HR,Blockchain,0,0.44822396774437384,1
+4,JobBERT-v2,MNRL,20,467,Advocate,Advocate,1,0.5728487064411034,1
+4,JobBERT-v2,MNRL,20,730,Advocate,Health and fitness,0,0.1649720674424225,0
+4,JobBERT-v2,MNRL,20,1113,Advocate,Operations Manager,0,0.15561598508340227,0
+4,JobBERT-v2,MNRL,24,457,Advocate,Advocate,1,0.5644847581263321,1
+4,JobBERT-v2,MNRL,24,1017,Advocate,Blockchain,0,0.13225167237737162,0
+4,JobBERT-v2,MNRL,24,666,Advocate,Electrical Engineering,0,0.31784686660254247,0
+4,JobBERT-v2,MNRL,25,460,Advocate,Advocate,1,0.5247239944339837,1
+4,JobBERT-v2,MNRL,25,638,Advocate,ETL Developer,0,0.18919716655910787,0
+4,JobBERT-v2,MNRL,25,1082,Advocate,Arts,0,0.13628100957250439,0
+4,JobBERT-v2,MNRL,26,469,Advocate,Advocate,1,0.5407190496407146,1
+4,JobBERT-v2,MNRL,26,755,Advocate,Java Developer,0,0.18782970371149774,0
+4,JobBERT-v2,MNRL,26,864,Advocate,Operations Manager,0,0.13888067623678632,0
+4,JobBERT-v2,MNRL,28,453,Advocate,Advocate,1,0.6387031531698611,1
+4,JobBERT-v2,MNRL,28,494,Advocate,Business Analyst,0,0.14426133600781446,0
+4,JobBERT-v2,MNRL,28,1041,Advocate,Python Developer,0,0.07756339463747493,0
+4,JobBERT-v2,MNRL,29,459,Advocate,Advocate,1,0.4590334118769729,1
+4,JobBERT-v2,MNRL,29,946,Advocate,Testing,0,0.12795736121027745,0
+4,JobBERT-v2,MNRL,29,1015,Advocate,Business Analyst,0,0.16805716357596653,0
+4,JobBERT-v2,MNRL,34,1112,Arts,Arts,1,0.18939956713005732,0
+4,JobBERT-v2,MNRL,34,787,Arts,Mechanical Engineer,0,0.2679365872580342,0
+4,JobBERT-v2,MNRL,34,1074,Arts,Sales,0,0.13314770664401154,0
+4,JobBERT-v2,MNRL,41,803,Mechanical Engineer,Mechanical Engineer,1,0.4082582360956623,1
+4,JobBERT-v2,MNRL,41,710,Mechanical Engineer,Hadoop,0,0.261854784798014,0
+4,JobBERT-v2,MNRL,41,899,Mechanical Engineer,Python Developer,0,0.3022056462495765,0
+4,JobBERT-v2,MNRL,45,941,Sales,Sales,1,0.6247664087554393,1
+4,JobBERT-v2,MNRL,45,571,Sales,Database,0,0.1549782874775046,0
+4,JobBERT-v2,MNRL,45,1047,Sales,Arts,0,0.20724486920350954,0
+4,JobBERT-v2,MNRL,47,1031,Sales,Sales,1,0.3005646714381446,0
+4,JobBERT-v2,MNRL,47,532,Sales,Data Science,0,0.07659436157740729,0
+4,JobBERT-v2,MNRL,47,796,Sales,Mechanical Engineer,0,0.19085784953007537,0
+4,JobBERT-v2,MNRL,48,1048,Sales,Sales,1,0.4453451789607434,1
+4,JobBERT-v2,MNRL,48,507,Sales,Civil Engineer,0,0.2659238711063808,0
+4,JobBERT-v2,MNRL,48,572,Sales,Database,0,0.2999392379900405,0
+4,JobBERT-v2,MNRL,61,501,Civil Engineer,Civil Engineer,1,0.5489020511559894,1
+4,JobBERT-v2,MNRL,61,746,Civil Engineer,Java Developer,0,0.12632410179807657,0
+4,JobBERT-v2,MNRL,61,1056,Civil Engineer,Blockchain,0,0.09609684774243943,0
+4,JobBERT-v2,MNRL,65,770,Java Developer,Java Developer,1,0.6963738594777704,1
+4,JobBERT-v2,MNRL,65,657,Java Developer,Electrical Engineering,0,0.10930334175415705,0
+4,JobBERT-v2,MNRL,65,499,Java Developer,Business Analyst,0,0.17490346481871968,0
+4,JobBERT-v2,MNRL,74,1040,Java Developer,Java Developer,1,0.5198547000460387,1
+4,JobBERT-v2,MNRL,74,874,Java Developer,PMO,0,0.15229206010328467,0
+4,JobBERT-v2,MNRL,74,838,Java Developer,Operations Manager,0,0.06839000925197478,0
+4,JobBERT-v2,MNRL,76,1044,Business Analyst,Business Analyst,1,0.5307416710895283,1
+4,JobBERT-v2,MNRL,76,514,Business Analyst,Civil Engineer,0,0.07822451280233986,0
+4,JobBERT-v2,MNRL,76,889,Business Analyst,PMO,0,0.29363235319340547,0
+4,JobBERT-v2,MNRL,77,486,Business Analyst,Business Analyst,1,0.6694499338179893,1
+4,JobBERT-v2,MNRL,77,852,Business Analyst,Operations Manager,0,0.23694780369129745,0
+4,JobBERT-v2,MNRL,77,512,Business Analyst,Civil Engineer,0,0.23773194074948523,0
+4,JobBERT-v2,MNRL,80,486,Business Analyst,Business Analyst,1,0.4171740793492056,1
+4,JobBERT-v2,MNRL,80,896,Business Analyst,Python Developer,0,0.06067026624938337,0
+4,JobBERT-v2,MNRL,80,510,Business Analyst,Civil Engineer,0,0.07503414448389818,0
+4,JobBERT-v2,MNRL,81,912,SAP Developer,SAP Developer,1,0.5917089750224912,1
+4,JobBERT-v2,MNRL,81,640,SAP Developer,ETL Developer,0,0.49327789298482716,1
+4,JobBERT-v2,MNRL,81,749,SAP Developer,Java Developer,0,0.3683391818384632,1
+4,JobBERT-v2,MNRL,83,902,SAP Developer,SAP Developer,1,0.7938830834384467,1
+4,JobBERT-v2,MNRL,83,921,SAP Developer,Sales,0,0.18452033605065887,0
+4,JobBERT-v2,MNRL,83,555,SAP Developer,Data Science,0,0.20823880282509388,0
+4,JobBERT-v2,MNRL,86,904,SAP Developer,SAP Developer,1,0.6884668138107437,1
+4,JobBERT-v2,MNRL,86,1086,SAP Developer,Automation Testing,0,0.2256477214166921,0
+4,JobBERT-v2,MNRL,86,861,SAP Developer,Operations Manager,0,0.0874715621197116,0
+4,JobBERT-v2,MNRL,89,1086,Automation Testing,Automation Testing,1,0.6666220647496458,1
+4,JobBERT-v2,MNRL,89,896,Automation Testing,Python Developer,0,0.4005657639735499,1
+4,JobBERT-v2,MNRL,89,1110,Automation Testing,Electrical Engineering,0,0.19773726220027799,0
+4,JobBERT-v2,MNRL,90,1038,Automation Testing,Automation Testing,1,0.7130868923252734,1
+4,JobBERT-v2,MNRL,90,841,Automation Testing,Operations Manager,0,0.06905288570806396,0
+4,JobBERT-v2,MNRL,90,899,Automation Testing,Python Developer,0,0.31743965959079645,0
+4,JobBERT-v2,MNRL,102,862,Operations Manager,Operations Manager,1,0.2720167215487815,0
+4,JobBERT-v2,MNRL,102,639,Operations Manager,ETL Developer,0,0.1010562509978376,0
+4,JobBERT-v2,MNRL,102,651,Operations Manager,Electrical Engineering,0,0.5513934404226873,1
+4,JobBERT-v2,MNRL,105,1053,Python Developer,Python Developer,1,0.4466333099781209,1
+4,JobBERT-v2,MNRL,105,681,Python Developer,HR,0,0.015322573376822312,0
+4,JobBERT-v2,MNRL,105,623,Python Developer,DotNet Developer,0,0.34862750895140876,0
+4,JobBERT-v2,MNRL,108,1088,Python Developer,Python Developer,1,0.3431578515891575,0
+4,JobBERT-v2,MNRL,108,542,Python Developer,Data Science,0,0.39469425709232264,1
+4,JobBERT-v2,MNRL,108,1070,Python Developer,Health and fitness,0,0.11374103791797412,0
+4,JobBERT-v2,MNRL,110,587,DevOps Engineer,DevOps Engineer,1,0.5958751778984541,1
+4,JobBERT-v2,MNRL,110,1057,DevOps Engineer,Arts,0,0.2951570253760074,0
+4,JobBERT-v2,MNRL,110,1038,DevOps Engineer,Automation Testing,0,0.4280923486421063,1
+4,JobBERT-v2,MNRL,113,596,DevOps Engineer,DevOps Engineer,1,0.3867403873677211,1
+4,JobBERT-v2,MNRL,113,1086,DevOps Engineer,Automation Testing,0,0.29157861233040905,0
+4,JobBERT-v2,MNRL,113,631,DevOps Engineer,DotNet Developer,0,0.3093891962493461,0
+4,JobBERT-v2,MNRL,116,806,Network Security Engineer,Network Security Engineer,1,0.700303992275586,1
+4,JobBERT-v2,MNRL,116,757,Network Security Engineer,Java Developer,0,0.1471109087614397,0
+4,JobBERT-v2,MNRL,116,1080,Network Security Engineer,Database,0,0.15661860666208854,0
+4,JobBERT-v2,MNRL,118,830,Network Security Engineer,Network Security Engineer,1,0.6373774074477367,1
+4,JobBERT-v2,MNRL,118,627,Network Security Engineer,DotNet Developer,0,0.12242800771833781,0
+4,JobBERT-v2,MNRL,118,1030,Network Security Engineer,Sales,0,0.08064241015630608,0
+4,JobBERT-v2,MNRL,119,828,Network Security Engineer,Network Security Engineer,1,0.8258102632978493,1
+4,JobBERT-v2,MNRL,119,1081,Network Security Engineer,Arts,0,0.04046389370926294,0
+4,JobBERT-v2,MNRL,119,554,Network Security Engineer,Data Science,0,0.12763874732486716,0
+4,JobBERT-v2,MNRL,121,1096,PMO,PMO,1,0.5706183960710324,1
+4,JobBERT-v2,MNRL,121,905,PMO,SAP Developer,0,0.1507163805182485,0
+4,JobBERT-v2,MNRL,121,1088,PMO,Python Developer,0,0.05781514384961678,0
+4,JobBERT-v2,MNRL,132,561,Database,Database,1,0.7037495345192246,1
+4,JobBERT-v2,MNRL,132,768,Database,Java Developer,0,0.20632418037207545,0
+4,JobBERT-v2,MNRL,132,682,Database,HR,0,0.11406791195532799,0
+4,JobBERT-v2,MNRL,134,563,Database,Database,1,0.7689497708460721,1
+4,JobBERT-v2,MNRL,134,945,Database,Testing,0,0.1995138726074222,0
+4,JobBERT-v2,MNRL,134,883,Database,PMO,0,0.18679187282299123,0
+4,JobBERT-v2,MNRL,138,713,Hadoop,Hadoop,1,0.8500505879394211,1
+4,JobBERT-v2,MNRL,138,728,Hadoop,Health and fitness,0,0.07766745247974616,0
+4,JobBERT-v2,MNRL,138,1088,Hadoop,Python Developer,0,0.11517595931583349,0
+4,JobBERT-v2,MNRL,139,706,Hadoop,Hadoop,1,0.562118024693678,1
+4,JobBERT-v2,MNRL,139,648,Hadoop,Electrical Engineering,0,0.12152057167359633,0
+4,JobBERT-v2,MNRL,139,892,Hadoop,PMO,0,0.180116598923058,0
+4,JobBERT-v2,MNRL,140,706,Hadoop,Hadoop,1,0.48365928656624313,1
+4,JobBERT-v2,MNRL,140,898,Hadoop,Python Developer,0,0.35850580890486855,1
+4,JobBERT-v2,MNRL,140,1034,Hadoop,Operations Manager,0,-0.056381385578785526,0
+4,JobBERT-v2,MNRL,146,640,ETL Developer,ETL Developer,1,0.5815499397537152,1
+4,JobBERT-v2,MNRL,146,458,ETL Developer,Advocate,0,0.08631786986926283,0
+4,JobBERT-v2,MNRL,146,1089,ETL Developer,DotNet Developer,0,0.18939386476526854,0
+4,JobBERT-v2,MNRL,151,623,DotNet Developer,DotNet Developer,1,0.7912354009073211,1
+4,JobBERT-v2,MNRL,151,1014,DotNet Developer,ETL Developer,0,0.20465932682683033,0
+4,JobBERT-v2,MNRL,151,844,DotNet Developer,Operations Manager,0,0.09777297073312369,0
+4,JobBERT-v2,MNRL,152,607,DotNet Developer,DotNet Developer,1,0.648856619743071,1
+4,JobBERT-v2,MNRL,152,653,DotNet Developer,Electrical Engineering,0,0.20918918495035474,0
+4,JobBERT-v2,MNRL,152,1061,DotNet Developer,PMO,0,0.24851633305739879,0
+4,JobBERT-v2,MNRL,154,1017,Blockchain,Blockchain,1,0.8209280087599363,1
+4,JobBERT-v2,MNRL,154,1058,Blockchain,Civil Engineer,0,0.12983296889990711,0
+4,JobBERT-v2,MNRL,154,914,Blockchain,Sales,0,0.08844299337692321,0
+4,JobBERT-v2,MNRL,159,1045,Testing,Testing,1,0.5282436421216271,1
+4,JobBERT-v2,MNRL,159,1101,Testing,Network Security Engineer,0,0.237186800557698,0
+4,JobBERT-v2,MNRL,159,1017,Testing,Blockchain,0,0.2095014587349813,0

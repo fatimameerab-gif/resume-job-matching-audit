@@ -1,0 +1,3109 @@
+item_id,fold,model,score
+A006,0,TF-IDF head,0.389691
+A008,0,TF-IDF head,0.643938
+A020,0,TF-IDF head,0.423305
+A022,0,TF-IDF head,0.377867
+A023,0,TF-IDF head,0.579141
+A031,0,TF-IDF head,0.606814
+A033,0,TF-IDF head,0.43663
+A042,0,TF-IDF head,0.302627
+A046,0,TF-IDF head,0.391105
+A051,0,TF-IDF head,0.630562
+A053,0,TF-IDF head,0.382843
+A054,0,TF-IDF head,0.76372
+A056,0,TF-IDF head,0.486476
+A061,0,TF-IDF head,0.85848
+A068,0,TF-IDF head,0.632085
+A075,0,TF-IDF head,0.588905
+A076,0,TF-IDF head,0.299192
+A077,0,TF-IDF head,0.411678
+A091,0,TF-IDF head,0.349458
+A096,0,TF-IDF head,0.772783
+A097,0,TF-IDF head,0.516551
+A101,0,TF-IDF head,0.42756
+A104,0,TF-IDF head,0.436198
+A120,0,TF-IDF head,0.547379
+A121,0,TF-IDF head,0.381542
+A126,0,TF-IDF head,0.437786
+A127,0,TF-IDF head,0.374476
+A129,0,TF-IDF head,0.437572
+A132,0,TF-IDF head,0.426839
+A147,0,TF-IDF head,0.328166
+A154,0,TF-IDF head,0.319584
+A159,0,TF-IDF head,0.225904
+A163,0,TF-IDF head,0.597128
+A166,0,TF-IDF head,0.376486
+A171,0,TF-IDF head,0.665209
+A175,0,TF-IDF head,0.639055
+A176,0,TF-IDF head,0.283123
+A178,0,TF-IDF head,0.381395
+A184,0,TF-IDF head,0.254257
+A194,0,TF-IDF head,0.287643
+A211,0,TF-IDF head,0.527484
+A226,0,TF-IDF head,0.423327
+A227,0,TF-IDF head,0.545089
+A231,0,TF-IDF head,0.464903
+A240,0,TF-IDF head,0.346543
+A006,0,TF-IDF cosine,0.097286
+A008,0,TF-IDF cosine,0.170629
+A020,0,TF-IDF cosine,0.044374
+A022,0,TF-IDF cosine,0.022809
+A023,0,TF-IDF cosine,0.130525
+A031,0,TF-IDF cosine,0.189069
+A033,0,TF-IDF cosine,0.036393
+A042,0,TF-IDF cosine,0.011888
+A046,0,TF-IDF cosine,0.025193
+A051,0,TF-IDF cosine,0.249846
+A053,0,TF-IDF cosine,0.0
+A054,0,TF-IDF cosine,0.288517
+A056,0,TF-IDF cosine,0.044431
+A061,0,TF-IDF cosine,0.408979
+A068,0,TF-IDF cosine,0.265825
+A075,0,TF-IDF cosine,0.206253
+A076,0,TF-IDF cosine,0.002622
+A077,0,TF-IDF cosine,0.042369
+A091,0,TF-IDF cosine,0.037916
+A096,0,TF-IDF cosine,0.340219
+A097,0,TF-IDF cosine,0.183894
+A101,0,TF-IDF cosine,0.025886
+A104,0,TF-IDF cosine,0.017585
+A120,0,TF-IDF cosine,0.139061
+A121,0,TF-IDF cosine,0.032185
+A126,0,TF-IDF cosine,0.014241
+A127,0,TF-IDF cosine,0.001224
+A129,0,TF-IDF cosine,0.097334
+A132,0,TF-IDF cosine,0.054425
+A147,0,TF-IDF cosine,0.069337
+A154,0,TF-IDF cosine,0.020886
+A159,0,TF-IDF cosine,0.028192
+A163,0,TF-IDF cosine,0.133898
+A166,0,TF-IDF cosine,0.059059
+A171,0,TF-IDF cosine,0.210662
+A175,0,TF-IDF cosine,0.096501
+A176,0,TF-IDF cosine,0.034438
+A178,0,TF-IDF cosine,0.022696
+A184,0,TF-IDF cosine,0.090724
+A194,0,TF-IDF cosine,0.033342
+A211,0,TF-IDF cosine,0.143688
+A226,0,TF-IDF cosine,0.046989
+A227,0,TF-IDF cosine,0.071974
+A231,0,TF-IDF cosine,0.045535
+A240,0,TF-IDF cosine,0.010801
+A006,0,SBERT-MiniLM-L6-v2 frozen head,0.510107
+A008,0,SBERT-MiniLM-L6-v2 frozen head,0.592172
+A020,0,SBERT-MiniLM-L6-v2 frozen head,0.376362
+A022,0,SBERT-MiniLM-L6-v2 frozen head,0.463286
+A023,0,SBERT-MiniLM-L6-v2 frozen head,0.583613
+A031,0,SBERT-MiniLM-L6-v2 frozen head,0.701867
+A033,0,SBERT-MiniLM-L6-v2 frozen head,0.432391
+A042,0,SBERT-MiniLM-L6-v2 frozen head,0.306944
+A046,0,SBERT-MiniLM-L6-v2 frozen head,0.410395
+A051,0,SBERT-MiniLM-L6-v2 frozen head,0.740607
+A053,0,SBERT-MiniLM-L6-v2 frozen head,0.175018
+A054,0,SBERT-MiniLM-L6-v2 frozen head,0.584173
+A056,0,SBERT-MiniLM-L6-v2 frozen head,0.469119
+A061,0,SBERT-MiniLM-L6-v2 frozen head,0.513874
+A068,0,SBERT-MiniLM-L6-v2 frozen head,0.836013
+A075,0,SBERT-MiniLM-L6-v2 frozen head,0.549108
+A076,0,SBERT-MiniLM-L6-v2 frozen head,0.304462
+A077,0,SBERT-MiniLM-L6-v2 frozen head,0.644796
+A091,0,SBERT-MiniLM-L6-v2 frozen head,0.489199
+A096,0,SBERT-MiniLM-L6-v2 frozen head,0.58474
+A097,0,SBERT-MiniLM-L6-v2 frozen head,0.543012
+A101,0,SBERT-MiniLM-L6-v2 frozen head,0.391302
+A104,0,SBERT-MiniLM-L6-v2 frozen head,0.452125
+A120,0,SBERT-MiniLM-L6-v2 frozen head,0.784026
+A121,0,SBERT-MiniLM-L6-v2 frozen head,0.324587
+A126,0,SBERT-MiniLM-L6-v2 frozen head,0.14019
+A127,0,SBERT-MiniLM-L6-v2 frozen head,0.324067
+A129,0,SBERT-MiniLM-L6-v2 frozen head,0.506489
+A132,0,SBERT-MiniLM-L6-v2 frozen head,0.387585
+A147,0,SBERT-MiniLM-L6-v2 frozen head,0.263822
+A154,0,SBERT-MiniLM-L6-v2 frozen head,0.288899
+A159,0,SBERT-MiniLM-L6-v2 frozen head,0.480413
+A163,0,SBERT-MiniLM-L6-v2 frozen head,0.73516
+A166,0,SBERT-MiniLM-L6-v2 frozen head,0.535438
+A171,0,SBERT-MiniLM-L6-v2 frozen head,0.830934
+A175,0,SBERT-MiniLM-L6-v2 frozen head,0.415214
+A176,0,SBERT-MiniLM-L6-v2 frozen head,0.191913
+A178,0,SBERT-MiniLM-L6-v2 frozen head,0.488797
+A184,0,SBERT-MiniLM-L6-v2 frozen head,0.580136
+A194,0,SBERT-MiniLM-L6-v2 frozen head,0.185378
+A211,0,SBERT-MiniLM-L6-v2 frozen head,0.63664
+A226,0,SBERT-MiniLM-L6-v2 frozen head,0.416094
+A227,0,SBERT-MiniLM-L6-v2 frozen head,0.350129
+A231,0,SBERT-MiniLM-L6-v2 frozen head,0.667789
+A240,0,SBERT-MiniLM-L6-v2 frozen head,0.382967
+A006,0,SBERT-MiniLM-L6-v2 frozen cosine,0.424864
+A008,0,SBERT-MiniLM-L6-v2 frozen cosine,0.481731
+A020,0,SBERT-MiniLM-L6-v2 frozen cosine,0.24202
+A022,0,SBERT-MiniLM-L6-v2 frozen cosine,0.340832
+A023,0,SBERT-MiniLM-L6-v2 frozen cosine,0.455019
+A031,0,SBERT-MiniLM-L6-v2 frozen cosine,0.535461
+A033,0,SBERT-MiniLM-L6-v2 frozen cosine,0.366647
+A042,0,SBERT-MiniLM-L6-v2 frozen cosine,0.353676
+A046,0,SBERT-MiniLM-L6-v2 frozen cosine,0.276488
+A051,0,SBERT-MiniLM-L6-v2 frozen cosine,0.617814
+A053,0,SBERT-MiniLM-L6-v2 frozen cosine,0.146652
+A054,0,SBERT-MiniLM-L6-v2 frozen cosine,0.388497
+A056,0,SBERT-MiniLM-L6-v2 frozen cosine,0.354253
+A061,0,SBERT-MiniLM-L6-v2 frozen cosine,0.426467
+A068,0,SBERT-MiniLM-L6-v2 frozen cosine,0.715873
+A075,0,SBERT-MiniLM-L6-v2 frozen cosine,0.393999
+A076,0,SBERT-MiniLM-L6-v2 frozen cosine,0.270568
+A077,0,SBERT-MiniLM-L6-v2 frozen cosine,0.473103
+A091,0,SBERT-MiniLM-L6-v2 frozen cosine,0.408261
+A096,0,SBERT-MiniLM-L6-v2 frozen cosine,0.454039
+A097,0,SBERT-MiniLM-L6-v2 frozen cosine,0.365265
+A101,0,SBERT-MiniLM-L6-v2 frozen cosine,0.292449
+A104,0,SBERT-MiniLM-L6-v2 frozen cosine,0.3792
+A120,0,SBERT-MiniLM-L6-v2 frozen cosine,0.632018
+A121,0,SBERT-MiniLM-L6-v2 frozen cosine,0.180374
+A126,0,SBERT-MiniLM-L6-v2 frozen cosine,0.074152
+A127,0,SBERT-MiniLM-L6-v2 frozen cosine,0.314471
+A129,0,SBERT-MiniLM-L6-v2 frozen cosine,0.386412
+A132,0,SBERT-MiniLM-L6-v2 frozen cosine,0.326373
+A147,0,SBERT-MiniLM-L6-v2 frozen cosine,0.336456
+A154,0,SBERT-MiniLM-L6-v2 frozen cosine,0.243908
+A159,0,SBERT-MiniLM-L6-v2 frozen cosine,0.386232
+A163,0,SBERT-MiniLM-L6-v2 frozen cosine,0.608794
+A166,0,SBERT-MiniLM-L6-v2 frozen cosine,0.417518
+A171,0,SBERT-MiniLM-L6-v2 frozen cosine,0.649193
+A175,0,SBERT-MiniLM-L6-v2 frozen cosine,0.365816
+A176,0,SBERT-MiniLM-L6-v2 frozen cosine,0.221324
+A178,0,SBERT-MiniLM-L6-v2 frozen cosine,0.363467
+A184,0,SBERT-MiniLM-L6-v2 frozen cosine,0.478045
+A194,0,SBERT-MiniLM-L6-v2 frozen cosine,0.175516
+A211,0,SBERT-MiniLM-L6-v2 frozen cosine,0.389061
+A226,0,SBERT-MiniLM-L6-v2 frozen cosine,0.351567
+A227,0,SBERT-MiniLM-L6-v2 frozen cosine,0.353832
+A231,0,SBERT-MiniLM-L6-v2 frozen cosine,0.522499
+A240,0,SBERT-MiniLM-L6-v2 frozen cosine,0.223318
+A006,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.094036
+A008,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.848741
+A020,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.176323
+A022,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.142995
+A023,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.933239
+A031,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.951385
+A033,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.063167
+A042,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.025878
+A046,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.139667
+A051,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.957377
+A053,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.078759
+A054,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.961515
+A056,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.127034
+A061,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.917451
+A068,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.981851
+A075,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.372306
+A076,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.119077
+A077,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.896292
+A091,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.089246
+A096,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.831805
+A097,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.695745
+A101,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.135143
+A104,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.072668
+A120,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.967691
+A121,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.206074
+A126,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.034396
+A127,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.105197
+A129,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.182995
+A132,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.114912
+A147,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.053305
+A154,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.110042
+A159,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.155002
+A163,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.710967
+A166,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.115904
+A171,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.987183
+A175,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.902006
+A176,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.042916
+A178,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.216644
+A184,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.065425
+A194,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.026929
+A211,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.755651
+A226,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.07282
+A227,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.290454
+A231,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.894945
+A240,0,SBERT-MiniLM-L6-v2 fine-tuned head,0.326135
+A006,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.078045
+A008,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.560898
+A020,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.19061
+A022,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.146457
+A023,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.668615
+A031,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.6925
+A033,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.036663
+A042,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.087689
+A046,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.119239
+A051,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.725459
+A053,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.075011
+A054,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.737799
+A056,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.104803
+A061,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.651635
+A068,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.805409
+A075,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.299358
+A076,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.09819
+A077,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.620778
+A091,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.061794
+A096,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.536864
+A097,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.461012
+A101,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.139528
+A104,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.044648
+A120,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.743035
+A121,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.167878
+A126,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.053984
+A127,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.096817
+A129,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.169954
+A132,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.077262
+A147,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.005162
+A154,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.080422
+A159,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.147014
+A163,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.472218
+A166,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.074421
+A171,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.837309
+A175,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.623137
+A176,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.030669
+A178,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.200317
+A184,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.039985
+A194,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.07109
+A211,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.453535
+A226,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.054296
+A227,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.256208
+A231,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.602427
+A240,0,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.275938
+A006,0,SBERT-mpnet-base-v2 frozen head,0.565067
+A008,0,SBERT-mpnet-base-v2 frozen head,0.46786
+A020,0,SBERT-mpnet-base-v2 frozen head,0.398673
+A022,0,SBERT-mpnet-base-v2 frozen head,0.589979
+A023,0,SBERT-mpnet-base-v2 frozen head,0.619353
+A031,0,SBERT-mpnet-base-v2 frozen head,0.385524
+A033,0,SBERT-mpnet-base-v2 frozen head,0.437241
+A042,0,SBERT-mpnet-base-v2 frozen head,0.541593
+A046,0,SBERT-mpnet-base-v2 frozen head,0.276115
+A051,0,SBERT-mpnet-base-v2 frozen head,0.609453
+A053,0,SBERT-mpnet-base-v2 frozen head,0.230511
+A054,0,SBERT-mpnet-base-v2 frozen head,0.396096
+A056,0,SBERT-mpnet-base-v2 frozen head,0.269433
+A061,0,SBERT-mpnet-base-v2 frozen head,0.601487
+A068,0,SBERT-mpnet-base-v2 frozen head,0.852468
+A075,0,SBERT-mpnet-base-v2 frozen head,0.560486
+A076,0,SBERT-mpnet-base-v2 frozen head,0.198365
+A077,0,SBERT-mpnet-base-v2 frozen head,0.717852
+A091,0,SBERT-mpnet-base-v2 frozen head,0.526516
+A096,0,SBERT-mpnet-base-v2 frozen head,0.63291
+A097,0,SBERT-mpnet-base-v2 frozen head,0.386336
+A101,0,SBERT-mpnet-base-v2 frozen head,0.504555
+A104,0,SBERT-mpnet-base-v2 frozen head,0.520935
+A120,0,SBERT-mpnet-base-v2 frozen head,0.708638
+A121,0,SBERT-mpnet-base-v2 frozen head,0.369233
+A126,0,SBERT-mpnet-base-v2 frozen head,0.171533
+A127,0,SBERT-mpnet-base-v2 frozen head,0.34617
+A129,0,SBERT-mpnet-base-v2 frozen head,0.459844
+A132,0,SBERT-mpnet-base-v2 frozen head,0.371175
+A147,0,SBERT-mpnet-base-v2 frozen head,0.368307
+A154,0,SBERT-mpnet-base-v2 frozen head,0.211161
+A159,0,SBERT-mpnet-base-v2 frozen head,0.504824
+A163,0,SBERT-mpnet-base-v2 frozen head,0.755114
+A166,0,SBERT-mpnet-base-v2 frozen head,0.486501
+A171,0,SBERT-mpnet-base-v2 frozen head,0.681264
+A175,0,SBERT-mpnet-base-v2 frozen head,0.712145
+A176,0,SBERT-mpnet-base-v2 frozen head,0.297792
+A178,0,SBERT-mpnet-base-v2 frozen head,0.493566
+A184,0,SBERT-mpnet-base-v2 frozen head,0.480744
+A194,0,SBERT-mpnet-base-v2 frozen head,0.211021
+A211,0,SBERT-mpnet-base-v2 frozen head,0.453695
+A226,0,SBERT-mpnet-base-v2 frozen head,0.448567
+A227,0,SBERT-mpnet-base-v2 frozen head,0.254807
+A231,0,SBERT-mpnet-base-v2 frozen head,0.591127
+A240,0,SBERT-mpnet-base-v2 frozen head,0.360459
+A006,0,SBERT-mpnet-base-v2 frozen cosine,0.493377
+A008,0,SBERT-mpnet-base-v2 frozen cosine,0.381489
+A020,0,SBERT-mpnet-base-v2 frozen cosine,0.311581
+A022,0,SBERT-mpnet-base-v2 frozen cosine,0.490027
+A023,0,SBERT-mpnet-base-v2 frozen cosine,0.498225
+A031,0,SBERT-mpnet-base-v2 frozen cosine,0.360639
+A033,0,SBERT-mpnet-base-v2 frozen cosine,0.40457
+A042,0,SBERT-mpnet-base-v2 frozen cosine,0.480565
+A046,0,SBERT-mpnet-base-v2 frozen cosine,0.194834
+A051,0,SBERT-mpnet-base-v2 frozen cosine,0.526812
+A053,0,SBERT-mpnet-base-v2 frozen cosine,0.145071
+A054,0,SBERT-mpnet-base-v2 frozen cosine,0.340359
+A056,0,SBERT-mpnet-base-v2 frozen cosine,0.255315
+A061,0,SBERT-mpnet-base-v2 frozen cosine,0.424959
+A068,0,SBERT-mpnet-base-v2 frozen cosine,0.740564
+A075,0,SBERT-mpnet-base-v2 frozen cosine,0.465169
+A076,0,SBERT-mpnet-base-v2 frozen cosine,0.156109
+A077,0,SBERT-mpnet-base-v2 frozen cosine,0.566143
+A091,0,SBERT-mpnet-base-v2 frozen cosine,0.469122
+A096,0,SBERT-mpnet-base-v2 frozen cosine,0.463025
+A097,0,SBERT-mpnet-base-v2 frozen cosine,0.295004
+A101,0,SBERT-mpnet-base-v2 frozen cosine,0.432603
+A104,0,SBERT-mpnet-base-v2 frozen cosine,0.411785
+A120,0,SBERT-mpnet-base-v2 frozen cosine,0.624117
+A121,0,SBERT-mpnet-base-v2 frozen cosine,0.246085
+A126,0,SBERT-mpnet-base-v2 frozen cosine,0.15757
+A127,0,SBERT-mpnet-base-v2 frozen cosine,0.338715
+A129,0,SBERT-mpnet-base-v2 frozen cosine,0.340947
+A132,0,SBERT-mpnet-base-v2 frozen cosine,0.319302
+A147,0,SBERT-mpnet-base-v2 frozen cosine,0.362704
+A154,0,SBERT-mpnet-base-v2 frozen cosine,0.228862
+A159,0,SBERT-mpnet-base-v2 frozen cosine,0.45541
+A163,0,SBERT-mpnet-base-v2 frozen cosine,0.640021
+A166,0,SBERT-mpnet-base-v2 frozen cosine,0.423738
+A171,0,SBERT-mpnet-base-v2 frozen cosine,0.542307
+A175,0,SBERT-mpnet-base-v2 frozen cosine,0.55986
+A176,0,SBERT-mpnet-base-v2 frozen cosine,0.338175
+A178,0,SBERT-mpnet-base-v2 frozen cosine,0.422083
+A184,0,SBERT-mpnet-base-v2 frozen cosine,0.469176
+A194,0,SBERT-mpnet-base-v2 frozen cosine,0.165055
+A211,0,SBERT-mpnet-base-v2 frozen cosine,0.383642
+A226,0,SBERT-mpnet-base-v2 frozen cosine,0.434176
+A227,0,SBERT-mpnet-base-v2 frozen cosine,0.2891
+A231,0,SBERT-mpnet-base-v2 frozen cosine,0.521639
+A240,0,SBERT-mpnet-base-v2 frozen cosine,0.275038
+A006,0,SBERT-mpnet-base-v2 fine-tuned head,0.081084
+A008,0,SBERT-mpnet-base-v2 fine-tuned head,0.757205
+A020,0,SBERT-mpnet-base-v2 fine-tuned head,0.125389
+A022,0,SBERT-mpnet-base-v2 fine-tuned head,0.02867
+A023,0,SBERT-mpnet-base-v2 fine-tuned head,0.984063
+A031,0,SBERT-mpnet-base-v2 fine-tuned head,0.880335
+A033,0,SBERT-mpnet-base-v2 fine-tuned head,0.036013
+A042,0,SBERT-mpnet-base-v2 fine-tuned head,0.02655
+A046,0,SBERT-mpnet-base-v2 fine-tuned head,0.055381
+A051,0,SBERT-mpnet-base-v2 fine-tuned head,0.978971
+A053,0,SBERT-mpnet-base-v2 fine-tuned head,0.056086
+A054,0,SBERT-mpnet-base-v2 fine-tuned head,0.989319
+A056,0,SBERT-mpnet-base-v2 fine-tuned head,0.066861
+A061,0,SBERT-mpnet-base-v2 fine-tuned head,0.939874
+A068,0,SBERT-mpnet-base-v2 fine-tuned head,0.984615
+A075,0,SBERT-mpnet-base-v2 fine-tuned head,0.174032
+A076,0,SBERT-mpnet-base-v2 fine-tuned head,0.058941
+A077,0,SBERT-mpnet-base-v2 fine-tuned head,0.961807
+A091,0,SBERT-mpnet-base-v2 fine-tuned head,0.295142
+A096,0,SBERT-mpnet-base-v2 fine-tuned head,0.920346
+A097,0,SBERT-mpnet-base-v2 fine-tuned head,0.91347
+A101,0,SBERT-mpnet-base-v2 fine-tuned head,0.034654
+A104,0,SBERT-mpnet-base-v2 fine-tuned head,0.042598
+A120,0,SBERT-mpnet-base-v2 fine-tuned head,0.986943
+A121,0,SBERT-mpnet-base-v2 fine-tuned head,0.209763
+A126,0,SBERT-mpnet-base-v2 fine-tuned head,0.07416
+A127,0,SBERT-mpnet-base-v2 fine-tuned head,0.04136
+A129,0,SBERT-mpnet-base-v2 fine-tuned head,0.076094
+A132,0,SBERT-mpnet-base-v2 fine-tuned head,0.052542
+A147,0,SBERT-mpnet-base-v2 fine-tuned head,0.090618
+A154,0,SBERT-mpnet-base-v2 fine-tuned head,0.083475
+A159,0,SBERT-mpnet-base-v2 fine-tuned head,0.027437
+A163,0,SBERT-mpnet-base-v2 fine-tuned head,0.880278
+A166,0,SBERT-mpnet-base-v2 fine-tuned head,0.065982
+A171,0,SBERT-mpnet-base-v2 fine-tuned head,0.990306
+A175,0,SBERT-mpnet-base-v2 fine-tuned head,0.982766
+A176,0,SBERT-mpnet-base-v2 fine-tuned head,0.039424
+A178,0,SBERT-mpnet-base-v2 fine-tuned head,0.057969
+A184,0,SBERT-mpnet-base-v2 fine-tuned head,0.083268
+A194,0,SBERT-mpnet-base-v2 fine-tuned head,0.026114
+A211,0,SBERT-mpnet-base-v2 fine-tuned head,0.803806
+A226,0,SBERT-mpnet-base-v2 fine-tuned head,0.033235
+A227,0,SBERT-mpnet-base-v2 fine-tuned head,0.051393
+A231,0,SBERT-mpnet-base-v2 fine-tuned head,0.901703
+A240,0,SBERT-mpnet-base-v2 fine-tuned head,0.338639
+A006,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.091384
+A008,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.553465
+A020,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.15283
+A022,0,SBERT-mpnet-base-v2 fine-tuned cosine,-0.068337
+A023,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.887149
+A031,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.657693
+A033,0,SBERT-mpnet-base-v2 fine-tuned cosine,-0.033086
+A042,0,SBERT-mpnet-base-v2 fine-tuned cosine,-0.104061
+A046,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.030305
+A051,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.869149
+A053,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.035008
+A054,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.922275
+A056,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.052679
+A061,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.7471
+A068,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.895065
+A075,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.196664
+A076,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.04044
+A077,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.801822
+A091,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.293325
+A096,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.71217
+A097,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.701164
+A101,0,SBERT-mpnet-base-v2 fine-tuned cosine,-0.049456
+A104,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.006156
+A120,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.905839
+A121,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.221138
+A126,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.051176
+A127,0,SBERT-mpnet-base-v2 fine-tuned cosine,-0.049949
+A129,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.079986
+A132,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.000643
+A147,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.112131
+A154,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.064011
+A159,0,SBERT-mpnet-base-v2 fine-tuned cosine,-0.064642
+A163,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.664545
+A166,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.06763
+A171,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.933707
+A175,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.883158
+A176,0,SBERT-mpnet-base-v2 fine-tuned cosine,-0.017234
+A178,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.038434
+A184,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.108561
+A194,0,SBERT-mpnet-base-v2 fine-tuned cosine,-0.084593
+A211,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.582885
+A226,0,SBERT-mpnet-base-v2 fine-tuned cosine,-0.040383
+A227,0,SBERT-mpnet-base-v2 fine-tuned cosine,-0.002382
+A231,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.691896
+A240,0,SBERT-mpnet-base-v2 fine-tuned cosine,0.305526
+A006,0,JobBERT-v2 frozen head,0.318065
+A008,0,JobBERT-v2 frozen head,0.621831
+A020,0,JobBERT-v2 frozen head,0.532167
+A022,0,JobBERT-v2 frozen head,0.135404
+A023,0,JobBERT-v2 frozen head,0.89472
+A031,0,JobBERT-v2 frozen head,0.786509
+A033,0,JobBERT-v2 frozen head,0.141434
+A042,0,JobBERT-v2 frozen head,0.126876
+A046,0,JobBERT-v2 frozen head,0.361155
+A051,0,JobBERT-v2 frozen head,0.959143
+A053,0,JobBERT-v2 frozen head,0.223507
+A054,0,JobBERT-v2 frozen head,0.602079
+A056,0,JobBERT-v2 frozen head,0.142268
+A061,0,JobBERT-v2 frozen head,0.640299
+A068,0,JobBERT-v2 frozen head,0.921789
+A075,0,JobBERT-v2 frozen head,0.691028
+A076,0,JobBERT-v2 frozen head,0.134768
+A077,0,JobBERT-v2 frozen head,0.738294
+A091,0,JobBERT-v2 frozen head,0.406266
+A096,0,JobBERT-v2 frozen head,0.822711
+A097,0,JobBERT-v2 frozen head,0.698571
+A101,0,JobBERT-v2 frozen head,0.14376
+A104,0,JobBERT-v2 frozen head,0.179711
+A120,0,JobBERT-v2 frozen head,0.921671
+A121,0,JobBERT-v2 frozen head,0.318637
+A126,0,JobBERT-v2 frozen head,0.156361
+A127,0,JobBERT-v2 frozen head,0.113651
+A129,0,JobBERT-v2 frozen head,0.398406
+A132,0,JobBERT-v2 frozen head,0.3852
+A147,0,JobBERT-v2 frozen head,0.243055
+A154,0,JobBERT-v2 frozen head,0.341568
+A159,0,JobBERT-v2 frozen head,0.222414
+A163,0,JobBERT-v2 frozen head,0.82268
+A166,0,JobBERT-v2 frozen head,0.277814
+A171,0,JobBERT-v2 frozen head,0.943079
+A175,0,JobBERT-v2 frozen head,0.717765
+A176,0,JobBERT-v2 frozen head,0.208905
+A178,0,JobBERT-v2 frozen head,0.409331
+A184,0,JobBERT-v2 frozen head,0.33814
+A194,0,JobBERT-v2 frozen head,0.155774
+A211,0,JobBERT-v2 frozen head,0.559392
+A226,0,JobBERT-v2 frozen head,0.171028
+A227,0,JobBERT-v2 frozen head,0.312937
+A231,0,JobBERT-v2 frozen head,0.739722
+A240,0,JobBERT-v2 frozen head,0.545844
+A006,0,JobBERT-v2 frozen cosine,0.290463
+A008,0,JobBERT-v2 frozen cosine,0.427737
+A020,0,JobBERT-v2 frozen cosine,0.350073
+A022,0,JobBERT-v2 frozen cosine,0.108547
+A023,0,JobBERT-v2 frozen cosine,0.683418
+A031,0,JobBERT-v2 frozen cosine,0.566448
+A033,0,JobBERT-v2 frozen cosine,0.103411
+A042,0,JobBERT-v2 frozen cosine,0.102818
+A046,0,JobBERT-v2 frozen cosine,0.312512
+A051,0,JobBERT-v2 frozen cosine,0.828082
+A053,0,JobBERT-v2 frozen cosine,0.173814
+A054,0,JobBERT-v2 frozen cosine,0.440798
+A056,0,JobBERT-v2 frozen cosine,0.141917
+A061,0,JobBERT-v2 frozen cosine,0.474293
+A068,0,JobBERT-v2 frozen cosine,0.742502
+A075,0,JobBERT-v2 frozen cosine,0.514795
+A076,0,JobBERT-v2 frozen cosine,0.075011
+A077,0,JobBERT-v2 frozen cosine,0.511357
+A091,0,JobBERT-v2 frozen cosine,0.35442
+A096,0,JobBERT-v2 frozen cosine,0.582249
+A097,0,JobBERT-v2 frozen cosine,0.510137
+A101,0,JobBERT-v2 frozen cosine,0.11983
+A104,0,JobBERT-v2 frozen cosine,0.180823
+A120,0,JobBERT-v2 frozen cosine,0.740443
+A121,0,JobBERT-v2 frozen cosine,0.293831
+A126,0,JobBERT-v2 frozen cosine,0.116244
+A127,0,JobBERT-v2 frozen cosine,0.083356
+A129,0,JobBERT-v2 frozen cosine,0.305765
+A132,0,JobBERT-v2 frozen cosine,0.304507
+A147,0,JobBERT-v2 frozen cosine,0.262394
+A154,0,JobBERT-v2 frozen cosine,0.269023
+A159,0,JobBERT-v2 frozen cosine,0.214608
+A163,0,JobBERT-v2 frozen cosine,0.614039
+A166,0,JobBERT-v2 frozen cosine,0.298287
+A171,0,JobBERT-v2 frozen cosine,0.780339
+A175,0,JobBERT-v2 frozen cosine,0.457044
+A176,0,JobBERT-v2 frozen cosine,0.221929
+A178,0,JobBERT-v2 frozen cosine,0.324062
+A184,0,JobBERT-v2 frozen cosine,0.339402
+A194,0,JobBERT-v2 frozen cosine,0.156937
+A211,0,JobBERT-v2 frozen cosine,0.394436
+A226,0,JobBERT-v2 frozen cosine,0.157885
+A227,0,JobBERT-v2 frozen cosine,0.280769
+A231,0,JobBERT-v2 frozen cosine,0.544061
+A240,0,JobBERT-v2 frozen cosine,0.388594
+A006,0,JobBERT-v2 fine-tuned head,0.09603
+A008,0,JobBERT-v2 fine-tuned head,0.793057
+A020,0,JobBERT-v2 fine-tuned head,0.277262
+A022,0,JobBERT-v2 fine-tuned head,0.041424
+A023,0,JobBERT-v2 fine-tuned head,0.966536
+A031,0,JobBERT-v2 fine-tuned head,0.867447
+A033,0,JobBERT-v2 fine-tuned head,0.050298
+A042,0,JobBERT-v2 fine-tuned head,0.029866
+A046,0,JobBERT-v2 fine-tuned head,0.097893
+A051,0,JobBERT-v2 fine-tuned head,0.993739
+A053,0,JobBERT-v2 fine-tuned head,0.101491
+A054,0,JobBERT-v2 fine-tuned head,0.977841
+A056,0,JobBERT-v2 fine-tuned head,0.078039
+A061,0,JobBERT-v2 fine-tuned head,0.963815
+A068,0,JobBERT-v2 fine-tuned head,0.981473
+A075,0,JobBERT-v2 fine-tuned head,0.40007
+A076,0,JobBERT-v2 fine-tuned head,0.053086
+A077,0,JobBERT-v2 fine-tuned head,0.976712
+A091,0,JobBERT-v2 fine-tuned head,0.117772
+A096,0,JobBERT-v2 fine-tuned head,0.891826
+A097,0,JobBERT-v2 fine-tuned head,0.871456
+A101,0,JobBERT-v2 fine-tuned head,0.027347
+A104,0,JobBERT-v2 fine-tuned head,0.04155
+A120,0,JobBERT-v2 fine-tuned head,0.977149
+A121,0,JobBERT-v2 fine-tuned head,0.156831
+A126,0,JobBERT-v2 fine-tuned head,0.044704
+A127,0,JobBERT-v2 fine-tuned head,0.03449
+A129,0,JobBERT-v2 fine-tuned head,0.097493
+A132,0,JobBERT-v2 fine-tuned head,0.085488
+A147,0,JobBERT-v2 fine-tuned head,0.038484
+A154,0,JobBERT-v2 fine-tuned head,0.079895
+A159,0,JobBERT-v2 fine-tuned head,0.026804
+A163,0,JobBERT-v2 fine-tuned head,0.814901
+A166,0,JobBERT-v2 fine-tuned head,0.063541
+A171,0,JobBERT-v2 fine-tuned head,0.992425
+A175,0,JobBERT-v2 fine-tuned head,0.972985
+A176,0,JobBERT-v2 fine-tuned head,0.053992
+A178,0,JobBERT-v2 fine-tuned head,0.139444
+A184,0,JobBERT-v2 fine-tuned head,0.043576
+A194,0,JobBERT-v2 fine-tuned head,0.023957
+A211,0,JobBERT-v2 fine-tuned head,0.254722
+A226,0,JobBERT-v2 fine-tuned head,0.035946
+A227,0,JobBERT-v2 fine-tuned head,0.077638
+A231,0,JobBERT-v2 fine-tuned head,0.833134
+A240,0,JobBERT-v2 fine-tuned head,0.664344
+A006,0,JobBERT-v2 fine-tuned cosine,0.121575
+A008,0,JobBERT-v2 fine-tuned cosine,0.587831
+A020,0,JobBERT-v2 fine-tuned cosine,0.290872
+A022,0,JobBERT-v2 fine-tuned cosine,0.012414
+A023,0,JobBERT-v2 fine-tuned cosine,0.823279
+A031,0,JobBERT-v2 fine-tuned cosine,0.659952
+A033,0,JobBERT-v2 fine-tuned cosine,0.019868
+A042,0,JobBERT-v2 fine-tuned cosine,-0.049654
+A046,0,JobBERT-v2 fine-tuned cosine,0.130296
+A051,0,JobBERT-v2 fine-tuned cosine,0.965869
+A053,0,JobBERT-v2 fine-tuned cosine,0.12934
+A054,0,JobBERT-v2 fine-tuned cosine,0.865269
+A056,0,JobBERT-v2 fine-tuned cosine,0.086059
+A061,0,JobBERT-v2 fine-tuned cosine,0.81698
+A068,0,JobBERT-v2 fine-tuned cosine,0.879718
+A075,0,JobBERT-v2 fine-tuned cosine,0.379182
+A076,0,JobBERT-v2 fine-tuned cosine,0.054194
+A077,0,JobBERT-v2 fine-tuned cosine,0.858434
+A091,0,JobBERT-v2 fine-tuned cosine,0.142039
+A096,0,JobBERT-v2 fine-tuned cosine,0.684893
+A097,0,JobBERT-v2 fine-tuned cosine,0.660095
+A101,0,JobBERT-v2 fine-tuned cosine,-0.052823
+A104,0,JobBERT-v2 fine-tuned cosine,0.013673
+A120,0,JobBERT-v2 fine-tuned cosine,0.861078
+A121,0,JobBERT-v2 fine-tuned cosine,0.201699
+A126,0,JobBERT-v2 fine-tuned cosine,-0.000551
+A127,0,JobBERT-v2 fine-tuned cosine,-0.021769
+A129,0,JobBERT-v2 fine-tuned cosine,0.12942
+A132,0,JobBERT-v2 fine-tuned cosine,0.101158
+A147,0,JobBERT-v2 fine-tuned cosine,-0.00448
+A154,0,JobBERT-v2 fine-tuned cosine,0.092304
+A159,0,JobBERT-v2 fine-tuned cosine,-0.05711
+A163,0,JobBERT-v2 fine-tuned cosine,0.61578
+A166,0,JobBERT-v2 fine-tuned cosine,0.066477
+A171,0,JobBERT-v2 fine-tuned cosine,0.954097
+A175,0,JobBERT-v2 fine-tuned cosine,0.844324
+A176,0,JobBERT-v2 fine-tuned cosine,0.043399
+A178,0,JobBERT-v2 fine-tuned cosine,0.190563
+A184,0,JobBERT-v2 fine-tuned cosine,0.023771
+A194,0,JobBERT-v2 fine-tuned cosine,-0.052248
+A211,0,JobBERT-v2 fine-tuned cosine,0.276096
+A226,0,JobBERT-v2 fine-tuned cosine,-0.018115
+A227,0,JobBERT-v2 fine-tuned cosine,0.100774
+A231,0,JobBERT-v2 fine-tuned cosine,0.632307
+A240,0,JobBERT-v2 fine-tuned cosine,0.512522
+A002,1,TF-IDF head,0.342451
+A003,1,TF-IDF head,0.530531
+A005,1,TF-IDF head,0.371874
+A007,1,TF-IDF head,0.443105
+A009,1,TF-IDF head,0.396534
+A024,1,TF-IDF head,0.405486
+A028,1,TF-IDF head,0.343472
+A032,1,TF-IDF head,0.40982
+A038,1,TF-IDF head,0.292343
+A039,1,TF-IDF head,0.437928
+A047,1,TF-IDF head,0.31943
+A050,1,TF-IDF head,0.591079
+A052,1,TF-IDF head,0.638685
+A059,1,TF-IDF head,0.466265
+A062,1,TF-IDF head,0.436545
+A067,1,TF-IDF head,0.443886
+A078,1,TF-IDF head,0.385748
+A080,1,TF-IDF head,0.535228
+A083,1,TF-IDF head,0.261963
+A085,1,TF-IDF head,0.486369
+A089,1,TF-IDF head,0.197563
+A093,1,TF-IDF head,0.337881
+A098,1,TF-IDF head,0.521302
+A105,1,TF-IDF head,0.462826
+A109,1,TF-IDF head,0.356229
+A112,1,TF-IDF head,0.359862
+A114,1,TF-IDF head,0.51672
+A125,1,TF-IDF head,0.359759
+A137,1,TF-IDF head,0.367837
+A141,1,TF-IDF head,0.285126
+A146,1,TF-IDF head,0.319824
+A149,1,TF-IDF head,0.501151
+A168,1,TF-IDF head,0.755511
+A181,1,TF-IDF head,0.459774
+A188,1,TF-IDF head,0.431299
+A195,1,TF-IDF head,0.653304
+A200,1,TF-IDF head,0.682044
+A208,1,TF-IDF head,0.4703
+A213,1,TF-IDF head,0.381451
+A215,1,TF-IDF head,0.206684
+A220,1,TF-IDF head,0.410116
+A222,1,TF-IDF head,0.471794
+A229,1,TF-IDF head,0.604939
+A234,1,TF-IDF head,0.472614
+A235,1,TF-IDF head,0.757675
+A002,1,TF-IDF cosine,0.004117
+A003,1,TF-IDF cosine,0.0
+A005,1,TF-IDF cosine,0.0
+A007,1,TF-IDF cosine,0.073732
+A009,1,TF-IDF cosine,0.0
+A024,1,TF-IDF cosine,0.038511
+A028,1,TF-IDF cosine,0.010452
+A032,1,TF-IDF cosine,0.0
+A038,1,TF-IDF cosine,0.015781
+A039,1,TF-IDF cosine,0.044884
+A047,1,TF-IDF cosine,0.0
+A050,1,TF-IDF cosine,0.192644
+A052,1,TF-IDF cosine,0.206827
+A059,1,TF-IDF cosine,0.026218
+A062,1,TF-IDF cosine,0.046358
+A067,1,TF-IDF cosine,0.045464
+A078,1,TF-IDF cosine,0.036679
+A080,1,TF-IDF cosine,0.160603
+A083,1,TF-IDF cosine,0.052658
+A085,1,TF-IDF cosine,0.121719
+A089,1,TF-IDF cosine,0.0
+A093,1,TF-IDF cosine,0.033202
+A098,1,TF-IDF cosine,0.126699
+A105,1,TF-IDF cosine,0.099971
+A109,1,TF-IDF cosine,0.058919
+A112,1,TF-IDF cosine,0.035455
+A114,1,TF-IDF cosine,0.098768
+A125,1,TF-IDF cosine,0.047942
+A137,1,TF-IDF cosine,0.0
+A141,1,TF-IDF cosine,0.0
+A146,1,TF-IDF cosine,0.035848
+A149,1,TF-IDF cosine,0.048436
+A168,1,TF-IDF cosine,0.28593
+A181,1,TF-IDF cosine,0.121114
+A188,1,TF-IDF cosine,0.060116
+A195,1,TF-IDF cosine,0.200874
+A200,1,TF-IDF cosine,0.174397
+A208,1,TF-IDF cosine,0.057247
+A213,1,TF-IDF cosine,0.002995
+A215,1,TF-IDF cosine,0.011655
+A220,1,TF-IDF cosine,0.020122
+A222,1,TF-IDF cosine,0.043708
+A229,1,TF-IDF cosine,0.126405
+A234,1,TF-IDF cosine,0.188406
+A235,1,TF-IDF cosine,0.24922
+A002,1,SBERT-MiniLM-L6-v2 frozen head,0.321113
+A003,1,SBERT-MiniLM-L6-v2 frozen head,0.23133
+A005,1,SBERT-MiniLM-L6-v2 frozen head,0.253952
+A007,1,SBERT-MiniLM-L6-v2 frozen head,0.675702
+A009,1,SBERT-MiniLM-L6-v2 frozen head,0.068988
+A024,1,SBERT-MiniLM-L6-v2 frozen head,0.375134
+A028,1,SBERT-MiniLM-L6-v2 frozen head,0.268666
+A032,1,SBERT-MiniLM-L6-v2 frozen head,0.080595
+A038,1,SBERT-MiniLM-L6-v2 frozen head,0.408675
+A039,1,SBERT-MiniLM-L6-v2 frozen head,0.467268
+A047,1,SBERT-MiniLM-L6-v2 frozen head,0.089395
+A050,1,SBERT-MiniLM-L6-v2 frozen head,0.73874
+A052,1,SBERT-MiniLM-L6-v2 frozen head,0.718765
+A059,1,SBERT-MiniLM-L6-v2 frozen head,0.213865
+A062,1,SBERT-MiniLM-L6-v2 frozen head,0.460164
+A067,1,SBERT-MiniLM-L6-v2 frozen head,0.555528
+A078,1,SBERT-MiniLM-L6-v2 frozen head,0.386676
+A080,1,SBERT-MiniLM-L6-v2 frozen head,0.564737
+A083,1,SBERT-MiniLM-L6-v2 frozen head,0.594946
+A085,1,SBERT-MiniLM-L6-v2 frozen head,0.703725
+A089,1,SBERT-MiniLM-L6-v2 frozen head,0.201111
+A093,1,SBERT-MiniLM-L6-v2 frozen head,0.28578
+A098,1,SBERT-MiniLM-L6-v2 frozen head,0.737994
+A105,1,SBERT-MiniLM-L6-v2 frozen head,0.345377
+A109,1,SBERT-MiniLM-L6-v2 frozen head,0.329324
+A112,1,SBERT-MiniLM-L6-v2 frozen head,0.102941
+A114,1,SBERT-MiniLM-L6-v2 frozen head,0.521879
+A125,1,SBERT-MiniLM-L6-v2 frozen head,0.467692
+A137,1,SBERT-MiniLM-L6-v2 frozen head,0.183946
+A141,1,SBERT-MiniLM-L6-v2 frozen head,0.09659
+A146,1,SBERT-MiniLM-L6-v2 frozen head,0.43662
+A149,1,SBERT-MiniLM-L6-v2 frozen head,0.437989
+A168,1,SBERT-MiniLM-L6-v2 frozen head,0.770072
+A181,1,SBERT-MiniLM-L6-v2 frozen head,0.61391
+A188,1,SBERT-MiniLM-L6-v2 frozen head,0.466702
+A195,1,SBERT-MiniLM-L6-v2 frozen head,0.879202
+A200,1,SBERT-MiniLM-L6-v2 frozen head,0.617219
+A208,1,SBERT-MiniLM-L6-v2 frozen head,0.538419
+A213,1,SBERT-MiniLM-L6-v2 frozen head,0.339136
+A215,1,SBERT-MiniLM-L6-v2 frozen head,0.286913
+A220,1,SBERT-MiniLM-L6-v2 frozen head,0.483908
+A222,1,SBERT-MiniLM-L6-v2 frozen head,0.294557
+A229,1,SBERT-MiniLM-L6-v2 frozen head,0.4818
+A234,1,SBERT-MiniLM-L6-v2 frozen head,0.550231
+A235,1,SBERT-MiniLM-L6-v2 frozen head,0.346585
+A002,1,SBERT-MiniLM-L6-v2 frozen cosine,0.351973
+A003,1,SBERT-MiniLM-L6-v2 frozen cosine,0.199371
+A005,1,SBERT-MiniLM-L6-v2 frozen cosine,0.248948
+A007,1,SBERT-MiniLM-L6-v2 frozen cosine,0.513194
+A009,1,SBERT-MiniLM-L6-v2 frozen cosine,0.009542
+A024,1,SBERT-MiniLM-L6-v2 frozen cosine,0.331567
+A028,1,SBERT-MiniLM-L6-v2 frozen cosine,0.241988
+A032,1,SBERT-MiniLM-L6-v2 frozen cosine,0.043491
+A038,1,SBERT-MiniLM-L6-v2 frozen cosine,0.294924
+A039,1,SBERT-MiniLM-L6-v2 frozen cosine,0.378526
+A047,1,SBERT-MiniLM-L6-v2 frozen cosine,0.039466
+A050,1,SBERT-MiniLM-L6-v2 frozen cosine,0.579536
+A052,1,SBERT-MiniLM-L6-v2 frozen cosine,0.562008
+A059,1,SBERT-MiniLM-L6-v2 frozen cosine,0.226898
+A062,1,SBERT-MiniLM-L6-v2 frozen cosine,0.390003
+A067,1,SBERT-MiniLM-L6-v2 frozen cosine,0.405112
+A078,1,SBERT-MiniLM-L6-v2 frozen cosine,0.278207
+A080,1,SBERT-MiniLM-L6-v2 frozen cosine,0.458918
+A083,1,SBERT-MiniLM-L6-v2 frozen cosine,0.509917
+A085,1,SBERT-MiniLM-L6-v2 frozen cosine,0.548805
+A089,1,SBERT-MiniLM-L6-v2 frozen cosine,0.202194
+A093,1,SBERT-MiniLM-L6-v2 frozen cosine,0.286806
+A098,1,SBERT-MiniLM-L6-v2 frozen cosine,0.547687
+A105,1,SBERT-MiniLM-L6-v2 frozen cosine,0.306779
+A109,1,SBERT-MiniLM-L6-v2 frozen cosine,0.266767
+A112,1,SBERT-MiniLM-L6-v2 frozen cosine,0.097347
+A114,1,SBERT-MiniLM-L6-v2 frozen cosine,0.395161
+A125,1,SBERT-MiniLM-L6-v2 frozen cosine,0.403673
+A137,1,SBERT-MiniLM-L6-v2 frozen cosine,0.143895
+A141,1,SBERT-MiniLM-L6-v2 frozen cosine,0.043919
+A146,1,SBERT-MiniLM-L6-v2 frozen cosine,0.384174
+A149,1,SBERT-MiniLM-L6-v2 frozen cosine,0.312563
+A168,1,SBERT-MiniLM-L6-v2 frozen cosine,0.627025
+A181,1,SBERT-MiniLM-L6-v2 frozen cosine,0.513904
+A188,1,SBERT-MiniLM-L6-v2 frozen cosine,0.399719
+A195,1,SBERT-MiniLM-L6-v2 frozen cosine,0.701738
+A200,1,SBERT-MiniLM-L6-v2 frozen cosine,0.483934
+A208,1,SBERT-MiniLM-L6-v2 frozen cosine,0.426783
+A213,1,SBERT-MiniLM-L6-v2 frozen cosine,0.370036
+A215,1,SBERT-MiniLM-L6-v2 frozen cosine,0.278295
+A220,1,SBERT-MiniLM-L6-v2 frozen cosine,0.409135
+A222,1,SBERT-MiniLM-L6-v2 frozen cosine,0.299928
+A229,1,SBERT-MiniLM-L6-v2 frozen cosine,0.404147
+A234,1,SBERT-MiniLM-L6-v2 frozen cosine,0.42155
+A235,1,SBERT-MiniLM-L6-v2 frozen cosine,0.291375
+A002,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.351559
+A003,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.095679
+A005,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.053741
+A007,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.727097
+A009,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.01771
+A024,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.166271
+A028,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.451197
+A032,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.057332
+A038,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.254785
+A039,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.376505
+A047,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.047825
+A050,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.918249
+A052,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.763746
+A059,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.052113
+A062,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.33802
+A067,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.177613
+A078,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.143588
+A080,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.909271
+A083,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.090864
+A085,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.949461
+A089,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.036553
+A093,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.115718
+A098,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.551567
+A105,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.519963
+A109,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.213678
+A112,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.049531
+A114,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.532434
+A125,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.046801
+A137,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.693667
+A141,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.115575
+A146,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.141386
+A149,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.446629
+A168,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.976604
+A181,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.66347
+A188,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.219312
+A195,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.872401
+A200,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.692916
+A208,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.101444
+A213,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.069511
+A215,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.039771
+A220,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.129498
+A222,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.051222
+A229,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.509677
+A234,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.358522
+A235,1,SBERT-MiniLM-L6-v2 fine-tuned head,0.611822
+A002,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.319012
+A003,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.098321
+A005,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.039217
+A007,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.529226
+A009,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.117991
+A024,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.18043
+A028,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.361621
+A032,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.013886
+A038,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.253281
+A039,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.321968
+A047,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.015592
+A050,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.676801
+A052,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.529004
+A059,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.033748
+A062,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.290442
+A067,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.189624
+A078,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.149838
+A080,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.659918
+A083,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.108089
+A085,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.732039
+A089,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.007
+A093,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.136085
+A098,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.424184
+A105,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.394486
+A109,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.210251
+A112,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.015043
+A114,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.415009
+A125,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.029392
+A137,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.482956
+A141,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.109692
+A146,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.185707
+A149,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.346327
+A168,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.813994
+A181,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.477259
+A188,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.232125
+A195,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.63022
+A200,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.495412
+A208,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.128855
+A213,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.072309
+A215,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.002309
+A220,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.167391
+A222,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.037759
+A229,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.395234
+A234,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.352026
+A235,1,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.445604
+A002,1,SBERT-mpnet-base-v2 frozen head,0.394755
+A003,1,SBERT-mpnet-base-v2 frozen head,0.272445
+A005,1,SBERT-mpnet-base-v2 frozen head,0.249595
+A007,1,SBERT-mpnet-base-v2 frozen head,0.619589
+A009,1,SBERT-mpnet-base-v2 frozen head,0.087445
+A024,1,SBERT-mpnet-base-v2 frozen head,0.354553
+A028,1,SBERT-mpnet-base-v2 frozen head,0.357376
+A032,1,SBERT-mpnet-base-v2 frozen head,0.152844
+A038,1,SBERT-mpnet-base-v2 frozen head,0.242503
+A039,1,SBERT-mpnet-base-v2 frozen head,0.421274
+A047,1,SBERT-mpnet-base-v2 frozen head,0.120713
+A050,1,SBERT-mpnet-base-v2 frozen head,0.688042
+A052,1,SBERT-mpnet-base-v2 frozen head,0.610777
+A059,1,SBERT-mpnet-base-v2 frozen head,0.181802
+A062,1,SBERT-mpnet-base-v2 frozen head,0.6542
+A067,1,SBERT-mpnet-base-v2 frozen head,0.462228
+A078,1,SBERT-mpnet-base-v2 frozen head,0.223978
+A080,1,SBERT-mpnet-base-v2 frozen head,0.635813
+A083,1,SBERT-mpnet-base-v2 frozen head,0.614372
+A085,1,SBERT-mpnet-base-v2 frozen head,0.800507
+A089,1,SBERT-mpnet-base-v2 frozen head,0.235736
+A093,1,SBERT-mpnet-base-v2 frozen head,0.290458
+A098,1,SBERT-mpnet-base-v2 frozen head,0.670119
+A105,1,SBERT-mpnet-base-v2 frozen head,0.41144
+A109,1,SBERT-mpnet-base-v2 frozen head,0.359966
+A112,1,SBERT-mpnet-base-v2 frozen head,0.121834
+A114,1,SBERT-mpnet-base-v2 frozen head,0.514273
+A125,1,SBERT-mpnet-base-v2 frozen head,0.588812
+A137,1,SBERT-mpnet-base-v2 frozen head,0.235
+A141,1,SBERT-mpnet-base-v2 frozen head,0.104814
+A146,1,SBERT-mpnet-base-v2 frozen head,0.398783
+A149,1,SBERT-mpnet-base-v2 frozen head,0.451455
+A168,1,SBERT-mpnet-base-v2 frozen head,0.814683
+A181,1,SBERT-mpnet-base-v2 frozen head,0.712438
+A188,1,SBERT-mpnet-base-v2 frozen head,0.489707
+A195,1,SBERT-mpnet-base-v2 frozen head,0.802225
+A200,1,SBERT-mpnet-base-v2 frozen head,0.638377
+A208,1,SBERT-mpnet-base-v2 frozen head,0.3988
+A213,1,SBERT-mpnet-base-v2 frozen head,0.389692
+A215,1,SBERT-mpnet-base-v2 frozen head,0.191879
+A220,1,SBERT-mpnet-base-v2 frozen head,0.281526
+A222,1,SBERT-mpnet-base-v2 frozen head,0.264778
+A229,1,SBERT-mpnet-base-v2 frozen head,0.422819
+A234,1,SBERT-mpnet-base-v2 frozen head,0.485276
+A235,1,SBERT-mpnet-base-v2 frozen head,0.641262
+A002,1,SBERT-mpnet-base-v2 frozen cosine,0.374519
+A003,1,SBERT-mpnet-base-v2 frozen cosine,0.298785
+A005,1,SBERT-mpnet-base-v2 frozen cosine,0.278189
+A007,1,SBERT-mpnet-base-v2 frozen cosine,0.539304
+A009,1,SBERT-mpnet-base-v2 frozen cosine,0.051143
+A024,1,SBERT-mpnet-base-v2 frozen cosine,0.306615
+A028,1,SBERT-mpnet-base-v2 frozen cosine,0.309065
+A032,1,SBERT-mpnet-base-v2 frozen cosine,0.109807
+A038,1,SBERT-mpnet-base-v2 frozen cosine,0.212941
+A039,1,SBERT-mpnet-base-v2 frozen cosine,0.395653
+A047,1,SBERT-mpnet-base-v2 frozen cosine,0.042613
+A050,1,SBERT-mpnet-base-v2 frozen cosine,0.531153
+A052,1,SBERT-mpnet-base-v2 frozen cosine,0.544979
+A059,1,SBERT-mpnet-base-v2 frozen cosine,0.206863
+A062,1,SBERT-mpnet-base-v2 frozen cosine,0.526396
+A067,1,SBERT-mpnet-base-v2 frozen cosine,0.359787
+A078,1,SBERT-mpnet-base-v2 frozen cosine,0.222878
+A080,1,SBERT-mpnet-base-v2 frozen cosine,0.541112
+A083,1,SBERT-mpnet-base-v2 frozen cosine,0.515688
+A085,1,SBERT-mpnet-base-v2 frozen cosine,0.642637
+A089,1,SBERT-mpnet-base-v2 frozen cosine,0.238081
+A093,1,SBERT-mpnet-base-v2 frozen cosine,0.284163
+A098,1,SBERT-mpnet-base-v2 frozen cosine,0.563158
+A105,1,SBERT-mpnet-base-v2 frozen cosine,0.352124
+A109,1,SBERT-mpnet-base-v2 frozen cosine,0.283028
+A112,1,SBERT-mpnet-base-v2 frozen cosine,0.170779
+A114,1,SBERT-mpnet-base-v2 frozen cosine,0.429546
+A125,1,SBERT-mpnet-base-v2 frozen cosine,0.517498
+A137,1,SBERT-mpnet-base-v2 frozen cosine,0.186905
+A141,1,SBERT-mpnet-base-v2 frozen cosine,0.087628
+A146,1,SBERT-mpnet-base-v2 frozen cosine,0.381478
+A149,1,SBERT-mpnet-base-v2 frozen cosine,0.357199
+A168,1,SBERT-mpnet-base-v2 frozen cosine,0.676326
+A181,1,SBERT-mpnet-base-v2 frozen cosine,0.592812
+A188,1,SBERT-mpnet-base-v2 frozen cosine,0.438427
+A195,1,SBERT-mpnet-base-v2 frozen cosine,0.659421
+A200,1,SBERT-mpnet-base-v2 frozen cosine,0.547787
+A208,1,SBERT-mpnet-base-v2 frozen cosine,0.34956
+A213,1,SBERT-mpnet-base-v2 frozen cosine,0.363221
+A215,1,SBERT-mpnet-base-v2 frozen cosine,0.253104
+A220,1,SBERT-mpnet-base-v2 frozen cosine,0.352559
+A222,1,SBERT-mpnet-base-v2 frozen cosine,0.283765
+A229,1,SBERT-mpnet-base-v2 frozen cosine,0.377212
+A234,1,SBERT-mpnet-base-v2 frozen cosine,0.407222
+A235,1,SBERT-mpnet-base-v2 frozen cosine,0.538163
+A002,1,SBERT-mpnet-base-v2 fine-tuned head,0.189741
+A003,1,SBERT-mpnet-base-v2 fine-tuned head,0.135542
+A005,1,SBERT-mpnet-base-v2 fine-tuned head,0.034228
+A007,1,SBERT-mpnet-base-v2 fine-tuned head,0.461423
+A009,1,SBERT-mpnet-base-v2 fine-tuned head,0.022175
+A024,1,SBERT-mpnet-base-v2 fine-tuned head,0.191556
+A028,1,SBERT-mpnet-base-v2 fine-tuned head,0.116172
+A032,1,SBERT-mpnet-base-v2 fine-tuned head,0.031197
+A038,1,SBERT-mpnet-base-v2 fine-tuned head,0.061283
+A039,1,SBERT-mpnet-base-v2 fine-tuned head,0.063435
+A047,1,SBERT-mpnet-base-v2 fine-tuned head,0.029538
+A050,1,SBERT-mpnet-base-v2 fine-tuned head,0.94522
+A052,1,SBERT-mpnet-base-v2 fine-tuned head,0.812048
+A059,1,SBERT-mpnet-base-v2 fine-tuned head,0.056248
+A062,1,SBERT-mpnet-base-v2 fine-tuned head,0.248175
+A067,1,SBERT-mpnet-base-v2 fine-tuned head,0.131604
+A078,1,SBERT-mpnet-base-v2 fine-tuned head,0.104981
+A080,1,SBERT-mpnet-base-v2 fine-tuned head,0.955403
+A083,1,SBERT-mpnet-base-v2 fine-tuned head,0.023323
+A085,1,SBERT-mpnet-base-v2 fine-tuned head,0.98534
+A089,1,SBERT-mpnet-base-v2 fine-tuned head,0.05125
+A093,1,SBERT-mpnet-base-v2 fine-tuned head,0.091191
+A098,1,SBERT-mpnet-base-v2 fine-tuned head,0.559798
+A105,1,SBERT-mpnet-base-v2 fine-tuned head,0.616898
+A109,1,SBERT-mpnet-base-v2 fine-tuned head,0.493546
+A112,1,SBERT-mpnet-base-v2 fine-tuned head,0.032827
+A114,1,SBERT-mpnet-base-v2 fine-tuned head,0.61885
+A125,1,SBERT-mpnet-base-v2 fine-tuned head,0.04126
+A137,1,SBERT-mpnet-base-v2 fine-tuned head,0.875957
+A141,1,SBERT-mpnet-base-v2 fine-tuned head,0.066784
+A146,1,SBERT-mpnet-base-v2 fine-tuned head,0.225715
+A149,1,SBERT-mpnet-base-v2 fine-tuned head,0.213271
+A168,1,SBERT-mpnet-base-v2 fine-tuned head,0.982745
+A181,1,SBERT-mpnet-base-v2 fine-tuned head,0.937063
+A188,1,SBERT-mpnet-base-v2 fine-tuned head,0.286088
+A195,1,SBERT-mpnet-base-v2 fine-tuned head,0.873269
+A200,1,SBERT-mpnet-base-v2 fine-tuned head,0.930213
+A208,1,SBERT-mpnet-base-v2 fine-tuned head,0.350891
+A213,1,SBERT-mpnet-base-v2 fine-tuned head,0.039158
+A215,1,SBERT-mpnet-base-v2 fine-tuned head,0.048612
+A220,1,SBERT-mpnet-base-v2 fine-tuned head,0.06394
+A222,1,SBERT-mpnet-base-v2 fine-tuned head,0.102859
+A229,1,SBERT-mpnet-base-v2 fine-tuned head,0.84452
+A234,1,SBERT-mpnet-base-v2 fine-tuned head,0.318939
+A235,1,SBERT-mpnet-base-v2 fine-tuned head,0.952614
+A002,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.23321
+A003,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.173168
+A005,1,SBERT-mpnet-base-v2 fine-tuned cosine,-0.031876
+A007,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.407038
+A009,1,SBERT-mpnet-base-v2 fine-tuned cosine,-0.097067
+A024,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.220791
+A028,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.154353
+A032,1,SBERT-mpnet-base-v2 fine-tuned cosine,-0.036206
+A038,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.055241
+A039,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.062248
+A047,1,SBERT-mpnet-base-v2 fine-tuned cosine,-0.092019
+A050,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.774899
+A052,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.607907
+A059,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.03019
+A062,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.291161
+A067,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.140693
+A078,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.131344
+A080,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.798468
+A083,1,SBERT-mpnet-base-v2 fine-tuned cosine,-0.082617
+A085,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.909606
+A089,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.038007
+A093,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.094989
+A098,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.450398
+A105,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.493035
+A109,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.427858
+A112,1,SBERT-mpnet-base-v2 fine-tuned cosine,-0.032792
+A114,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.488837
+A125,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.003318
+A137,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.682491
+A141,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.067054
+A146,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.270699
+A149,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.256743
+A168,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.896351
+A181,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.767154
+A188,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.307488
+A195,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.665945
+A200,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.751007
+A208,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.364091
+A213,1,SBERT-mpnet-base-v2 fine-tuned cosine,-0.035713
+A215,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.045639
+A220,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.055828
+A222,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.1243
+A229,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.638639
+A234,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.337845
+A235,1,SBERT-mpnet-base-v2 fine-tuned cosine,0.795166
+A002,1,JobBERT-v2 frozen head,0.223519
+A003,1,JobBERT-v2 frozen head,0.476205
+A005,1,JobBERT-v2 frozen head,0.147669
+A007,1,JobBERT-v2 frozen head,0.647671
+A009,1,JobBERT-v2 frozen head,0.04515
+A024,1,JobBERT-v2 frozen head,0.415113
+A028,1,JobBERT-v2 frozen head,0.463823
+A032,1,JobBERT-v2 frozen head,0.075343
+A038,1,JobBERT-v2 frozen head,0.29185
+A039,1,JobBERT-v2 frozen head,0.324204
+A047,1,JobBERT-v2 frozen head,0.156907
+A050,1,JobBERT-v2 frozen head,0.916008
+A052,1,JobBERT-v2 frozen head,0.825773
+A059,1,JobBERT-v2 frozen head,0.13279
+A062,1,JobBERT-v2 frozen head,0.759114
+A067,1,JobBERT-v2 frozen head,0.531465
+A078,1,JobBERT-v2 frozen head,0.235388
+A080,1,JobBERT-v2 frozen head,0.859937
+A083,1,JobBERT-v2 frozen head,0.294792
+A085,1,JobBERT-v2 frozen head,0.782475
+A089,1,JobBERT-v2 frozen head,0.074979
+A093,1,JobBERT-v2 frozen head,0.113338
+A098,1,JobBERT-v2 frozen head,0.584598
+A105,1,JobBERT-v2 frozen head,0.653936
+A109,1,JobBERT-v2 frozen head,0.157699
+A112,1,JobBERT-v2 frozen head,0.229038
+A114,1,JobBERT-v2 frozen head,0.468632
+A125,1,JobBERT-v2 frozen head,0.339071
+A137,1,JobBERT-v2 frozen head,0.627447
+A141,1,JobBERT-v2 frozen head,0.164634
+A146,1,JobBERT-v2 frozen head,0.340735
+A149,1,JobBERT-v2 frozen head,0.116331
+A168,1,JobBERT-v2 frozen head,0.952601
+A181,1,JobBERT-v2 frozen head,0.91138
+A188,1,JobBERT-v2 frozen head,0.438804
+A195,1,JobBERT-v2 frozen head,0.910901
+A200,1,JobBERT-v2 frozen head,0.857897
+A208,1,JobBERT-v2 frozen head,0.447058
+A213,1,JobBERT-v2 frozen head,0.119246
+A215,1,JobBERT-v2 frozen head,0.08926
+A220,1,JobBERT-v2 frozen head,0.263468
+A222,1,JobBERT-v2 frozen head,0.164147
+A229,1,JobBERT-v2 frozen head,0.420968
+A234,1,JobBERT-v2 frozen head,0.603264
+A235,1,JobBERT-v2 frozen head,0.353104
+A002,1,JobBERT-v2 frozen cosine,0.189253
+A003,1,JobBERT-v2 frozen cosine,0.387453
+A005,1,JobBERT-v2 frozen cosine,0.177351
+A007,1,JobBERT-v2 frozen cosine,0.478924
+A009,1,JobBERT-v2 frozen cosine,-0.034316
+A024,1,JobBERT-v2 frozen cosine,0.345919
+A028,1,JobBERT-v2 frozen cosine,0.380105
+A032,1,JobBERT-v2 frozen cosine,0.000572
+A038,1,JobBERT-v2 frozen cosine,0.260399
+A039,1,JobBERT-v2 frozen cosine,0.28692
+A047,1,JobBERT-v2 frozen cosine,0.128298
+A050,1,JobBERT-v2 frozen cosine,0.707513
+A052,1,JobBERT-v2 frozen cosine,0.604987
+A059,1,JobBERT-v2 frozen cosine,0.137723
+A062,1,JobBERT-v2 frozen cosine,0.554292
+A067,1,JobBERT-v2 frozen cosine,0.400017
+A078,1,JobBERT-v2 frozen cosine,0.211375
+A080,1,JobBERT-v2 frozen cosine,0.638947
+A083,1,JobBERT-v2 frozen cosine,0.317436
+A085,1,JobBERT-v2 frozen cosine,0.574766
+A089,1,JobBERT-v2 frozen cosine,0.066765
+A093,1,JobBERT-v2 frozen cosine,0.064304
+A098,1,JobBERT-v2 frozen cosine,0.453167
+A105,1,JobBERT-v2 frozen cosine,0.461138
+A109,1,JobBERT-v2 frozen cosine,0.111932
+A112,1,JobBERT-v2 frozen cosine,0.212614
+A114,1,JobBERT-v2 frozen cosine,0.375848
+A125,1,JobBERT-v2 frozen cosine,0.349574
+A137,1,JobBERT-v2 frozen cosine,0.424678
+A141,1,JobBERT-v2 frozen cosine,0.156938
+A146,1,JobBERT-v2 frozen cosine,0.323654
+A149,1,JobBERT-v2 frozen cosine,0.07317
+A168,1,JobBERT-v2 frozen cosine,0.766188
+A181,1,JobBERT-v2 frozen cosine,0.703829
+A188,1,JobBERT-v2 frozen cosine,0.354176
+A195,1,JobBERT-v2 frozen cosine,0.695308
+A200,1,JobBERT-v2 frozen cosine,0.64197
+A208,1,JobBERT-v2 frozen cosine,0.391902
+A213,1,JobBERT-v2 frozen cosine,0.11023
+A215,1,JobBERT-v2 frozen cosine,0.09571
+A220,1,JobBERT-v2 frozen cosine,0.271473
+A222,1,JobBERT-v2 frozen cosine,0.160119
+A229,1,JobBERT-v2 frozen cosine,0.330502
+A234,1,JobBERT-v2 frozen cosine,0.43591
+A235,1,JobBERT-v2 frozen cosine,0.297751
+A002,1,JobBERT-v2 fine-tuned head,0.264901
+A003,1,JobBERT-v2 fine-tuned head,0.115114
+A005,1,JobBERT-v2 fine-tuned head,0.024126
+A007,1,JobBERT-v2 fine-tuned head,0.392545
+A009,1,JobBERT-v2 fine-tuned head,0.025913
+A024,1,JobBERT-v2 fine-tuned head,0.040423
+A028,1,JobBERT-v2 fine-tuned head,0.16619
+A032,1,JobBERT-v2 fine-tuned head,0.063454
+A038,1,JobBERT-v2 fine-tuned head,0.114908
+A039,1,JobBERT-v2 fine-tuned head,0.034535
+A047,1,JobBERT-v2 fine-tuned head,0.067553
+A050,1,JobBERT-v2 fine-tuned head,0.96742
+A052,1,JobBERT-v2 fine-tuned head,0.730756
+A059,1,JobBERT-v2 fine-tuned head,0.04196
+A062,1,JobBERT-v2 fine-tuned head,0.703602
+A067,1,JobBERT-v2 fine-tuned head,0.070373
+A078,1,JobBERT-v2 fine-tuned head,0.157794
+A080,1,JobBERT-v2 fine-tuned head,0.962366
+A083,1,JobBERT-v2 fine-tuned head,0.021558
+A085,1,JobBERT-v2 fine-tuned head,0.97553
+A089,1,JobBERT-v2 fine-tuned head,0.042812
+A093,1,JobBERT-v2 fine-tuned head,0.044665
+A098,1,JobBERT-v2 fine-tuned head,0.105944
+A105,1,JobBERT-v2 fine-tuned head,0.362744
+A109,1,JobBERT-v2 fine-tuned head,0.131817
+A112,1,JobBERT-v2 fine-tuned head,0.119462
+A114,1,JobBERT-v2 fine-tuned head,0.449907
+A125,1,JobBERT-v2 fine-tuned head,0.072401
+A137,1,JobBERT-v2 fine-tuned head,0.898908
+A141,1,JobBERT-v2 fine-tuned head,0.161939
+A146,1,JobBERT-v2 fine-tuned head,0.133432
+A149,1,JobBERT-v2 fine-tuned head,0.22126
+A168,1,JobBERT-v2 fine-tuned head,0.987775
+A181,1,JobBERT-v2 fine-tuned head,0.977654
+A188,1,JobBERT-v2 fine-tuned head,0.262163
+A195,1,JobBERT-v2 fine-tuned head,0.770348
+A200,1,JobBERT-v2 fine-tuned head,0.789801
+A208,1,JobBERT-v2 fine-tuned head,0.144184
+A213,1,JobBERT-v2 fine-tuned head,0.057627
+A215,1,JobBERT-v2 fine-tuned head,0.02071
+A220,1,JobBERT-v2 fine-tuned head,0.051237
+A222,1,JobBERT-v2 fine-tuned head,0.036163
+A229,1,JobBERT-v2 fine-tuned head,0.540291
+A234,1,JobBERT-v2 fine-tuned head,0.550611
+A235,1,JobBERT-v2 fine-tuned head,0.935404
+A002,1,JobBERT-v2 fine-tuned cosine,0.304048
+A003,1,JobBERT-v2 fine-tuned cosine,0.167724
+A005,1,JobBERT-v2 fine-tuned cosine,-0.070348
+A007,1,JobBERT-v2 fine-tuned cosine,0.393011
+A009,1,JobBERT-v2 fine-tuned cosine,-0.069622
+A024,1,JobBERT-v2 fine-tuned cosine,0.011139
+A028,1,JobBERT-v2 fine-tuned cosine,0.23049
+A032,1,JobBERT-v2 fine-tuned cosine,0.061593
+A038,1,JobBERT-v2 fine-tuned cosine,0.155656
+A039,1,JobBERT-v2 fine-tuned cosine,8e-06
+A047,1,JobBERT-v2 fine-tuned cosine,0.07585
+A050,1,JobBERT-v2 fine-tuned cosine,0.839857
+A052,1,JobBERT-v2 fine-tuned cosine,0.565643
+A059,1,JobBERT-v2 fine-tuned cosine,0.004313
+A062,1,JobBERT-v2 fine-tuned cosine,0.554329
+A067,1,JobBERT-v2 fine-tuned cosine,0.086646
+A078,1,JobBERT-v2 fine-tuned cosine,0.210807
+A080,1,JobBERT-v2 fine-tuned cosine,0.828359
+A083,1,JobBERT-v2 fine-tuned cosine,-0.074332
+A085,1,JobBERT-v2 fine-tuned cosine,0.868479
+A089,1,JobBERT-v2 fine-tuned cosine,0.02705
+A093,1,JobBERT-v2 fine-tuned cosine,0.017613
+A098,1,JobBERT-v2 fine-tuned cosine,0.16956
+A105,1,JobBERT-v2 fine-tuned cosine,0.364691
+A109,1,JobBERT-v2 fine-tuned cosine,0.163943
+A112,1,JobBERT-v2 fine-tuned cosine,0.162776
+A114,1,JobBERT-v2 fine-tuned cosine,0.409873
+A125,1,JobBERT-v2 fine-tuned cosine,0.090676
+A137,1,JobBERT-v2 fine-tuned cosine,0.704879
+A141,1,JobBERT-v2 fine-tuned cosine,0.223166
+A146,1,JobBERT-v2 fine-tuned cosine,0.172519
+A149,1,JobBERT-v2 fine-tuned cosine,0.256322
+A168,1,JobBERT-v2 fine-tuned cosine,0.930387
+A181,1,JobBERT-v2 fine-tuned cosine,0.87307
+A188,1,JobBERT-v2 fine-tuned cosine,0.30066
+A195,1,JobBERT-v2 fine-tuned cosine,0.599365
+A200,1,JobBERT-v2 fine-tuned cosine,0.614211
+A208,1,JobBERT-v2 fine-tuned cosine,0.198657
+A213,1,JobBERT-v2 fine-tuned cosine,0.045376
+A215,1,JobBERT-v2 fine-tuned cosine,-0.085235
+A220,1,JobBERT-v2 fine-tuned cosine,0.033416
+A222,1,JobBERT-v2 fine-tuned cosine,-0.01554
+A229,1,JobBERT-v2 fine-tuned cosine,0.453124
+A234,1,JobBERT-v2 fine-tuned cosine,0.475175
+A235,1,JobBERT-v2 fine-tuned cosine,0.763463
+A004,2,TF-IDF head,0.376993
+A012,2,TF-IDF head,0.331514
+A013,2,TF-IDF head,0.351127
+A014,2,TF-IDF head,0.428936
+A018,2,TF-IDF head,0.328455
+A025,2,TF-IDF head,0.351816
+A029,2,TF-IDF head,0.82905
+A035,2,TF-IDF head,0.367495
+A048,2,TF-IDF head,0.369583
+A055,2,TF-IDF head,0.297117
+A064,2,TF-IDF head,0.389041
+A066,2,TF-IDF head,0.430784
+A072,2,TF-IDF head,0.415712
+A084,2,TF-IDF head,0.778503
+A086,2,TF-IDF head,0.352596
+A090,2,TF-IDF head,0.417871
+A094,2,TF-IDF head,0.309963
+A099,2,TF-IDF head,0.492733
+A100,2,TF-IDF head,0.482641
+A103,2,TF-IDF head,0.62992
+A108,2,TF-IDF head,0.467924
+A115,2,TF-IDF head,0.488106
+A118,2,TF-IDF head,0.353151
+A122,2,TF-IDF head,0.515888
+A123,2,TF-IDF head,0.735255
+A130,2,TF-IDF head,0.45882
+A138,2,TF-IDF head,0.616512
+A155,2,TF-IDF head,0.402157
+A158,2,TF-IDF head,0.37263
+A167,2,TF-IDF head,0.514255
+A172,2,TF-IDF head,0.410019
+A173,2,TF-IDF head,0.307086
+A186,2,TF-IDF head,0.330588
+A193,2,TF-IDF head,0.252514
+A196,2,TF-IDF head,0.436177
+A203,2,TF-IDF head,0.451988
+A206,2,TF-IDF head,0.480603
+A212,2,TF-IDF head,0.655557
+A214,2,TF-IDF head,0.324525
+A218,2,TF-IDF head,0.32185
+A228,2,TF-IDF head,0.375722
+A232,2,TF-IDF head,0.559527
+A233,2,TF-IDF head,0.435946
+A236,2,TF-IDF head,0.332055
+A004,2,TF-IDF cosine,0.01737
+A012,2,TF-IDF cosine,0.0
+A013,2,TF-IDF cosine,0.0151
+A014,2,TF-IDF cosine,0.010423
+A018,2,TF-IDF cosine,0.038559
+A025,2,TF-IDF cosine,0.032537
+A029,2,TF-IDF cosine,0.41438
+A035,2,TF-IDF cosine,0.110702
+A048,2,TF-IDF cosine,0.012222
+A055,2,TF-IDF cosine,0.014759
+A064,2,TF-IDF cosine,0.008713
+A066,2,TF-IDF cosine,0.051462
+A072,2,TF-IDF cosine,0.039383
+A084,2,TF-IDF cosine,0.186318
+A086,2,TF-IDF cosine,0.008337
+A090,2,TF-IDF cosine,0.009704
+A094,2,TF-IDF cosine,0.073532
+A099,2,TF-IDF cosine,0.110073
+A100,2,TF-IDF cosine,0.116149
+A103,2,TF-IDF cosine,0.159846
+A108,2,TF-IDF cosine,0.005955
+A115,2,TF-IDF cosine,0.039662
+A118,2,TF-IDF cosine,0.01744
+A122,2,TF-IDF cosine,0.0
+A123,2,TF-IDF cosine,0.236856
+A130,2,TF-IDF cosine,0.015912
+A138,2,TF-IDF cosine,0.202564
+A155,2,TF-IDF cosine,0.031035
+A158,2,TF-IDF cosine,0.037477
+A167,2,TF-IDF cosine,0.150623
+A172,2,TF-IDF cosine,0.0
+A173,2,TF-IDF cosine,0.038621
+A186,2,TF-IDF cosine,0.012
+A193,2,TF-IDF cosine,0.06356
+A196,2,TF-IDF cosine,0.058137
+A203,2,TF-IDF cosine,0.055878
+A206,2,TF-IDF cosine,0.058175
+A212,2,TF-IDF cosine,0.14049
+A214,2,TF-IDF cosine,0.0379
+A218,2,TF-IDF cosine,0.053577
+A228,2,TF-IDF cosine,0.0
+A232,2,TF-IDF cosine,0.045448
+A233,2,TF-IDF cosine,0.159986
+A236,2,TF-IDF cosine,0.042376
+A004,2,SBERT-MiniLM-L6-v2 frozen head,0.214095
+A012,2,SBERT-MiniLM-L6-v2 frozen head,0.149095
+A013,2,SBERT-MiniLM-L6-v2 frozen head,0.164738
+A014,2,SBERT-MiniLM-L6-v2 frozen head,0.301242
+A018,2,SBERT-MiniLM-L6-v2 frozen head,0.340459
+A025,2,SBERT-MiniLM-L6-v2 frozen head,0.605377
+A029,2,SBERT-MiniLM-L6-v2 frozen head,0.810832
+A035,2,SBERT-MiniLM-L6-v2 frozen head,0.491307
+A048,2,SBERT-MiniLM-L6-v2 frozen head,0.313851
+A055,2,SBERT-MiniLM-L6-v2 frozen head,0.39729
+A064,2,SBERT-MiniLM-L6-v2 frozen head,0.284998
+A066,2,SBERT-MiniLM-L6-v2 frozen head,0.571076
+A072,2,SBERT-MiniLM-L6-v2 frozen head,0.601713
+A084,2,SBERT-MiniLM-L6-v2 frozen head,0.489915
+A086,2,SBERT-MiniLM-L6-v2 frozen head,0.469932
+A090,2,SBERT-MiniLM-L6-v2 frozen head,0.192426
+A094,2,SBERT-MiniLM-L6-v2 frozen head,0.484658
+A099,2,SBERT-MiniLM-L6-v2 frozen head,0.549616
+A100,2,SBERT-MiniLM-L6-v2 frozen head,0.626563
+A103,2,SBERT-MiniLM-L6-v2 frozen head,0.805924
+A108,2,SBERT-MiniLM-L6-v2 frozen head,0.230458
+A115,2,SBERT-MiniLM-L6-v2 frozen head,0.529806
+A118,2,SBERT-MiniLM-L6-v2 frozen head,0.18588
+A122,2,SBERT-MiniLM-L6-v2 frozen head,0.396757
+A123,2,SBERT-MiniLM-L6-v2 frozen head,0.788884
+A130,2,SBERT-MiniLM-L6-v2 frozen head,0.295166
+A138,2,SBERT-MiniLM-L6-v2 frozen head,0.479751
+A155,2,SBERT-MiniLM-L6-v2 frozen head,0.419667
+A158,2,SBERT-MiniLM-L6-v2 frozen head,0.223783
+A167,2,SBERT-MiniLM-L6-v2 frozen head,0.711052
+A172,2,SBERT-MiniLM-L6-v2 frozen head,0.415604
+A173,2,SBERT-MiniLM-L6-v2 frozen head,0.13538
+A186,2,SBERT-MiniLM-L6-v2 frozen head,0.194474
+A193,2,SBERT-MiniLM-L6-v2 frozen head,0.377478
+A196,2,SBERT-MiniLM-L6-v2 frozen head,0.482222
+A203,2,SBERT-MiniLM-L6-v2 frozen head,0.423184
+A206,2,SBERT-MiniLM-L6-v2 frozen head,0.479953
+A212,2,SBERT-MiniLM-L6-v2 frozen head,0.663847
+A214,2,SBERT-MiniLM-L6-v2 frozen head,0.457093
+A218,2,SBERT-MiniLM-L6-v2 frozen head,0.395368
+A228,2,SBERT-MiniLM-L6-v2 frozen head,0.193532
+A232,2,SBERT-MiniLM-L6-v2 frozen head,0.471613
+A233,2,SBERT-MiniLM-L6-v2 frozen head,0.794029
+A236,2,SBERT-MiniLM-L6-v2 frozen head,0.459499
+A004,2,SBERT-MiniLM-L6-v2 frozen cosine,0.13728
+A012,2,SBERT-MiniLM-L6-v2 frozen cosine,0.026983
+A013,2,SBERT-MiniLM-L6-v2 frozen cosine,0.128694
+A014,2,SBERT-MiniLM-L6-v2 frozen cosine,0.316547
+A018,2,SBERT-MiniLM-L6-v2 frozen cosine,0.335952
+A025,2,SBERT-MiniLM-L6-v2 frozen cosine,0.514395
+A029,2,SBERT-MiniLM-L6-v2 frozen cosine,0.647164
+A035,2,SBERT-MiniLM-L6-v2 frozen cosine,0.439301
+A048,2,SBERT-MiniLM-L6-v2 frozen cosine,0.248201
+A055,2,SBERT-MiniLM-L6-v2 frozen cosine,0.358581
+A064,2,SBERT-MiniLM-L6-v2 frozen cosine,0.311683
+A066,2,SBERT-MiniLM-L6-v2 frozen cosine,0.463321
+A072,2,SBERT-MiniLM-L6-v2 frozen cosine,0.430131
+A084,2,SBERT-MiniLM-L6-v2 frozen cosine,0.391001
+A086,2,SBERT-MiniLM-L6-v2 frozen cosine,0.383167
+A090,2,SBERT-MiniLM-L6-v2 frozen cosine,0.077312
+A094,2,SBERT-MiniLM-L6-v2 frozen cosine,0.480416
+A099,2,SBERT-MiniLM-L6-v2 frozen cosine,0.487764
+A100,2,SBERT-MiniLM-L6-v2 frozen cosine,0.388649
+A103,2,SBERT-MiniLM-L6-v2 frozen cosine,0.635534
+A108,2,SBERT-MiniLM-L6-v2 frozen cosine,0.203443
+A115,2,SBERT-MiniLM-L6-v2 frozen cosine,0.344522
+A118,2,SBERT-MiniLM-L6-v2 frozen cosine,0.120818
+A122,2,SBERT-MiniLM-L6-v2 frozen cosine,0.287956
+A123,2,SBERT-MiniLM-L6-v2 frozen cosine,0.657698
+A130,2,SBERT-MiniLM-L6-v2 frozen cosine,0.305208
+A138,2,SBERT-MiniLM-L6-v2 frozen cosine,0.44001
+A155,2,SBERT-MiniLM-L6-v2 frozen cosine,0.392388
+A158,2,SBERT-MiniLM-L6-v2 frozen cosine,0.187441
+A167,2,SBERT-MiniLM-L6-v2 frozen cosine,0.579394
+A172,2,SBERT-MiniLM-L6-v2 frozen cosine,0.443943
+A173,2,SBERT-MiniLM-L6-v2 frozen cosine,0.148747
+A186,2,SBERT-MiniLM-L6-v2 frozen cosine,0.206809
+A193,2,SBERT-MiniLM-L6-v2 frozen cosine,0.361205
+A196,2,SBERT-MiniLM-L6-v2 frozen cosine,0.408955
+A203,2,SBERT-MiniLM-L6-v2 frozen cosine,0.328447
+A206,2,SBERT-MiniLM-L6-v2 frozen cosine,0.417692
+A212,2,SBERT-MiniLM-L6-v2 frozen cosine,0.509336
+A214,2,SBERT-MiniLM-L6-v2 frozen cosine,0.378399
+A218,2,SBERT-MiniLM-L6-v2 frozen cosine,0.345998
+A228,2,SBERT-MiniLM-L6-v2 frozen cosine,0.113162
+A232,2,SBERT-MiniLM-L6-v2 frozen cosine,0.395259
+A233,2,SBERT-MiniLM-L6-v2 frozen cosine,0.613353
+A236,2,SBERT-MiniLM-L6-v2 frozen cosine,0.337485
+A004,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.050059
+A012,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.129106
+A013,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.128448
+A014,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.106477
+A018,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.332177
+A025,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.250261
+A029,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.942245
+A035,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.106538
+A048,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.051122
+A055,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.101927
+A064,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.021217
+A066,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.357983
+A072,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.523267
+A084,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.745428
+A086,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.132035
+A090,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.054071
+A094,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.102847
+A099,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.908839
+A100,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.856991
+A103,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.975495
+A108,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.054333
+A115,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.475987
+A118,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.078787
+A122,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.160677
+A123,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.974058
+A130,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.04291
+A138,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.822078
+A155,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.516196
+A158,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.036794
+A167,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.846489
+A172,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.114813
+A173,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.039818
+A186,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.038732
+A193,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.025622
+A196,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.150946
+A203,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.465487
+A206,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.96535
+A212,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.984656
+A214,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.297873
+A218,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.263994
+A228,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.082255
+A232,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.687047
+A233,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.853518
+A236,2,SBERT-MiniLM-L6-v2 fine-tuned head,0.073726
+A004,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.025761
+A012,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.100427
+A013,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.126877
+A014,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.131533
+A018,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.291171
+A025,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.217603
+A029,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.688609
+A035,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.100969
+A048,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.013094
+A055,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.101802
+A064,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.09259
+A066,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.267793
+A072,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.357556
+A084,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.490897
+A086,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.13347
+A090,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.020776
+A094,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.113373
+A099,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.627007
+A100,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.566002
+A103,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.774694
+A108,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.007341
+A115,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.339273
+A118,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.047769
+A122,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.157571
+A123,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.777361
+A130,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.003897
+A138,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.566795
+A155,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.372048
+A158,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.036436
+A167,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.57758
+A172,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.117482
+A173,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.006439
+A186,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.01567
+A193,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.068435
+A196,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.131137
+A203,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.33848
+A206,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.74023
+A212,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.82709
+A214,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.243075
+A218,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.246413
+A228,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.059662
+A232,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.471374
+A233,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.556831
+A236,2,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.023964
+A004,2,SBERT-mpnet-base-v2 frozen head,0.20295
+A012,2,SBERT-mpnet-base-v2 frozen head,0.10025
+A013,2,SBERT-mpnet-base-v2 frozen head,0.156701
+A014,2,SBERT-mpnet-base-v2 frozen head,0.409251
+A018,2,SBERT-mpnet-base-v2 frozen head,0.433928
+A025,2,SBERT-mpnet-base-v2 frozen head,0.279876
+A029,2,SBERT-mpnet-base-v2 frozen head,0.854591
+A035,2,SBERT-mpnet-base-v2 frozen head,0.54178
+A048,2,SBERT-mpnet-base-v2 frozen head,0.31089
+A055,2,SBERT-mpnet-base-v2 frozen head,0.336472
+A064,2,SBERT-mpnet-base-v2 frozen head,0.340387
+A066,2,SBERT-mpnet-base-v2 frozen head,0.582565
+A072,2,SBERT-mpnet-base-v2 frozen head,0.595107
+A084,2,SBERT-mpnet-base-v2 frozen head,0.419755
+A086,2,SBERT-mpnet-base-v2 frozen head,0.481034
+A090,2,SBERT-mpnet-base-v2 frozen head,0.246681
+A094,2,SBERT-mpnet-base-v2 frozen head,0.597707
+A099,2,SBERT-mpnet-base-v2 frozen head,0.642231
+A100,2,SBERT-mpnet-base-v2 frozen head,0.46329
+A103,2,SBERT-mpnet-base-v2 frozen head,0.730558
+A108,2,SBERT-mpnet-base-v2 frozen head,0.177831
+A115,2,SBERT-mpnet-base-v2 frozen head,0.268044
+A118,2,SBERT-mpnet-base-v2 frozen head,0.174636
+A122,2,SBERT-mpnet-base-v2 frozen head,0.316227
+A123,2,SBERT-mpnet-base-v2 frozen head,0.807848
+A130,2,SBERT-mpnet-base-v2 frozen head,0.482242
+A138,2,SBERT-mpnet-base-v2 frozen head,0.48233
+A155,2,SBERT-mpnet-base-v2 frozen head,0.34312
+A158,2,SBERT-mpnet-base-v2 frozen head,0.205939
+A167,2,SBERT-mpnet-base-v2 frozen head,0.676452
+A172,2,SBERT-mpnet-base-v2 frozen head,0.358801
+A173,2,SBERT-mpnet-base-v2 frozen head,0.143148
+A186,2,SBERT-mpnet-base-v2 frozen head,0.229766
+A193,2,SBERT-mpnet-base-v2 frozen head,0.453876
+A196,2,SBERT-mpnet-base-v2 frozen head,0.619544
+A203,2,SBERT-mpnet-base-v2 frozen head,0.493839
+A206,2,SBERT-mpnet-base-v2 frozen head,0.605197
+A212,2,SBERT-mpnet-base-v2 frozen head,0.653443
+A214,2,SBERT-mpnet-base-v2 frozen head,0.467085
+A218,2,SBERT-mpnet-base-v2 frozen head,0.399113
+A228,2,SBERT-mpnet-base-v2 frozen head,0.171929
+A232,2,SBERT-mpnet-base-v2 frozen head,0.436973
+A233,2,SBERT-mpnet-base-v2 frozen head,0.844822
+A236,2,SBERT-mpnet-base-v2 frozen head,0.41087
+A004,2,SBERT-mpnet-base-v2 frozen cosine,0.140989
+A012,2,SBERT-mpnet-base-v2 frozen cosine,0.024822
+A013,2,SBERT-mpnet-base-v2 frozen cosine,0.125095
+A014,2,SBERT-mpnet-base-v2 frozen cosine,0.430278
+A018,2,SBERT-mpnet-base-v2 frozen cosine,0.404936
+A025,2,SBERT-mpnet-base-v2 frozen cosine,0.305199
+A029,2,SBERT-mpnet-base-v2 frozen cosine,0.703008
+A035,2,SBERT-mpnet-base-v2 frozen cosine,0.548373
+A048,2,SBERT-mpnet-base-v2 frozen cosine,0.279944
+A055,2,SBERT-mpnet-base-v2 frozen cosine,0.353616
+A064,2,SBERT-mpnet-base-v2 frozen cosine,0.354268
+A066,2,SBERT-mpnet-base-v2 frozen cosine,0.439032
+A072,2,SBERT-mpnet-base-v2 frozen cosine,0.498265
+A084,2,SBERT-mpnet-base-v2 frozen cosine,0.437828
+A086,2,SBERT-mpnet-base-v2 frozen cosine,0.405289
+A090,2,SBERT-mpnet-base-v2 frozen cosine,0.189319
+A094,2,SBERT-mpnet-base-v2 frozen cosine,0.543306
+A099,2,SBERT-mpnet-base-v2 frozen cosine,0.552618
+A100,2,SBERT-mpnet-base-v2 frozen cosine,0.330681
+A103,2,SBERT-mpnet-base-v2 frozen cosine,0.569414
+A108,2,SBERT-mpnet-base-v2 frozen cosine,0.139863
+A115,2,SBERT-mpnet-base-v2 frozen cosine,0.279942
+A118,2,SBERT-mpnet-base-v2 frozen cosine,0.196179
+A122,2,SBERT-mpnet-base-v2 frozen cosine,0.245183
+A123,2,SBERT-mpnet-base-v2 frozen cosine,0.68956
+A130,2,SBERT-mpnet-base-v2 frozen cosine,0.483943
+A138,2,SBERT-mpnet-base-v2 frozen cosine,0.397116
+A155,2,SBERT-mpnet-base-v2 frozen cosine,0.405898
+A158,2,SBERT-mpnet-base-v2 frozen cosine,0.165193
+A167,2,SBERT-mpnet-base-v2 frozen cosine,0.553888
+A172,2,SBERT-mpnet-base-v2 frozen cosine,0.383412
+A173,2,SBERT-mpnet-base-v2 frozen cosine,0.159455
+A186,2,SBERT-mpnet-base-v2 frozen cosine,0.258283
+A193,2,SBERT-mpnet-base-v2 frozen cosine,0.416478
+A196,2,SBERT-mpnet-base-v2 frozen cosine,0.503173
+A203,2,SBERT-mpnet-base-v2 frozen cosine,0.382852
+A206,2,SBERT-mpnet-base-v2 frozen cosine,0.530203
+A212,2,SBERT-mpnet-base-v2 frozen cosine,0.514985
+A214,2,SBERT-mpnet-base-v2 frozen cosine,0.4361
+A218,2,SBERT-mpnet-base-v2 frozen cosine,0.381779
+A228,2,SBERT-mpnet-base-v2 frozen cosine,0.176007
+A232,2,SBERT-mpnet-base-v2 frozen cosine,0.407787
+A233,2,SBERT-mpnet-base-v2 frozen cosine,0.727315
+A236,2,SBERT-mpnet-base-v2 frozen cosine,0.370671
+A004,2,SBERT-mpnet-base-v2 fine-tuned head,0.024428
+A012,2,SBERT-mpnet-base-v2 fine-tuned head,0.094347
+A013,2,SBERT-mpnet-base-v2 fine-tuned head,0.068404
+A014,2,SBERT-mpnet-base-v2 fine-tuned head,0.056569
+A018,2,SBERT-mpnet-base-v2 fine-tuned head,0.165906
+A025,2,SBERT-mpnet-base-v2 fine-tuned head,0.048552
+A029,2,SBERT-mpnet-base-v2 fine-tuned head,0.988359
+A035,2,SBERT-mpnet-base-v2 fine-tuned head,0.153698
+A048,2,SBERT-mpnet-base-v2 fine-tuned head,0.028626
+A055,2,SBERT-mpnet-base-v2 fine-tuned head,0.063222
+A064,2,SBERT-mpnet-base-v2 fine-tuned head,0.026655
+A066,2,SBERT-mpnet-base-v2 fine-tuned head,0.288696
+A072,2,SBERT-mpnet-base-v2 fine-tuned head,0.750986
+A084,2,SBERT-mpnet-base-v2 fine-tuned head,0.883011
+A086,2,SBERT-mpnet-base-v2 fine-tuned head,0.043268
+A090,2,SBERT-mpnet-base-v2 fine-tuned head,0.033389
+A094,2,SBERT-mpnet-base-v2 fine-tuned head,0.192871
+A099,2,SBERT-mpnet-base-v2 fine-tuned head,0.896818
+A100,2,SBERT-mpnet-base-v2 fine-tuned head,0.621316
+A103,2,SBERT-mpnet-base-v2 fine-tuned head,0.974296
+A108,2,SBERT-mpnet-base-v2 fine-tuned head,0.069315
+A115,2,SBERT-mpnet-base-v2 fine-tuned head,0.356493
+A118,2,SBERT-mpnet-base-v2 fine-tuned head,0.109968
+A122,2,SBERT-mpnet-base-v2 fine-tuned head,0.049234
+A123,2,SBERT-mpnet-base-v2 fine-tuned head,0.990186
+A130,2,SBERT-mpnet-base-v2 fine-tuned head,0.026995
+A138,2,SBERT-mpnet-base-v2 fine-tuned head,0.936485
+A155,2,SBERT-mpnet-base-v2 fine-tuned head,0.147451
+A158,2,SBERT-mpnet-base-v2 fine-tuned head,0.027052
+A167,2,SBERT-mpnet-base-v2 fine-tuned head,0.857219
+A172,2,SBERT-mpnet-base-v2 fine-tuned head,0.056152
+A173,2,SBERT-mpnet-base-v2 fine-tuned head,0.054334
+A186,2,SBERT-mpnet-base-v2 fine-tuned head,0.030206
+A193,2,SBERT-mpnet-base-v2 fine-tuned head,0.020168
+A196,2,SBERT-mpnet-base-v2 fine-tuned head,0.078954
+A203,2,SBERT-mpnet-base-v2 fine-tuned head,0.331016
+A206,2,SBERT-mpnet-base-v2 fine-tuned head,0.987954
+A212,2,SBERT-mpnet-base-v2 fine-tuned head,0.98786
+A214,2,SBERT-mpnet-base-v2 fine-tuned head,0.231845
+A218,2,SBERT-mpnet-base-v2 fine-tuned head,0.618525
+A228,2,SBERT-mpnet-base-v2 fine-tuned head,0.075521
+A232,2,SBERT-mpnet-base-v2 fine-tuned head,0.93146
+A233,2,SBERT-mpnet-base-v2 fine-tuned head,0.989717
+A236,2,SBERT-mpnet-base-v2 fine-tuned head,0.029172
+A004,2,SBERT-mpnet-base-v2 fine-tuned cosine,-0.117781
+A012,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.093281
+A013,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.072998
+A014,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.042128
+A018,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.203447
+A025,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.03444
+A029,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.916798
+A035,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.192236
+A048,2,SBERT-mpnet-base-v2 fine-tuned cosine,-0.055846
+A055,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.067227
+A064,2,SBERT-mpnet-base-v2 fine-tuned cosine,-0.06299
+A066,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.296045
+A072,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.555589
+A084,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.66994
+A086,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.008414
+A090,2,SBERT-mpnet-base-v2 fine-tuned cosine,-0.025377
+A094,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.23784
+A099,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.685392
+A100,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.469178
+A103,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.848796
+A108,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.049691
+A115,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.334035
+A118,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.118473
+A122,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.028284
+A123,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.933513
+A130,2,SBERT-mpnet-base-v2 fine-tuned cosine,-0.038443
+A138,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.751186
+A155,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.190694
+A158,2,SBERT-mpnet-base-v2 fine-tuned cosine,-0.045419
+A167,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.645635
+A172,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.047561
+A173,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.03136
+A186,2,SBERT-mpnet-base-v2 fine-tuned cosine,-0.052794
+A193,2,SBERT-mpnet-base-v2 fine-tuned cosine,-0.096399
+A196,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.094785
+A203,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.328416
+A206,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.914499
+A212,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.917936
+A214,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.253981
+A218,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.502844
+A228,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.077134
+A232,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.746154
+A233,2,SBERT-mpnet-base-v2 fine-tuned cosine,0.930214
+A236,2,SBERT-mpnet-base-v2 fine-tuned cosine,-0.056786
+A004,2,JobBERT-v2 frozen head,0.101411
+A012,2,JobBERT-v2 frozen head,0.059471
+A013,2,JobBERT-v2 frozen head,0.128566
+A014,2,JobBERT-v2 frozen head,0.195437
+A018,2,JobBERT-v2 frozen head,0.383577
+A025,2,JobBERT-v2 frozen head,0.353153
+A029,2,JobBERT-v2 frozen head,0.891823
+A035,2,JobBERT-v2 frozen head,0.275604
+A048,2,JobBERT-v2 frozen head,0.07952
+A055,2,JobBERT-v2 frozen head,0.294569
+A064,2,JobBERT-v2 frozen head,0.07645
+A066,2,JobBERT-v2 frozen head,0.728159
+A072,2,JobBERT-v2 frozen head,0.798106
+A084,2,JobBERT-v2 frozen head,0.78445
+A086,2,JobBERT-v2 frozen head,0.216126
+A090,2,JobBERT-v2 frozen head,0.118351
+A094,2,JobBERT-v2 frozen head,0.543267
+A099,2,JobBERT-v2 frozen head,0.71002
+A100,2,JobBERT-v2 frozen head,0.680043
+A103,2,JobBERT-v2 frozen head,0.92957
+A108,2,JobBERT-v2 frozen head,0.22089
+A115,2,JobBERT-v2 frozen head,0.466155
+A118,2,JobBERT-v2 frozen head,0.234146
+A122,2,JobBERT-v2 frozen head,0.305793
+A123,2,JobBERT-v2 frozen head,0.833767
+A130,2,JobBERT-v2 frozen head,0.363008
+A138,2,JobBERT-v2 frozen head,0.587477
+A155,2,JobBERT-v2 frozen head,0.32648
+A158,2,JobBERT-v2 frozen head,0.13782
+A167,2,JobBERT-v2 frozen head,0.865932
+A172,2,JobBERT-v2 frozen head,0.10301
+A173,2,JobBERT-v2 frozen head,0.083885
+A186,2,JobBERT-v2 frozen head,0.122622
+A193,2,JobBERT-v2 frozen head,0.165066
+A196,2,JobBERT-v2 frozen head,0.402597
+A203,2,JobBERT-v2 frozen head,0.696151
+A206,2,JobBERT-v2 frozen head,0.72413
+A212,2,JobBERT-v2 frozen head,0.454559
+A214,2,JobBERT-v2 frozen head,0.504979
+A218,2,JobBERT-v2 frozen head,0.263411
+A228,2,JobBERT-v2 frozen head,0.124152
+A232,2,JobBERT-v2 frozen head,0.273103
+A233,2,JobBERT-v2 frozen head,0.881169
+A236,2,JobBERT-v2 frozen head,0.130397
+A004,2,JobBERT-v2 frozen cosine,0.087209
+A012,2,JobBERT-v2 frozen cosine,-0.004948
+A013,2,JobBERT-v2 frozen cosine,0.093932
+A014,2,JobBERT-v2 frozen cosine,0.236244
+A018,2,JobBERT-v2 frozen cosine,0.361964
+A025,2,JobBERT-v2 frozen cosine,0.295869
+A029,2,JobBERT-v2 frozen cosine,0.66557
+A035,2,JobBERT-v2 frozen cosine,0.305193
+A048,2,JobBERT-v2 frozen cosine,0.064964
+A055,2,JobBERT-v2 frozen cosine,0.295273
+A064,2,JobBERT-v2 frozen cosine,0.035633
+A066,2,JobBERT-v2 frozen cosine,0.554357
+A072,2,JobBERT-v2 frozen cosine,0.576552
+A084,2,JobBERT-v2 frozen cosine,0.557482
+A086,2,JobBERT-v2 frozen cosine,0.263037
+A090,2,JobBERT-v2 frozen cosine,0.084512
+A094,2,JobBERT-v2 frozen cosine,0.44092
+A099,2,JobBERT-v2 frozen cosine,0.547121
+A100,2,JobBERT-v2 frozen cosine,0.472888
+A103,2,JobBERT-v2 frozen cosine,0.72476
+A108,2,JobBERT-v2 frozen cosine,0.199263
+A115,2,JobBERT-v2 frozen cosine,0.368732
+A118,2,JobBERT-v2 frozen cosine,0.249675
+A122,2,JobBERT-v2 frozen cosine,0.283217
+A123,2,JobBERT-v2 frozen cosine,0.61213
+A130,2,JobBERT-v2 frozen cosine,0.334681
+A138,2,JobBERT-v2 frozen cosine,0.425183
+A155,2,JobBERT-v2 frozen cosine,0.325864
+A158,2,JobBERT-v2 frozen cosine,0.178644
+A167,2,JobBERT-v2 frozen cosine,0.643136
+A172,2,JobBERT-v2 frozen cosine,0.08854
+A173,2,JobBERT-v2 frozen cosine,0.099473
+A186,2,JobBERT-v2 frozen cosine,0.131216
+A193,2,JobBERT-v2 frozen cosine,0.259193
+A196,2,JobBERT-v2 frozen cosine,0.344963
+A203,2,JobBERT-v2 frozen cosine,0.520149
+A206,2,JobBERT-v2 frozen cosine,0.510544
+A212,2,JobBERT-v2 frozen cosine,0.373399
+A214,2,JobBERT-v2 frozen cosine,0.390108
+A218,2,JobBERT-v2 frozen cosine,0.274813
+A228,2,JobBERT-v2 frozen cosine,0.099727
+A232,2,JobBERT-v2 frozen cosine,0.248116
+A233,2,JobBERT-v2 frozen cosine,0.667912
+A236,2,JobBERT-v2 frozen cosine,0.17638
+A004,2,JobBERT-v2 fine-tuned head,0.036045
+A012,2,JobBERT-v2 fine-tuned head,0.235328
+A013,2,JobBERT-v2 fine-tuned head,0.150132
+A014,2,JobBERT-v2 fine-tuned head,0.068706
+A018,2,JobBERT-v2 fine-tuned head,0.091393
+A025,2,JobBERT-v2 fine-tuned head,0.085012
+A029,2,JobBERT-v2 fine-tuned head,0.957346
+A035,2,JobBERT-v2 fine-tuned head,0.072943
+A048,2,JobBERT-v2 fine-tuned head,0.045122
+A055,2,JobBERT-v2 fine-tuned head,0.057443
+A064,2,JobBERT-v2 fine-tuned head,0.035371
+A066,2,JobBERT-v2 fine-tuned head,0.275889
+A072,2,JobBERT-v2 fine-tuned head,0.839299
+A084,2,JobBERT-v2 fine-tuned head,0.941826
+A086,2,JobBERT-v2 fine-tuned head,0.06041
+A090,2,JobBERT-v2 fine-tuned head,0.028156
+A094,2,JobBERT-v2 fine-tuned head,0.12868
+A099,2,JobBERT-v2 fine-tuned head,0.809566
+A100,2,JobBERT-v2 fine-tuned head,0.716813
+A103,2,JobBERT-v2 fine-tuned head,0.989692
+A108,2,JobBERT-v2 fine-tuned head,0.050698
+A115,2,JobBERT-v2 fine-tuned head,0.463402
+A118,2,JobBERT-v2 fine-tuned head,0.127426
+A122,2,JobBERT-v2 fine-tuned head,0.145159
+A123,2,JobBERT-v2 fine-tuned head,0.987705
+A130,2,JobBERT-v2 fine-tuned head,0.078973
+A138,2,JobBERT-v2 fine-tuned head,0.811731
+A155,2,JobBERT-v2 fine-tuned head,0.048557
+A158,2,JobBERT-v2 fine-tuned head,0.032177
+A167,2,JobBERT-v2 fine-tuned head,0.971883
+A172,2,JobBERT-v2 fine-tuned head,0.030147
+A173,2,JobBERT-v2 fine-tuned head,0.016413
+A186,2,JobBERT-v2 fine-tuned head,0.021724
+A193,2,JobBERT-v2 fine-tuned head,0.037919
+A196,2,JobBERT-v2 fine-tuned head,0.050091
+A203,2,JobBERT-v2 fine-tuned head,0.63512
+A206,2,JobBERT-v2 fine-tuned head,0.989346
+A212,2,JobBERT-v2 fine-tuned head,0.986914
+A214,2,JobBERT-v2 fine-tuned head,0.290698
+A218,2,JobBERT-v2 fine-tuned head,0.111955
+A228,2,JobBERT-v2 fine-tuned head,0.095687
+A232,2,JobBERT-v2 fine-tuned head,0.888989
+A233,2,JobBERT-v2 fine-tuned head,0.983639
+A236,2,JobBERT-v2 fine-tuned head,0.030121
+A004,2,JobBERT-v2 fine-tuned cosine,-0.040014
+A012,2,JobBERT-v2 fine-tuned cosine,0.273196
+A013,2,JobBERT-v2 fine-tuned cosine,0.193667
+A014,2,JobBERT-v2 fine-tuned cosine,0.090173
+A018,2,JobBERT-v2 fine-tuned cosine,0.125854
+A025,2,JobBERT-v2 fine-tuned cosine,0.123067
+A029,2,JobBERT-v2 fine-tuned cosine,0.796125
+A035,2,JobBERT-v2 fine-tuned cosine,0.095316
+A048,2,JobBERT-v2 fine-tuned cosine,0.006807
+A055,2,JobBERT-v2 fine-tuned cosine,0.04684
+A064,2,JobBERT-v2 fine-tuned cosine,-0.012582
+A066,2,JobBERT-v2 fine-tuned cosine,0.287153
+A072,2,JobBERT-v2 fine-tuned cosine,0.639848
+A084,2,JobBERT-v2 fine-tuned cosine,0.762211
+A086,2,JobBERT-v2 fine-tuned cosine,0.069679
+A090,2,JobBERT-v2 fine-tuned cosine,-0.05728
+A094,2,JobBERT-v2 fine-tuned cosine,0.180303
+A099,2,JobBERT-v2 fine-tuned cosine,0.618027
+A100,2,JobBERT-v2 fine-tuned cosine,0.556779
+A103,2,JobBERT-v2 fine-tuned cosine,0.934553
+A108,2,JobBERT-v2 fine-tuned cosine,0.015628
+A115,2,JobBERT-v2 fine-tuned cosine,0.397866
+A118,2,JobBERT-v2 fine-tuned cosine,0.153645
+A122,2,JobBERT-v2 fine-tuned cosine,0.204054
+A123,2,JobBERT-v2 fine-tuned cosine,0.920931
+A130,2,JobBERT-v2 fine-tuned cosine,0.10299
+A138,2,JobBERT-v2 fine-tuned cosine,0.608785
+A155,2,JobBERT-v2 fine-tuned cosine,0.027655
+A158,2,JobBERT-v2 fine-tuned cosine,-0.004199
+A167,2,JobBERT-v2 fine-tuned cosine,0.842997
+A172,2,JobBERT-v2 fine-tuned cosine,-0.034273
+A173,2,JobBERT-v2 fine-tuned cosine,-0.123215
+A186,2,JobBERT-v2 fine-tuned cosine,-0.088478
+A193,2,JobBERT-v2 fine-tuned cosine,0.00832
+A196,2,JobBERT-v2 fine-tuned cosine,0.032766
+A203,2,JobBERT-v2 fine-tuned cosine,0.511843
+A206,2,JobBERT-v2 fine-tuned cosine,0.933048
+A212,2,JobBERT-v2 fine-tuned cosine,0.915683
+A214,2,JobBERT-v2 fine-tuned cosine,0.318845
+A218,2,JobBERT-v2 fine-tuned cosine,0.171036
+A228,2,JobBERT-v2 fine-tuned cosine,0.116879
+A232,2,JobBERT-v2 fine-tuned cosine,0.684228
+A233,2,JobBERT-v2 fine-tuned cosine,0.895104
+A236,2,JobBERT-v2 fine-tuned cosine,-0.026758
+A001,3,TF-IDF head,0.315249
+A011,3,TF-IDF head,0.355875
+A015,3,TF-IDF head,0.251407
+A021,3,TF-IDF head,0.520883
+A030,3,TF-IDF head,0.377255
+A040,3,TF-IDF head,0.519636
+A044,3,TF-IDF head,0.400919
+A049,3,TF-IDF head,0.862507
+A057,3,TF-IDF head,0.345577
+A060,3,TF-IDF head,0.553249
+A069,3,TF-IDF head,0.269239
+A070,3,TF-IDF head,0.34651
+A088,3,TF-IDF head,0.344539
+A095,3,TF-IDF head,0.468307
+A106,3,TF-IDF head,0.376596
+A107,3,TF-IDF head,0.548361
+A110,3,TF-IDF head,0.449593
+A117,3,TF-IDF head,0.37049
+A119,3,TF-IDF head,0.411402
+A124,3,TF-IDF head,0.304293
+A128,3,TF-IDF head,0.306743
+A135,3,TF-IDF head,0.352685
+A136,3,TF-IDF head,0.816558
+A144,3,TF-IDF head,0.212983
+A148,3,TF-IDF head,0.515998
+A151,3,TF-IDF head,0.402141
+A157,3,TF-IDF head,0.475215
+A164,3,TF-IDF head,0.768146
+A165,3,TF-IDF head,0.287927
+A189,3,TF-IDF head,0.239016
+A191,3,TF-IDF head,0.372656
+A192,3,TF-IDF head,0.275332
+A197,3,TF-IDF head,0.301328
+A198,3,TF-IDF head,0.579746
+A199,3,TF-IDF head,0.386486
+A201,3,TF-IDF head,0.342782
+A205,3,TF-IDF head,0.448165
+A209,3,TF-IDF head,0.361504
+A216,3,TF-IDF head,0.287561
+A217,3,TF-IDF head,0.359653
+A219,3,TF-IDF head,0.290254
+A224,3,TF-IDF head,0.432205
+A237,3,TF-IDF head,0.409936
+A238,3,TF-IDF head,0.614828
+A001,3,TF-IDF cosine,0.022476
+A011,3,TF-IDF cosine,0.079453
+A015,3,TF-IDF cosine,0.004316
+A021,3,TF-IDF cosine,0.105929
+A030,3,TF-IDF cosine,0.056814
+A040,3,TF-IDF cosine,0.027588
+A044,3,TF-IDF cosine,0.056213
+A049,3,TF-IDF cosine,0.370196
+A057,3,TF-IDF cosine,0.004917
+A060,3,TF-IDF cosine,0.162203
+A069,3,TF-IDF cosine,0.027004
+A070,3,TF-IDF cosine,0.011856
+A088,3,TF-IDF cosine,0.023333
+A095,3,TF-IDF cosine,0.050877
+A106,3,TF-IDF cosine,0.032049
+A107,3,TF-IDF cosine,0.057675
+A110,3,TF-IDF cosine,0.05811
+A117,3,TF-IDF cosine,0.082326
+A119,3,TF-IDF cosine,0.033011
+A124,3,TF-IDF cosine,0.061653
+A128,3,TF-IDF cosine,0.063398
+A135,3,TF-IDF cosine,0.007181
+A136,3,TF-IDF cosine,0.299643
+A144,3,TF-IDF cosine,0.003428
+A148,3,TF-IDF cosine,0.061614
+A151,3,TF-IDF cosine,0.04896
+A157,3,TF-IDF cosine,0.040546
+A164,3,TF-IDF cosine,0.303045
+A165,3,TF-IDF cosine,0.030762
+A189,3,TF-IDF cosine,0.010669
+A191,3,TF-IDF cosine,0.013036
+A192,3,TF-IDF cosine,0.011091
+A197,3,TF-IDF cosine,0.01515
+A198,3,TF-IDF cosine,0.048404
+A199,3,TF-IDF cosine,0.022906
+A201,3,TF-IDF cosine,0.023303
+A205,3,TF-IDF cosine,0.100456
+A209,3,TF-IDF cosine,0.051338
+A216,3,TF-IDF cosine,0.040905
+A217,3,TF-IDF cosine,0.002131
+A219,3,TF-IDF cosine,0.02719
+A224,3,TF-IDF cosine,0.034079
+A237,3,TF-IDF cosine,0.013518
+A238,3,TF-IDF cosine,0.006645
+A001,3,SBERT-MiniLM-L6-v2 frozen head,0.286632
+A011,3,SBERT-MiniLM-L6-v2 frozen head,0.578967
+A015,3,SBERT-MiniLM-L6-v2 frozen head,0.238307
+A021,3,SBERT-MiniLM-L6-v2 frozen head,0.401649
+A030,3,SBERT-MiniLM-L6-v2 frozen head,0.544451
+A040,3,SBERT-MiniLM-L6-v2 frozen head,0.400853
+A044,3,SBERT-MiniLM-L6-v2 frozen head,0.664816
+A049,3,SBERT-MiniLM-L6-v2 frozen head,0.66282
+A057,3,SBERT-MiniLM-L6-v2 frozen head,0.144035
+A060,3,SBERT-MiniLM-L6-v2 frozen head,0.545589
+A069,3,SBERT-MiniLM-L6-v2 frozen head,0.484433
+A070,3,SBERT-MiniLM-L6-v2 frozen head,0.301406
+A088,3,SBERT-MiniLM-L6-v2 frozen head,0.282095
+A095,3,SBERT-MiniLM-L6-v2 frozen head,0.583526
+A106,3,SBERT-MiniLM-L6-v2 frozen head,0.553095
+A107,3,SBERT-MiniLM-L6-v2 frozen head,0.480231
+A110,3,SBERT-MiniLM-L6-v2 frozen head,0.42552
+A117,3,SBERT-MiniLM-L6-v2 frozen head,0.743312
+A119,3,SBERT-MiniLM-L6-v2 frozen head,0.692663
+A124,3,SBERT-MiniLM-L6-v2 frozen head,0.357937
+A128,3,SBERT-MiniLM-L6-v2 frozen head,0.438772
+A135,3,SBERT-MiniLM-L6-v2 frozen head,0.358466
+A136,3,SBERT-MiniLM-L6-v2 frozen head,0.835851
+A144,3,SBERT-MiniLM-L6-v2 frozen head,0.330613
+A148,3,SBERT-MiniLM-L6-v2 frozen head,0.687677
+A151,3,SBERT-MiniLM-L6-v2 frozen head,0.665414
+A157,3,SBERT-MiniLM-L6-v2 frozen head,0.439789
+A164,3,SBERT-MiniLM-L6-v2 frozen head,0.6378
+A165,3,SBERT-MiniLM-L6-v2 frozen head,0.275617
+A189,3,SBERT-MiniLM-L6-v2 frozen head,0.296823
+A191,3,SBERT-MiniLM-L6-v2 frozen head,0.46893
+A192,3,SBERT-MiniLM-L6-v2 frozen head,0.139159
+A197,3,SBERT-MiniLM-L6-v2 frozen head,0.190988
+A198,3,SBERT-MiniLM-L6-v2 frozen head,0.405118
+A199,3,SBERT-MiniLM-L6-v2 frozen head,0.531791
+A201,3,SBERT-MiniLM-L6-v2 frozen head,0.234084
+A205,3,SBERT-MiniLM-L6-v2 frozen head,0.364478
+A209,3,SBERT-MiniLM-L6-v2 frozen head,0.255161
+A216,3,SBERT-MiniLM-L6-v2 frozen head,0.463957
+A217,3,SBERT-MiniLM-L6-v2 frozen head,0.233365
+A219,3,SBERT-MiniLM-L6-v2 frozen head,0.376576
+A224,3,SBERT-MiniLM-L6-v2 frozen head,0.519919
+A237,3,SBERT-MiniLM-L6-v2 frozen head,0.276067
+A238,3,SBERT-MiniLM-L6-v2 frozen head,0.389347
+A001,3,SBERT-MiniLM-L6-v2 frozen cosine,0.297948
+A011,3,SBERT-MiniLM-L6-v2 frozen cosine,0.46487
+A015,3,SBERT-MiniLM-L6-v2 frozen cosine,0.22176
+A021,3,SBERT-MiniLM-L6-v2 frozen cosine,0.377296
+A030,3,SBERT-MiniLM-L6-v2 frozen cosine,0.422215
+A040,3,SBERT-MiniLM-L6-v2 frozen cosine,0.274797
+A044,3,SBERT-MiniLM-L6-v2 frozen cosine,0.488153
+A049,3,SBERT-MiniLM-L6-v2 frozen cosine,0.494162
+A057,3,SBERT-MiniLM-L6-v2 frozen cosine,0.092688
+A060,3,SBERT-MiniLM-L6-v2 frozen cosine,0.477451
+A069,3,SBERT-MiniLM-L6-v2 frozen cosine,0.406953
+A070,3,SBERT-MiniLM-L6-v2 frozen cosine,0.220194
+A088,3,SBERT-MiniLM-L6-v2 frozen cosine,0.299356
+A095,3,SBERT-MiniLM-L6-v2 frozen cosine,0.450747
+A106,3,SBERT-MiniLM-L6-v2 frozen cosine,0.450128
+A107,3,SBERT-MiniLM-L6-v2 frozen cosine,0.342086
+A110,3,SBERT-MiniLM-L6-v2 frozen cosine,0.345566
+A117,3,SBERT-MiniLM-L6-v2 frozen cosine,0.56823
+A119,3,SBERT-MiniLM-L6-v2 frozen cosine,0.559628
+A124,3,SBERT-MiniLM-L6-v2 frozen cosine,0.223715
+A128,3,SBERT-MiniLM-L6-v2 frozen cosine,0.398437
+A135,3,SBERT-MiniLM-L6-v2 frozen cosine,0.284264
+A136,3,SBERT-MiniLM-L6-v2 frozen cosine,0.669338
+A144,3,SBERT-MiniLM-L6-v2 frozen cosine,0.208979
+A148,3,SBERT-MiniLM-L6-v2 frozen cosine,0.48671
+A151,3,SBERT-MiniLM-L6-v2 frozen cosine,0.535326
+A157,3,SBERT-MiniLM-L6-v2 frozen cosine,0.377361
+A164,3,SBERT-MiniLM-L6-v2 frozen cosine,0.524402
+A165,3,SBERT-MiniLM-L6-v2 frozen cosine,0.164652
+A189,3,SBERT-MiniLM-L6-v2 frozen cosine,0.272251
+A191,3,SBERT-MiniLM-L6-v2 frozen cosine,0.36093
+A192,3,SBERT-MiniLM-L6-v2 frozen cosine,0.099648
+A197,3,SBERT-MiniLM-L6-v2 frozen cosine,0.19863
+A198,3,SBERT-MiniLM-L6-v2 frozen cosine,0.305887
+A199,3,SBERT-MiniLM-L6-v2 frozen cosine,0.400585
+A201,3,SBERT-MiniLM-L6-v2 frozen cosine,0.196041
+A205,3,SBERT-MiniLM-L6-v2 frozen cosine,0.389765
+A209,3,SBERT-MiniLM-L6-v2 frozen cosine,0.211966
+A216,3,SBERT-MiniLM-L6-v2 frozen cosine,0.294496
+A217,3,SBERT-MiniLM-L6-v2 frozen cosine,0.25293
+A219,3,SBERT-MiniLM-L6-v2 frozen cosine,0.343906
+A224,3,SBERT-MiniLM-L6-v2 frozen cosine,0.426963
+A237,3,SBERT-MiniLM-L6-v2 frozen cosine,0.275672
+A238,3,SBERT-MiniLM-L6-v2 frozen cosine,0.276562
+A001,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.08996
+A011,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.585403
+A015,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.043018
+A021,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.074293
+A030,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.726076
+A040,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.370553
+A044,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.370916
+A049,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.990078
+A057,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.140181
+A060,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.123742
+A069,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.097312
+A070,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.115978
+A088,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.056881
+A095,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.940216
+A106,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.221528
+A107,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.044238
+A110,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.081788
+A117,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.893778
+A119,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.55509
+A124,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.367736
+A128,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.046334
+A135,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.133509
+A136,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.976048
+A144,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.069346
+A148,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.822977
+A151,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.933826
+A157,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.297316
+A164,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.957777
+A165,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.063435
+A189,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.308463
+A191,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.094303
+A192,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.013999
+A197,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.049913
+A198,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.775266
+A199,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.093379
+A201,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.011828
+A205,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.447307
+A209,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.266299
+A216,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.387713
+A217,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.05312
+A219,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.038233
+A224,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.250828
+A237,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.071176
+A238,3,SBERT-MiniLM-L6-v2 fine-tuned head,0.213137
+A001,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.089031
+A011,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.391832
+A015,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.004155
+A021,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.05719
+A030,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.485132
+A040,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.312584
+A044,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.342983
+A049,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.867605
+A057,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.158512
+A060,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.179528
+A069,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.129291
+A070,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.120539
+A088,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.040519
+A095,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.68321
+A106,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.247869
+A107,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.025528
+A110,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.094
+A117,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.608256
+A119,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.431166
+A124,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.281873
+A128,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.00241
+A135,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.135708
+A136,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.802164
+A144,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.029848
+A148,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.545609
+A151,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.658955
+A157,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.283521
+A164,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.72795
+A165,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.050708
+A189,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.258904
+A191,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.10545
+A192,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.147821
+A197,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.017092
+A198,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.507955
+A199,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.088156
+A201,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.178816
+A205,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.359835
+A209,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.231469
+A216,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.338894
+A217,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.040546
+A219,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.000513
+A224,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.244582
+A237,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.073222
+A238,3,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.228548
+A001,3,SBERT-mpnet-base-v2 frozen head,0.274995
+A011,3,SBERT-mpnet-base-v2 frozen head,0.660142
+A015,3,SBERT-mpnet-base-v2 frozen head,0.211356
+A021,3,SBERT-mpnet-base-v2 frozen head,0.402346
+A030,3,SBERT-mpnet-base-v2 frozen head,0.268817
+A040,3,SBERT-mpnet-base-v2 frozen head,0.400561
+A044,3,SBERT-mpnet-base-v2 frozen head,0.555906
+A049,3,SBERT-mpnet-base-v2 frozen head,0.788767
+A057,3,SBERT-mpnet-base-v2 frozen head,0.223396
+A060,3,SBERT-mpnet-base-v2 frozen head,0.472876
+A069,3,SBERT-mpnet-base-v2 frozen head,0.468439
+A070,3,SBERT-mpnet-base-v2 frozen head,0.178397
+A088,3,SBERT-mpnet-base-v2 frozen head,0.19393
+A095,3,SBERT-mpnet-base-v2 frozen head,0.584088
+A106,3,SBERT-mpnet-base-v2 frozen head,0.626456
+A107,3,SBERT-mpnet-base-v2 frozen head,0.655347
+A110,3,SBERT-mpnet-base-v2 frozen head,0.429837
+A117,3,SBERT-mpnet-base-v2 frozen head,0.586237
+A119,3,SBERT-mpnet-base-v2 frozen head,0.537963
+A124,3,SBERT-mpnet-base-v2 frozen head,0.256783
+A128,3,SBERT-mpnet-base-v2 frozen head,0.319039
+A135,3,SBERT-mpnet-base-v2 frozen head,0.44061
+A136,3,SBERT-mpnet-base-v2 frozen head,0.80607
+A144,3,SBERT-mpnet-base-v2 frozen head,0.202311
+A148,3,SBERT-mpnet-base-v2 frozen head,0.714158
+A151,3,SBERT-mpnet-base-v2 frozen head,0.560519
+A157,3,SBERT-mpnet-base-v2 frozen head,0.321966
+A164,3,SBERT-mpnet-base-v2 frozen head,0.722749
+A165,3,SBERT-mpnet-base-v2 frozen head,0.353582
+A189,3,SBERT-mpnet-base-v2 frozen head,0.355115
+A191,3,SBERT-mpnet-base-v2 frozen head,0.350367
+A192,3,SBERT-mpnet-base-v2 frozen head,0.172363
+A197,3,SBERT-mpnet-base-v2 frozen head,0.215572
+A198,3,SBERT-mpnet-base-v2 frozen head,0.455362
+A199,3,SBERT-mpnet-base-v2 frozen head,0.370765
+A201,3,SBERT-mpnet-base-v2 frozen head,0.208576
+A205,3,SBERT-mpnet-base-v2 frozen head,0.391129
+A209,3,SBERT-mpnet-base-v2 frozen head,0.336574
+A216,3,SBERT-mpnet-base-v2 frozen head,0.307982
+A217,3,SBERT-mpnet-base-v2 frozen head,0.511924
+A219,3,SBERT-mpnet-base-v2 frozen head,0.312562
+A224,3,SBERT-mpnet-base-v2 frozen head,0.479671
+A237,3,SBERT-mpnet-base-v2 frozen head,0.379548
+A238,3,SBERT-mpnet-base-v2 frozen head,0.349774
+A001,3,SBERT-mpnet-base-v2 frozen cosine,0.290732
+A011,3,SBERT-mpnet-base-v2 frozen cosine,0.537957
+A015,3,SBERT-mpnet-base-v2 frozen cosine,0.2339
+A021,3,SBERT-mpnet-base-v2 frozen cosine,0.390179
+A030,3,SBERT-mpnet-base-v2 frozen cosine,0.258158
+A040,3,SBERT-mpnet-base-v2 frozen cosine,0.258296
+A044,3,SBERT-mpnet-base-v2 frozen cosine,0.48771
+A049,3,SBERT-mpnet-base-v2 frozen cosine,0.662161
+A057,3,SBERT-mpnet-base-v2 frozen cosine,0.196113
+A060,3,SBERT-mpnet-base-v2 frozen cosine,0.429155
+A069,3,SBERT-mpnet-base-v2 frozen cosine,0.417181
+A070,3,SBERT-mpnet-base-v2 frozen cosine,0.110698
+A088,3,SBERT-mpnet-base-v2 frozen cosine,0.163091
+A095,3,SBERT-mpnet-base-v2 frozen cosine,0.507761
+A106,3,SBERT-mpnet-base-v2 frozen cosine,0.53762
+A107,3,SBERT-mpnet-base-v2 frozen cosine,0.492742
+A110,3,SBERT-mpnet-base-v2 frozen cosine,0.3832
+A117,3,SBERT-mpnet-base-v2 frozen cosine,0.492474
+A119,3,SBERT-mpnet-base-v2 frozen cosine,0.526001
+A124,3,SBERT-mpnet-base-v2 frozen cosine,0.175182
+A128,3,SBERT-mpnet-base-v2 frozen cosine,0.381726
+A135,3,SBERT-mpnet-base-v2 frozen cosine,0.368827
+A136,3,SBERT-mpnet-base-v2 frozen cosine,0.667369
+A144,3,SBERT-mpnet-base-v2 frozen cosine,0.186924
+A148,3,SBERT-mpnet-base-v2 frozen cosine,0.578865
+A151,3,SBERT-mpnet-base-v2 frozen cosine,0.448717
+A157,3,SBERT-mpnet-base-v2 frozen cosine,0.312402
+A164,3,SBERT-mpnet-base-v2 frozen cosine,0.577936
+A165,3,SBERT-mpnet-base-v2 frozen cosine,0.289947
+A189,3,SBERT-mpnet-base-v2 frozen cosine,0.323232
+A191,3,SBERT-mpnet-base-v2 frozen cosine,0.336481
+A192,3,SBERT-mpnet-base-v2 frozen cosine,0.186081
+A197,3,SBERT-mpnet-base-v2 frozen cosine,0.225422
+A198,3,SBERT-mpnet-base-v2 frozen cosine,0.347088
+A199,3,SBERT-mpnet-base-v2 frozen cosine,0.430046
+A201,3,SBERT-mpnet-base-v2 frozen cosine,0.251542
+A205,3,SBERT-mpnet-base-v2 frozen cosine,0.361198
+A209,3,SBERT-mpnet-base-v2 frozen cosine,0.276741
+A216,3,SBERT-mpnet-base-v2 frozen cosine,0.191822
+A217,3,SBERT-mpnet-base-v2 frozen cosine,0.445446
+A219,3,SBERT-mpnet-base-v2 frozen cosine,0.298496
+A224,3,SBERT-mpnet-base-v2 frozen cosine,0.446043
+A237,3,SBERT-mpnet-base-v2 frozen cosine,0.380271
+A238,3,SBERT-mpnet-base-v2 frozen cosine,0.307866
+A001,3,SBERT-mpnet-base-v2 fine-tuned head,0.149157
+A011,3,SBERT-mpnet-base-v2 fine-tuned head,0.906462
+A015,3,SBERT-mpnet-base-v2 fine-tuned head,0.029952
+A021,3,SBERT-mpnet-base-v2 fine-tuned head,0.032746
+A030,3,SBERT-mpnet-base-v2 fine-tuned head,0.888402
+A040,3,SBERT-mpnet-base-v2 fine-tuned head,0.752358
+A044,3,SBERT-mpnet-base-v2 fine-tuned head,0.198064
+A049,3,SBERT-mpnet-base-v2 fine-tuned head,0.968666
+A057,3,SBERT-mpnet-base-v2 fine-tuned head,0.093389
+A060,3,SBERT-mpnet-base-v2 fine-tuned head,0.085764
+A069,3,SBERT-mpnet-base-v2 fine-tuned head,0.025844
+A070,3,SBERT-mpnet-base-v2 fine-tuned head,0.04883
+A088,3,SBERT-mpnet-base-v2 fine-tuned head,0.053639
+A095,3,SBERT-mpnet-base-v2 fine-tuned head,0.965977
+A106,3,SBERT-mpnet-base-v2 fine-tuned head,0.104543
+A107,3,SBERT-mpnet-base-v2 fine-tuned head,0.033035
+A110,3,SBERT-mpnet-base-v2 fine-tuned head,0.10747
+A117,3,SBERT-mpnet-base-v2 fine-tuned head,0.936049
+A119,3,SBERT-mpnet-base-v2 fine-tuned head,0.160283
+A124,3,SBERT-mpnet-base-v2 fine-tuned head,0.190808
+A128,3,SBERT-mpnet-base-v2 fine-tuned head,0.025073
+A135,3,SBERT-mpnet-base-v2 fine-tuned head,0.040199
+A136,3,SBERT-mpnet-base-v2 fine-tuned head,0.982197
+A144,3,SBERT-mpnet-base-v2 fine-tuned head,0.020808
+A148,3,SBERT-mpnet-base-v2 fine-tuned head,0.970411
+A151,3,SBERT-mpnet-base-v2 fine-tuned head,0.982466
+A157,3,SBERT-mpnet-base-v2 fine-tuned head,0.142112
+A164,3,SBERT-mpnet-base-v2 fine-tuned head,0.988297
+A165,3,SBERT-mpnet-base-v2 fine-tuned head,0.060559
+A189,3,SBERT-mpnet-base-v2 fine-tuned head,0.034361
+A191,3,SBERT-mpnet-base-v2 fine-tuned head,0.027627
+A192,3,SBERT-mpnet-base-v2 fine-tuned head,0.035298
+A197,3,SBERT-mpnet-base-v2 fine-tuned head,0.035796
+A198,3,SBERT-mpnet-base-v2 fine-tuned head,0.962636
+A199,3,SBERT-mpnet-base-v2 fine-tuned head,0.132174
+A201,3,SBERT-mpnet-base-v2 fine-tuned head,0.017434
+A205,3,SBERT-mpnet-base-v2 fine-tuned head,0.214445
+A209,3,SBERT-mpnet-base-v2 fine-tuned head,0.760767
+A216,3,SBERT-mpnet-base-v2 fine-tuned head,0.046285
+A217,3,SBERT-mpnet-base-v2 fine-tuned head,0.035506
+A219,3,SBERT-mpnet-base-v2 fine-tuned head,0.04863
+A224,3,SBERT-mpnet-base-v2 fine-tuned head,0.055949
+A237,3,SBERT-mpnet-base-v2 fine-tuned head,0.045313
+A238,3,SBERT-mpnet-base-v2 fine-tuned head,0.027197
+A001,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.210422
+A011,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.69741
+A015,3,SBERT-mpnet-base-v2 fine-tuned cosine,-0.030663
+A021,3,SBERT-mpnet-base-v2 fine-tuned cosine,-0.02778
+A030,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.671199
+A040,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.564635
+A044,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.268139
+A049,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.81987
+A057,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.126036
+A060,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.126564
+A069,3,SBERT-mpnet-base-v2 fine-tuned cosine,-0.049702
+A070,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.016339
+A088,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.0352
+A095,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.814529
+A106,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.164991
+A107,3,SBERT-mpnet-base-v2 fine-tuned cosine,-0.022746
+A110,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.161315
+A117,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.736722
+A119,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.217091
+A124,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.236259
+A128,3,SBERT-mpnet-base-v2 fine-tuned cosine,-0.059279
+A135,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.010421
+A136,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.87746
+A144,3,SBERT-mpnet-base-v2 fine-tuned cosine,-0.065198
+A148,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.822877
+A151,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.875676
+A157,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.185638
+A164,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.910025
+A165,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.082557
+A189,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.000595
+A191,3,SBERT-mpnet-base-v2 fine-tuned cosine,-0.03233
+A192,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.011908
+A197,3,SBERT-mpnet-base-v2 fine-tuned cosine,-0.00227
+A198,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.796698
+A199,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.179401
+A201,3,SBERT-mpnet-base-v2 fine-tuned cosine,-0.089318
+A205,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.266235
+A209,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.558768
+A216,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.031701
+A217,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.001368
+A219,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.005874
+A224,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.064617
+A237,3,SBERT-mpnet-base-v2 fine-tuned cosine,0.04059
+A238,3,SBERT-mpnet-base-v2 fine-tuned cosine,-0.051699
+A001,3,JobBERT-v2 frozen head,0.398863
+A011,3,JobBERT-v2 frozen head,0.838239
+A015,3,JobBERT-v2 frozen head,0.175359
+A021,3,JobBERT-v2 frozen head,0.157249
+A030,3,JobBERT-v2 frozen head,0.648818
+A040,3,JobBERT-v2 frozen head,0.620255
+A044,3,JobBERT-v2 frozen head,0.555067
+A049,3,JobBERT-v2 frozen head,0.937524
+A057,3,JobBERT-v2 frozen head,0.175359
+A060,3,JobBERT-v2 frozen head,0.368019
+A069,3,JobBERT-v2 frozen head,0.290082
+A070,3,JobBERT-v2 frozen head,0.347987
+A088,3,JobBERT-v2 frozen head,0.197829
+A095,3,JobBERT-v2 frozen head,0.752389
+A106,3,JobBERT-v2 frozen head,0.380227
+A107,3,JobBERT-v2 frozen head,0.391838
+A110,3,JobBERT-v2 frozen head,0.218001
+A117,3,JobBERT-v2 frozen head,0.928545
+A119,3,JobBERT-v2 frozen head,0.517131
+A124,3,JobBERT-v2 frozen head,0.589535
+A128,3,JobBERT-v2 frozen head,0.142876
+A135,3,JobBERT-v2 frozen head,0.420331
+A136,3,JobBERT-v2 frozen head,0.954595
+A144,3,JobBERT-v2 frozen head,0.217524
+A148,3,JobBERT-v2 frozen head,0.593102
+A151,3,JobBERT-v2 frozen head,0.752054
+A157,3,JobBERT-v2 frozen head,0.253418
+A164,3,JobBERT-v2 frozen head,0.861676
+A165,3,JobBERT-v2 frozen head,0.33156
+A189,3,JobBERT-v2 frozen head,0.213158
+A191,3,JobBERT-v2 frozen head,0.128279
+A192,3,JobBERT-v2 frozen head,0.112482
+A197,3,JobBERT-v2 frozen head,0.105224
+A198,3,JobBERT-v2 frozen head,0.587901
+A199,3,JobBERT-v2 frozen head,0.385585
+A201,3,JobBERT-v2 frozen head,0.124398
+A205,3,JobBERT-v2 frozen head,0.501494
+A209,3,JobBERT-v2 frozen head,0.538002
+A216,3,JobBERT-v2 frozen head,0.16649
+A217,3,JobBERT-v2 frozen head,0.107587
+A219,3,JobBERT-v2 frozen head,0.169153
+A224,3,JobBERT-v2 frozen head,0.220845
+A237,3,JobBERT-v2 frozen head,0.218541
+A238,3,JobBERT-v2 frozen head,0.092577
+A001,3,JobBERT-v2 frozen cosine,0.347559
+A011,3,JobBERT-v2 frozen cosine,0.61387
+A015,3,JobBERT-v2 frozen cosine,0.149196
+A021,3,JobBERT-v2 frozen cosine,0.173471
+A030,3,JobBERT-v2 frozen cosine,0.450793
+A040,3,JobBERT-v2 frozen cosine,0.406624
+A044,3,JobBERT-v2 frozen cosine,0.419116
+A049,3,JobBERT-v2 frozen cosine,0.747801
+A057,3,JobBERT-v2 frozen cosine,0.128204
+A060,3,JobBERT-v2 frozen cosine,0.332894
+A069,3,JobBERT-v2 frozen cosine,0.309303
+A070,3,JobBERT-v2 frozen cosine,0.290887
+A088,3,JobBERT-v2 frozen cosine,0.140924
+A095,3,JobBERT-v2 frozen cosine,0.527615
+A106,3,JobBERT-v2 frozen cosine,0.338893
+A107,3,JobBERT-v2 frozen cosine,0.305491
+A110,3,JobBERT-v2 frozen cosine,0.244865
+A117,3,JobBERT-v2 frozen cosine,0.740847
+A119,3,JobBERT-v2 frozen cosine,0.411042
+A124,3,JobBERT-v2 frozen cosine,0.438547
+A128,3,JobBERT-v2 frozen cosine,0.191671
+A135,3,JobBERT-v2 frozen cosine,0.350697
+A136,3,JobBERT-v2 frozen cosine,0.788104
+A144,3,JobBERT-v2 frozen cosine,0.178996
+A148,3,JobBERT-v2 frozen cosine,0.432047
+A151,3,JobBERT-v2 frozen cosine,0.548357
+A157,3,JobBERT-v2 frozen cosine,0.22568
+A164,3,JobBERT-v2 frozen cosine,0.632029
+A165,3,JobBERT-v2 frozen cosine,0.288684
+A189,3,JobBERT-v2 frozen cosine,0.233142
+A191,3,JobBERT-v2 frozen cosine,0.081963
+A192,3,JobBERT-v2 frozen cosine,0.102834
+A197,3,JobBERT-v2 frozen cosine,0.130054
+A198,3,JobBERT-v2 frozen cosine,0.379572
+A199,3,JobBERT-v2 frozen cosine,0.35091
+A201,3,JobBERT-v2 frozen cosine,0.186802
+A205,3,JobBERT-v2 frozen cosine,0.393766
+A209,3,JobBERT-v2 frozen cosine,0.388121
+A216,3,JobBERT-v2 frozen cosine,0.161166
+A217,3,JobBERT-v2 frozen cosine,0.060606
+A219,3,JobBERT-v2 frozen cosine,0.162131
+A224,3,JobBERT-v2 frozen cosine,0.191228
+A237,3,JobBERT-v2 frozen cosine,0.226005
+A238,3,JobBERT-v2 frozen cosine,0.054422
+A001,3,JobBERT-v2 fine-tuned head,0.146154
+A011,3,JobBERT-v2 fine-tuned head,0.989958
+A015,3,JobBERT-v2 fine-tuned head,0.060822
+A021,3,JobBERT-v2 fine-tuned head,0.027333
+A030,3,JobBERT-v2 fine-tuned head,0.896834
+A040,3,JobBERT-v2 fine-tuned head,0.695303
+A044,3,JobBERT-v2 fine-tuned head,0.141029
+A049,3,JobBERT-v2 fine-tuned head,0.990008
+A057,3,JobBERT-v2 fine-tuned head,0.15733
+A060,3,JobBERT-v2 fine-tuned head,0.058953
+A069,3,JobBERT-v2 fine-tuned head,0.027666
+A070,3,JobBERT-v2 fine-tuned head,0.041154
+A088,3,JobBERT-v2 fine-tuned head,0.034473
+A095,3,JobBERT-v2 fine-tuned head,0.924765
+A106,3,JobBERT-v2 fine-tuned head,0.0351
+A107,3,JobBERT-v2 fine-tuned head,0.047289
+A110,3,JobBERT-v2 fine-tuned head,0.042059
+A117,3,JobBERT-v2 fine-tuned head,0.966429
+A119,3,JobBERT-v2 fine-tuned head,0.044037
+A124,3,JobBERT-v2 fine-tuned head,0.184624
+A128,3,JobBERT-v2 fine-tuned head,0.022941
+A135,3,JobBERT-v2 fine-tuned head,0.053585
+A136,3,JobBERT-v2 fine-tuned head,0.990155
+A144,3,JobBERT-v2 fine-tuned head,0.065891
+A148,3,JobBERT-v2 fine-tuned head,0.985061
+A151,3,JobBERT-v2 fine-tuned head,0.977588
+A157,3,JobBERT-v2 fine-tuned head,0.039718
+A164,3,JobBERT-v2 fine-tuned head,0.991371
+A165,3,JobBERT-v2 fine-tuned head,0.045452
+A189,3,JobBERT-v2 fine-tuned head,0.014336
+A191,3,JobBERT-v2 fine-tuned head,0.04775
+A192,3,JobBERT-v2 fine-tuned head,0.045604
+A197,3,JobBERT-v2 fine-tuned head,0.033425
+A198,3,JobBERT-v2 fine-tuned head,0.964374
+A199,3,JobBERT-v2 fine-tuned head,0.060094
+A201,3,JobBERT-v2 fine-tuned head,0.024846
+A205,3,JobBERT-v2 fine-tuned head,0.492354
+A209,3,JobBERT-v2 fine-tuned head,0.711545
+A216,3,JobBERT-v2 fine-tuned head,0.025144
+A217,3,JobBERT-v2 fine-tuned head,0.086575
+A219,3,JobBERT-v2 fine-tuned head,0.037891
+A224,3,JobBERT-v2 fine-tuned head,0.056348
+A237,3,JobBERT-v2 fine-tuned head,0.064514
+A238,3,JobBERT-v2 fine-tuned head,0.029029
+A001,3,JobBERT-v2 fine-tuned cosine,0.20794
+A011,3,JobBERT-v2 fine-tuned cosine,0.930623
+A015,3,JobBERT-v2 fine-tuned cosine,0.082156
+A021,3,JobBERT-v2 fine-tuned cosine,-0.041496
+A030,3,JobBERT-v2 fine-tuned cosine,0.691695
+A040,3,JobBERT-v2 fine-tuned cosine,0.528482
+A044,3,JobBERT-v2 fine-tuned cosine,0.201826
+A049,3,JobBERT-v2 fine-tuned cosine,0.929747
+A057,3,JobBERT-v2 fine-tuned cosine,0.216547
+A060,3,JobBERT-v2 fine-tuned cosine,0.064793
+A069,3,JobBERT-v2 fine-tuned cosine,-0.018708
+A070,3,JobBERT-v2 fine-tuned cosine,0.014875
+A088,3,JobBERT-v2 fine-tuned cosine,-0.026836
+A095,3,JobBERT-v2 fine-tuned cosine,0.733965
+A106,3,JobBERT-v2 fine-tuned cosine,0.003588
+A107,3,JobBERT-v2 fine-tuned cosine,0.045151
+A110,3,JobBERT-v2 fine-tuned cosine,0.016901
+A117,3,JobBERT-v2 fine-tuned cosine,0.8212
+A119,3,JobBERT-v2 fine-tuned cosine,0.029665
+A124,3,JobBERT-v2 fine-tuned cosine,0.243639
+A128,3,JobBERT-v2 fine-tuned cosine,-0.059851
+A135,3,JobBERT-v2 fine-tuned cosine,0.051826
+A136,3,JobBERT-v2 fine-tuned cosine,0.931813
+A144,3,JobBERT-v2 fine-tuned cosine,0.092395
+A148,3,JobBERT-v2 fine-tuned cosine,0.899187
+A151,3,JobBERT-v2 fine-tuned cosine,0.860142
+A157,3,JobBERT-v2 fine-tuned cosine,0.016474
+A164,3,JobBERT-v2 fine-tuned cosine,0.943662
+A165,3,JobBERT-v2 fine-tuned cosine,0.032079
+A189,3,JobBERT-v2 fine-tuned cosine,-0.112521
+A191,3,JobBERT-v2 fine-tuned cosine,0.037752
+A192,3,JobBERT-v2 fine-tuned cosine,0.038112
+A197,3,JobBERT-v2 fine-tuned cosine,0.000955
+A198,3,JobBERT-v2 fine-tuned cosine,0.812743
+A199,3,JobBERT-v2 fine-tuned cosine,0.080582
+A201,3,JobBERT-v2 fine-tuned cosine,-0.053609
+A205,3,JobBERT-v2 fine-tuned cosine,0.42514
+A209,3,JobBERT-v2 fine-tuned cosine,0.543014
+A216,3,JobBERT-v2 fine-tuned cosine,-0.042503
+A217,3,JobBERT-v2 fine-tuned cosine,0.12725
+A219,3,JobBERT-v2 fine-tuned cosine,-0.006722
+A224,3,JobBERT-v2 fine-tuned cosine,0.045042
+A237,3,JobBERT-v2 fine-tuned cosine,0.088589
+A238,3,JobBERT-v2 fine-tuned cosine,-0.016249
+A010,4,TF-IDF head,0.445105
+A016,4,TF-IDF head,0.524175
+A017,4,TF-IDF head,0.483886
+A019,4,TF-IDF head,0.406765
+A037,4,TF-IDF head,0.575923
+A041,4,TF-IDF head,0.589361
+A043,4,TF-IDF head,0.638187
+A058,4,TF-IDF head,0.194374
+A065,4,TF-IDF head,0.496843
+A071,4,TF-IDF head,0.472112
+A073,4,TF-IDF head,0.317247
+A074,4,TF-IDF head,0.316412
+A082,4,TF-IDF head,0.407353
+A087,4,TF-IDF head,0.375891
+A092,4,TF-IDF head,0.42782
+A111,4,TF-IDF head,0.441642
+A113,4,TF-IDF head,0.284701
+A116,4,TF-IDF head,0.576201
+A131,4,TF-IDF head,0.536438
+A133,4,TF-IDF head,0.358349
+A134,4,TF-IDF head,0.431503
+A139,4,TF-IDF head,0.422498
+A140,4,TF-IDF head,0.638455
+A142,4,TF-IDF head,0.276719
+A145,4,TF-IDF head,0.486115
+A150,4,TF-IDF head,0.585607
+A156,4,TF-IDF head,0.62388
+A160,4,TF-IDF head,0.427125
+A161,4,TF-IDF head,0.474019
+A162,4,TF-IDF head,0.42414
+A169,4,TF-IDF head,0.481626
+A170,4,TF-IDF head,0.35604
+A180,4,TF-IDF head,0.312795
+A182,4,TF-IDF head,0.41487
+A183,4,TF-IDF head,0.30929
+A187,4,TF-IDF head,0.383857
+A190,4,TF-IDF head,0.344627
+A202,4,TF-IDF head,0.292971
+A204,4,TF-IDF head,0.673709
+A210,4,TF-IDF head,0.472305
+A221,4,TF-IDF head,0.365579
+A223,4,TF-IDF head,0.410861
+A225,4,TF-IDF head,0.338259
+A239,4,TF-IDF head,0.398303
+A010,4,TF-IDF cosine,0.008269
+A016,4,TF-IDF cosine,0.0
+A017,4,TF-IDF cosine,0.029308
+A019,4,TF-IDF cosine,0.043948
+A037,4,TF-IDF cosine,0.039337
+A041,4,TF-IDF cosine,0.119565
+A043,4,TF-IDF cosine,0.162711
+A058,4,TF-IDF cosine,0.009483
+A065,4,TF-IDF cosine,0.066468
+A071,4,TF-IDF cosine,0.082171
+A073,4,TF-IDF cosine,0.029319
+A074,4,TF-IDF cosine,0.0
+A082,4,TF-IDF cosine,0.11427
+A087,4,TF-IDF cosine,0.02664
+A092,4,TF-IDF cosine,0.044023
+A111,4,TF-IDF cosine,0.121947
+A113,4,TF-IDF cosine,0.059834
+A116,4,TF-IDF cosine,0.104837
+A131,4,TF-IDF cosine,0.012835
+A133,4,TF-IDF cosine,0.049874
+A134,4,TF-IDF cosine,0.104415
+A139,4,TF-IDF cosine,0.172305
+A140,4,TF-IDF cosine,0.191926
+A142,4,TF-IDF cosine,0.013064
+A145,4,TF-IDF cosine,0.080515
+A150,4,TF-IDF cosine,0.183571
+A156,4,TF-IDF cosine,0.194541
+A160,4,TF-IDF cosine,0.045429
+A161,4,TF-IDF cosine,0.0
+A162,4,TF-IDF cosine,0.01077
+A169,4,TF-IDF cosine,0.113714
+A170,4,TF-IDF cosine,0.004735
+A180,4,TF-IDF cosine,0.068079
+A182,4,TF-IDF cosine,0.007613
+A183,4,TF-IDF cosine,0.028396
+A187,4,TF-IDF cosine,0.0
+A190,4,TF-IDF cosine,0.030681
+A202,4,TF-IDF cosine,0.062158
+A204,4,TF-IDF cosine,0.200794
+A210,4,TF-IDF cosine,0.0
+A221,4,TF-IDF cosine,0.048488
+A223,4,TF-IDF cosine,0.052313
+A225,4,TF-IDF cosine,0.009295
+A239,4,TF-IDF cosine,0.037815
+A010,4,SBERT-MiniLM-L6-v2 frozen head,0.202225
+A016,4,SBERT-MiniLM-L6-v2 frozen head,0.265479
+A017,4,SBERT-MiniLM-L6-v2 frozen head,0.518344
+A019,4,SBERT-MiniLM-L6-v2 frozen head,0.56093
+A037,4,SBERT-MiniLM-L6-v2 frozen head,0.458917
+A041,4,SBERT-MiniLM-L6-v2 frozen head,0.566225
+A043,4,SBERT-MiniLM-L6-v2 frozen head,0.456214
+A058,4,SBERT-MiniLM-L6-v2 frozen head,0.356097
+A065,4,SBERT-MiniLM-L6-v2 frozen head,0.4401
+A071,4,SBERT-MiniLM-L6-v2 frozen head,0.424833
+A073,4,SBERT-MiniLM-L6-v2 frozen head,0.47507
+A074,4,SBERT-MiniLM-L6-v2 frozen head,0.127153
+A082,4,SBERT-MiniLM-L6-v2 frozen head,0.641213
+A087,4,SBERT-MiniLM-L6-v2 frozen head,0.446561
+A092,4,SBERT-MiniLM-L6-v2 frozen head,0.288927
+A111,4,SBERT-MiniLM-L6-v2 frozen head,0.394955
+A113,4,SBERT-MiniLM-L6-v2 frozen head,0.171502
+A116,4,SBERT-MiniLM-L6-v2 frozen head,0.532831
+A131,4,SBERT-MiniLM-L6-v2 frozen head,0.34931
+A133,4,SBERT-MiniLM-L6-v2 frozen head,0.477243
+A134,4,SBERT-MiniLM-L6-v2 frozen head,0.5835
+A139,4,SBERT-MiniLM-L6-v2 frozen head,0.546489
+A140,4,SBERT-MiniLM-L6-v2 frozen head,0.587851
+A142,4,SBERT-MiniLM-L6-v2 frozen head,0.246806
+A145,4,SBERT-MiniLM-L6-v2 frozen head,0.689357
+A150,4,SBERT-MiniLM-L6-v2 frozen head,0.787266
+A156,4,SBERT-MiniLM-L6-v2 frozen head,0.708288
+A160,4,SBERT-MiniLM-L6-v2 frozen head,0.240183
+A161,4,SBERT-MiniLM-L6-v2 frozen head,0.479143
+A162,4,SBERT-MiniLM-L6-v2 frozen head,0.444825
+A169,4,SBERT-MiniLM-L6-v2 frozen head,0.613245
+A170,4,SBERT-MiniLM-L6-v2 frozen head,0.264153
+A180,4,SBERT-MiniLM-L6-v2 frozen head,0.451712
+A182,4,SBERT-MiniLM-L6-v2 frozen head,0.155305
+A183,4,SBERT-MiniLM-L6-v2 frozen head,0.221647
+A187,4,SBERT-MiniLM-L6-v2 frozen head,0.193885
+A190,4,SBERT-MiniLM-L6-v2 frozen head,0.196427
+A202,4,SBERT-MiniLM-L6-v2 frozen head,0.280342
+A204,4,SBERT-MiniLM-L6-v2 frozen head,0.803987
+A210,4,SBERT-MiniLM-L6-v2 frozen head,0.245811
+A221,4,SBERT-MiniLM-L6-v2 frozen head,0.171804
+A223,4,SBERT-MiniLM-L6-v2 frozen head,0.62471
+A225,4,SBERT-MiniLM-L6-v2 frozen head,0.191296
+A239,4,SBERT-MiniLM-L6-v2 frozen head,0.19864
+A010,4,SBERT-MiniLM-L6-v2 frozen cosine,0.141965
+A016,4,SBERT-MiniLM-L6-v2 frozen cosine,0.251035
+A017,4,SBERT-MiniLM-L6-v2 frozen cosine,0.438467
+A019,4,SBERT-MiniLM-L6-v2 frozen cosine,0.359216
+A037,4,SBERT-MiniLM-L6-v2 frozen cosine,0.35709
+A041,4,SBERT-MiniLM-L6-v2 frozen cosine,0.463899
+A043,4,SBERT-MiniLM-L6-v2 frozen cosine,0.350016
+A058,4,SBERT-MiniLM-L6-v2 frozen cosine,0.297109
+A065,4,SBERT-MiniLM-L6-v2 frozen cosine,0.365065
+A071,4,SBERT-MiniLM-L6-v2 frozen cosine,0.42633
+A073,4,SBERT-MiniLM-L6-v2 frozen cosine,0.418168
+A074,4,SBERT-MiniLM-L6-v2 frozen cosine,0.10633
+A082,4,SBERT-MiniLM-L6-v2 frozen cosine,0.522949
+A087,4,SBERT-MiniLM-L6-v2 frozen cosine,0.423633
+A092,4,SBERT-MiniLM-L6-v2 frozen cosine,0.27954
+A111,4,SBERT-MiniLM-L6-v2 frozen cosine,0.407797
+A113,4,SBERT-MiniLM-L6-v2 frozen cosine,0.146265
+A116,4,SBERT-MiniLM-L6-v2 frozen cosine,0.436979
+A131,4,SBERT-MiniLM-L6-v2 frozen cosine,0.325383
+A133,4,SBERT-MiniLM-L6-v2 frozen cosine,0.450749
+A134,4,SBERT-MiniLM-L6-v2 frozen cosine,0.508383
+A139,4,SBERT-MiniLM-L6-v2 frozen cosine,0.494528
+A140,4,SBERT-MiniLM-L6-v2 frozen cosine,0.477977
+A142,4,SBERT-MiniLM-L6-v2 frozen cosine,0.25978
+A145,4,SBERT-MiniLM-L6-v2 frozen cosine,0.562077
+A150,4,SBERT-MiniLM-L6-v2 frozen cosine,0.620774
+A156,4,SBERT-MiniLM-L6-v2 frozen cosine,0.508146
+A160,4,SBERT-MiniLM-L6-v2 frozen cosine,0.239682
+A161,4,SBERT-MiniLM-L6-v2 frozen cosine,0.383767
+A162,4,SBERT-MiniLM-L6-v2 frozen cosine,0.417533
+A169,4,SBERT-MiniLM-L6-v2 frozen cosine,0.54319
+A170,4,SBERT-MiniLM-L6-v2 frozen cosine,0.222151
+A180,4,SBERT-MiniLM-L6-v2 frozen cosine,0.460431
+A182,4,SBERT-MiniLM-L6-v2 frozen cosine,0.134186
+A183,4,SBERT-MiniLM-L6-v2 frozen cosine,0.239912
+A187,4,SBERT-MiniLM-L6-v2 frozen cosine,0.060288
+A190,4,SBERT-MiniLM-L6-v2 frozen cosine,0.239296
+A202,4,SBERT-MiniLM-L6-v2 frozen cosine,0.290832
+A204,4,SBERT-MiniLM-L6-v2 frozen cosine,0.650164
+A210,4,SBERT-MiniLM-L6-v2 frozen cosine,0.184214
+A221,4,SBERT-MiniLM-L6-v2 frozen cosine,0.241988
+A223,4,SBERT-MiniLM-L6-v2 frozen cosine,0.503653
+A225,4,SBERT-MiniLM-L6-v2 frozen cosine,0.184215
+A239,4,SBERT-MiniLM-L6-v2 frozen cosine,0.245621
+A010,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.0315
+A016,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.119618
+A017,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.363903
+A019,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.072202
+A037,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.37872
+A041,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.909277
+A043,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.543698
+A058,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.045045
+A065,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.074858
+A071,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.040811
+A073,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.027144
+A074,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.022301
+A082,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.249604
+A087,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.066583
+A092,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.075353
+A111,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.641679
+A113,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.025499
+A116,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.938992
+A131,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.194241
+A133,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.433311
+A134,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.328723
+A139,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.697853
+A140,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.93336
+A142,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.043428
+A145,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.404023
+A150,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.958241
+A156,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.974612
+A160,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.278981
+A161,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.911091
+A162,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.123869
+A169,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.26612
+A170,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.024916
+A180,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.178019
+A182,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.031943
+A183,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.125401
+A187,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.60608
+A190,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.021923
+A202,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.052513
+A204,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.877705
+A210,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.126141
+A221,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.020477
+A223,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.267453
+A225,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.078827
+A239,4,SBERT-MiniLM-L6-v2 fine-tuned head,0.046795
+A010,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.029363
+A016,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.160275
+A017,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.318695
+A019,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.054424
+A037,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.33067
+A041,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.653632
+A043,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.405148
+A058,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.017843
+A065,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.065255
+A071,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.02572
+A073,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.026165
+A074,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.083993
+A082,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.279009
+A087,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.065926
+A092,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.095386
+A111,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.474641
+A113,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.085363
+A116,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.691575
+A131,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.229865
+A133,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.339084
+A134,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.315369
+A139,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.507221
+A140,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.688101
+A142,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.011003
+A145,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.345639
+A150,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.74299
+A156,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.788527
+A160,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.27233
+A161,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.654217
+A162,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.149054
+A169,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.279669
+A170,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.064735
+A180,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.209795
+A182,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.068978
+A183,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.112603
+A187,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.411889
+A190,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.08523
+A202,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.033209
+A204,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.625472
+A210,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.144743
+A221,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,-0.075509
+A223,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.249705
+A225,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.073548
+A239,4,SBERT-MiniLM-L6-v2 fine-tuned cosine,0.002473
+A010,4,SBERT-mpnet-base-v2 frozen head,0.19661
+A016,4,SBERT-mpnet-base-v2 frozen head,0.270276
+A017,4,SBERT-mpnet-base-v2 frozen head,0.4545
+A019,4,SBERT-mpnet-base-v2 frozen head,0.296617
+A037,4,SBERT-mpnet-base-v2 frozen head,0.516299
+A041,4,SBERT-mpnet-base-v2 frozen head,0.726896
+A043,4,SBERT-mpnet-base-v2 frozen head,0.528671
+A058,4,SBERT-mpnet-base-v2 frozen head,0.231645
+A065,4,SBERT-mpnet-base-v2 frozen head,0.547216
+A071,4,SBERT-mpnet-base-v2 frozen head,0.415475
+A073,4,SBERT-mpnet-base-v2 frozen head,0.63753
+A074,4,SBERT-mpnet-base-v2 frozen head,0.158621
+A082,4,SBERT-mpnet-base-v2 frozen head,0.611084
+A087,4,SBERT-mpnet-base-v2 frozen head,0.455656
+A092,4,SBERT-mpnet-base-v2 frozen head,0.186343
+A111,4,SBERT-mpnet-base-v2 frozen head,0.29915
+A113,4,SBERT-mpnet-base-v2 frozen head,0.279066
+A116,4,SBERT-mpnet-base-v2 frozen head,0.36406
+A131,4,SBERT-mpnet-base-v2 frozen head,0.530387
+A133,4,SBERT-mpnet-base-v2 frozen head,0.476067
+A134,4,SBERT-mpnet-base-v2 frozen head,0.480405
+A139,4,SBERT-mpnet-base-v2 frozen head,0.595347
+A140,4,SBERT-mpnet-base-v2 frozen head,0.645148
+A142,4,SBERT-mpnet-base-v2 frozen head,0.433383
+A145,4,SBERT-mpnet-base-v2 frozen head,0.757744
+A150,4,SBERT-mpnet-base-v2 frozen head,0.696005
+A156,4,SBERT-mpnet-base-v2 frozen head,0.614798
+A160,4,SBERT-mpnet-base-v2 frozen head,0.227526
+A161,4,SBERT-mpnet-base-v2 frozen head,0.480123
+A162,4,SBERT-mpnet-base-v2 frozen head,0.431739
+A169,4,SBERT-mpnet-base-v2 frozen head,0.604059
+A170,4,SBERT-mpnet-base-v2 frozen head,0.313088
+A180,4,SBERT-mpnet-base-v2 frozen head,0.472922
+A182,4,SBERT-mpnet-base-v2 frozen head,0.107842
+A183,4,SBERT-mpnet-base-v2 frozen head,0.413715
+A187,4,SBERT-mpnet-base-v2 frozen head,0.351515
+A190,4,SBERT-mpnet-base-v2 frozen head,0.225217
+A202,4,SBERT-mpnet-base-v2 frozen head,0.284539
+A204,4,SBERT-mpnet-base-v2 frozen head,0.783099
+A210,4,SBERT-mpnet-base-v2 frozen head,0.345306
+A221,4,SBERT-mpnet-base-v2 frozen head,0.20899
+A223,4,SBERT-mpnet-base-v2 frozen head,0.537848
+A225,4,SBERT-mpnet-base-v2 frozen head,0.171549
+A239,4,SBERT-mpnet-base-v2 frozen head,0.38077
+A010,4,SBERT-mpnet-base-v2 frozen cosine,0.092731
+A016,4,SBERT-mpnet-base-v2 frozen cosine,0.257904
+A017,4,SBERT-mpnet-base-v2 frozen cosine,0.412782
+A019,4,SBERT-mpnet-base-v2 frozen cosine,0.336571
+A037,4,SBERT-mpnet-base-v2 frozen cosine,0.393103
+A041,4,SBERT-mpnet-base-v2 frozen cosine,0.585867
+A043,4,SBERT-mpnet-base-v2 frozen cosine,0.406913
+A058,4,SBERT-mpnet-base-v2 frozen cosine,0.251947
+A065,4,SBERT-mpnet-base-v2 frozen cosine,0.4942
+A071,4,SBERT-mpnet-base-v2 frozen cosine,0.392789
+A073,4,SBERT-mpnet-base-v2 frozen cosine,0.534523
+A074,4,SBERT-mpnet-base-v2 frozen cosine,0.107436
+A082,4,SBERT-mpnet-base-v2 frozen cosine,0.54444
+A087,4,SBERT-mpnet-base-v2 frozen cosine,0.457626
+A092,4,SBERT-mpnet-base-v2 frozen cosine,0.209958
+A111,4,SBERT-mpnet-base-v2 frozen cosine,0.317737
+A113,4,SBERT-mpnet-base-v2 frozen cosine,0.21579
+A116,4,SBERT-mpnet-base-v2 frozen cosine,0.355533
+A131,4,SBERT-mpnet-base-v2 frozen cosine,0.427229
+A133,4,SBERT-mpnet-base-v2 frozen cosine,0.450469
+A134,4,SBERT-mpnet-base-v2 frozen cosine,0.495511
+A139,4,SBERT-mpnet-base-v2 frozen cosine,0.546017
+A140,4,SBERT-mpnet-base-v2 frozen cosine,0.526829
+A142,4,SBERT-mpnet-base-v2 frozen cosine,0.406817
+A145,4,SBERT-mpnet-base-v2 frozen cosine,0.608077
+A150,4,SBERT-mpnet-base-v2 frozen cosine,0.579776
+A156,4,SBERT-mpnet-base-v2 frozen cosine,0.538455
+A160,4,SBERT-mpnet-base-v2 frozen cosine,0.206389
+A161,4,SBERT-mpnet-base-v2 frozen cosine,0.416783
+A162,4,SBERT-mpnet-base-v2 frozen cosine,0.419408
+A169,4,SBERT-mpnet-base-v2 frozen cosine,0.488177
+A170,4,SBERT-mpnet-base-v2 frozen cosine,0.318782
+A180,4,SBERT-mpnet-base-v2 frozen cosine,0.491087
+A182,4,SBERT-mpnet-base-v2 frozen cosine,0.122778
+A183,4,SBERT-mpnet-base-v2 frozen cosine,0.380088
+A187,4,SBERT-mpnet-base-v2 frozen cosine,0.249077
+A190,4,SBERT-mpnet-base-v2 frozen cosine,0.2936
+A202,4,SBERT-mpnet-base-v2 frozen cosine,0.262607
+A204,4,SBERT-mpnet-base-v2 frozen cosine,0.691026
+A210,4,SBERT-mpnet-base-v2 frozen cosine,0.293933
+A221,4,SBERT-mpnet-base-v2 frozen cosine,0.3124
+A223,4,SBERT-mpnet-base-v2 frozen cosine,0.474909
+A225,4,SBERT-mpnet-base-v2 frozen cosine,0.139703
+A239,4,SBERT-mpnet-base-v2 frozen cosine,0.353091
+A010,4,SBERT-mpnet-base-v2 fine-tuned head,0.03629
+A016,4,SBERT-mpnet-base-v2 fine-tuned head,0.085705
+A017,4,SBERT-mpnet-base-v2 fine-tuned head,0.184428
+A019,4,SBERT-mpnet-base-v2 fine-tuned head,0.01906
+A037,4,SBERT-mpnet-base-v2 fine-tuned head,0.108993
+A041,4,SBERT-mpnet-base-v2 fine-tuned head,0.976959
+A043,4,SBERT-mpnet-base-v2 fine-tuned head,0.820724
+A058,4,SBERT-mpnet-base-v2 fine-tuned head,0.033771
+A065,4,SBERT-mpnet-base-v2 fine-tuned head,0.210722
+A071,4,SBERT-mpnet-base-v2 fine-tuned head,0.064802
+A073,4,SBERT-mpnet-base-v2 fine-tuned head,0.033851
+A074,4,SBERT-mpnet-base-v2 fine-tuned head,0.021022
+A082,4,SBERT-mpnet-base-v2 fine-tuned head,0.04502
+A087,4,SBERT-mpnet-base-v2 fine-tuned head,0.099823
+A092,4,SBERT-mpnet-base-v2 fine-tuned head,0.141353
+A111,4,SBERT-mpnet-base-v2 fine-tuned head,0.802147
+A113,4,SBERT-mpnet-base-v2 fine-tuned head,0.027714
+A116,4,SBERT-mpnet-base-v2 fine-tuned head,0.960551
+A131,4,SBERT-mpnet-base-v2 fine-tuned head,0.205841
+A133,4,SBERT-mpnet-base-v2 fine-tuned head,0.58068
+A134,4,SBERT-mpnet-base-v2 fine-tuned head,0.136303
+A139,4,SBERT-mpnet-base-v2 fine-tuned head,0.79198
+A140,4,SBERT-mpnet-base-v2 fine-tuned head,0.966546
+A142,4,SBERT-mpnet-base-v2 fine-tuned head,0.043774
+A145,4,SBERT-mpnet-base-v2 fine-tuned head,0.142826
+A150,4,SBERT-mpnet-base-v2 fine-tuned head,0.907956
+A156,4,SBERT-mpnet-base-v2 fine-tuned head,0.969391
+A160,4,SBERT-mpnet-base-v2 fine-tuned head,0.106377
+A161,4,SBERT-mpnet-base-v2 fine-tuned head,0.929797
+A162,4,SBERT-mpnet-base-v2 fine-tuned head,0.049619
+A169,4,SBERT-mpnet-base-v2 fine-tuned head,0.233273
+A170,4,SBERT-mpnet-base-v2 fine-tuned head,0.024649
+A180,4,SBERT-mpnet-base-v2 fine-tuned head,0.034316
+A182,4,SBERT-mpnet-base-v2 fine-tuned head,0.042812
+A183,4,SBERT-mpnet-base-v2 fine-tuned head,0.15876
+A187,4,SBERT-mpnet-base-v2 fine-tuned head,0.849714
+A190,4,SBERT-mpnet-base-v2 fine-tuned head,0.030496
+A202,4,SBERT-mpnet-base-v2 fine-tuned head,0.032118
+A204,4,SBERT-mpnet-base-v2 fine-tuned head,0.814427
+A210,4,SBERT-mpnet-base-v2 fine-tuned head,0.195928
+A221,4,SBERT-mpnet-base-v2 fine-tuned head,0.041632
+A223,4,SBERT-mpnet-base-v2 fine-tuned head,0.061723
+A225,4,SBERT-mpnet-base-v2 fine-tuned head,0.041722
+A239,4,SBERT-mpnet-base-v2 fine-tuned head,0.033061
+A010,4,SBERT-mpnet-base-v2 fine-tuned cosine,-0.008565
+A016,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.104136
+A017,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.226959
+A019,4,SBERT-mpnet-base-v2 fine-tuned cosine,-0.099799
+A037,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.156432
+A041,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.872134
+A043,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.619461
+A058,4,SBERT-mpnet-base-v2 fine-tuned cosine,-0.003261
+A065,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.263085
+A071,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.097443
+A073,4,SBERT-mpnet-base-v2 fine-tuned cosine,-0.028001
+A074,4,SBERT-mpnet-base-v2 fine-tuned cosine,-0.080663
+A082,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.033136
+A087,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.110154
+A092,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.18171
+A111,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.617695
+A113,4,SBERT-mpnet-base-v2 fine-tuned cosine,-0.056412
+A116,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.818136
+A131,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.23779
+A133,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.4715
+A134,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.190445
+A139,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.61705
+A140,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.832426
+A142,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.021773
+A145,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.205712
+A150,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.720933
+A156,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.842628
+A160,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.153865
+A161,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.748101
+A162,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.012403
+A169,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.278269
+A170,4,SBERT-mpnet-base-v2 fine-tuned cosine,-0.053187
+A180,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.012094
+A182,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.002489
+A183,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.194839
+A187,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.653289
+A190,4,SBERT-mpnet-base-v2 fine-tuned cosine,-0.00292
+A202,4,SBERT-mpnet-base-v2 fine-tuned cosine,-0.015379
+A204,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.619174
+A210,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.240026
+A221,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.020219
+A223,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.069487
+A225,4,SBERT-mpnet-base-v2 fine-tuned cosine,0.011669
+A239,4,SBERT-mpnet-base-v2 fine-tuned cosine,-0.031497
+A010,4,JobBERT-v2 frozen head,0.095493
+A016,4,JobBERT-v2 frozen head,0.111778
+A017,4,JobBERT-v2 frozen head,0.466836
+A019,4,JobBERT-v2 frozen head,0.251206
+A037,4,JobBERT-v2 frozen head,0.228921
+A041,4,JobBERT-v2 frozen head,0.851252
+A043,4,JobBERT-v2 frozen head,0.295555
+A058,4,JobBERT-v2 frozen head,0.075639
+A065,4,JobBERT-v2 frozen head,0.671525
+A071,4,JobBERT-v2 frozen head,0.474323
+A073,4,JobBERT-v2 frozen head,0.517258
+A074,4,JobBERT-v2 frozen head,0.070253
+A082,4,JobBERT-v2 frozen head,0.486561
+A087,4,JobBERT-v2 frozen head,0.31533
+A092,4,JobBERT-v2 frozen head,0.100704
+A111,4,JobBERT-v2 frozen head,0.48977
+A113,4,JobBERT-v2 frozen head,0.178741
+A116,4,JobBERT-v2 frozen head,0.580449
+A131,4,JobBERT-v2 frozen head,0.103394
+A133,4,JobBERT-v2 frozen head,0.301402
+A134,4,JobBERT-v2 frozen head,0.728785
+A139,4,JobBERT-v2 frozen head,0.804748
+A140,4,JobBERT-v2 frozen head,0.844018
+A142,4,JobBERT-v2 frozen head,0.196518
+A145,4,JobBERT-v2 frozen head,0.842811
+A150,4,JobBERT-v2 frozen head,0.901121
+A156,4,JobBERT-v2 frozen head,0.895752
+A160,4,JobBERT-v2 frozen head,0.599039
+A161,4,JobBERT-v2 frozen head,0.620565
+A162,4,JobBERT-v2 frozen head,0.176488
+A169,4,JobBERT-v2 frozen head,0.608167
+A170,4,JobBERT-v2 frozen head,0.106272
+A180,4,JobBERT-v2 frozen head,0.327527
+A182,4,JobBERT-v2 frozen head,0.094944
+A183,4,JobBERT-v2 frozen head,0.217753
+A187,4,JobBERT-v2 frozen head,0.474291
+A190,4,JobBERT-v2 frozen head,0.293647
+A202,4,JobBERT-v2 frozen head,0.259256
+A204,4,JobBERT-v2 frozen head,0.839881
+A210,4,JobBERT-v2 frozen head,0.529434
+A221,4,JobBERT-v2 frozen head,0.228944
+A223,4,JobBERT-v2 frozen head,0.262671
+A225,4,JobBERT-v2 frozen head,0.183731
+A239,4,JobBERT-v2 frozen head,0.104137
+A010,4,JobBERT-v2 frozen cosine,0.064721
+A016,4,JobBERT-v2 frozen cosine,0.089078
+A017,4,JobBERT-v2 frozen cosine,0.326683
+A019,4,JobBERT-v2 frozen cosine,0.22662
+A037,4,JobBERT-v2 frozen cosine,0.166927
+A041,4,JobBERT-v2 frozen cosine,0.641892
+A043,4,JobBERT-v2 frozen cosine,0.244728
+A058,4,JobBERT-v2 frozen cosine,0.09609
+A065,4,JobBERT-v2 frozen cosine,0.506415
+A071,4,JobBERT-v2 frozen cosine,0.415707
+A073,4,JobBERT-v2 frozen cosine,0.454428
+A074,4,JobBERT-v2 frozen cosine,-0.006504
+A082,4,JobBERT-v2 frozen cosine,0.410657
+A087,4,JobBERT-v2 frozen cosine,0.301656
+A092,4,JobBERT-v2 frozen cosine,0.07836
+A111,4,JobBERT-v2 frozen cosine,0.401107
+A113,4,JobBERT-v2 frozen cosine,0.173361
+A116,4,JobBERT-v2 frozen cosine,0.433856
+A131,4,JobBERT-v2 frozen cosine,0.060096
+A133,4,JobBERT-v2 frozen cosine,0.28125
+A134,4,JobBERT-v2 frozen cosine,0.556974
+A139,4,JobBERT-v2 frozen cosine,0.613307
+A140,4,JobBERT-v2 frozen cosine,0.632724
+A142,4,JobBERT-v2 frozen cosine,0.191274
+A145,4,JobBERT-v2 frozen cosine,0.618003
+A150,4,JobBERT-v2 frozen cosine,0.707081
+A156,4,JobBERT-v2 frozen cosine,0.678212
+A160,4,JobBERT-v2 frozen cosine,0.429362
+A161,4,JobBERT-v2 frozen cosine,0.453106
+A162,4,JobBERT-v2 frozen cosine,0.187803
+A169,4,JobBERT-v2 frozen cosine,0.45774
+A170,4,JobBERT-v2 frozen cosine,0.120904
+A180,4,JobBERT-v2 frozen cosine,0.347257
+A182,4,JobBERT-v2 frozen cosine,0.058744
+A183,4,JobBERT-v2 frozen cosine,0.204132
+A187,4,JobBERT-v2 frozen cosine,0.3367
+A190,4,JobBERT-v2 frozen cosine,0.303854
+A202,4,JobBERT-v2 frozen cosine,0.269551
+A204,4,JobBERT-v2 frozen cosine,0.63574
+A210,4,JobBERT-v2 frozen cosine,0.408413
+A221,4,JobBERT-v2 frozen cosine,0.273047
+A223,4,JobBERT-v2 frozen cosine,0.270057
+A225,4,JobBERT-v2 frozen cosine,0.239435
+A239,4,JobBERT-v2 frozen cosine,0.087507
+A010,4,JobBERT-v2 fine-tuned head,0.027962
+A016,4,JobBERT-v2 fine-tuned head,0.0395
+A017,4,JobBERT-v2 fine-tuned head,0.278733
+A019,4,JobBERT-v2 fine-tuned head,0.044345
+A037,4,JobBERT-v2 fine-tuned head,0.296682
+A041,4,JobBERT-v2 fine-tuned head,0.980811
+A043,4,JobBERT-v2 fine-tuned head,0.518435
+A058,4,JobBERT-v2 fine-tuned head,0.050572
+A065,4,JobBERT-v2 fine-tuned head,0.329949
+A071,4,JobBERT-v2 fine-tuned head,0.061382
+A073,4,JobBERT-v2 fine-tuned head,0.016251
+A074,4,JobBERT-v2 fine-tuned head,0.043885
+A082,4,JobBERT-v2 fine-tuned head,0.018014
+A087,4,JobBERT-v2 fine-tuned head,0.05411
+A092,4,JobBERT-v2 fine-tuned head,0.06237
+A111,4,JobBERT-v2 fine-tuned head,0.384322
+A113,4,JobBERT-v2 fine-tuned head,0.047712
+A116,4,JobBERT-v2 fine-tuned head,0.985148
+A131,4,JobBERT-v2 fine-tuned head,0.1256
+A133,4,JobBERT-v2 fine-tuned head,0.098051
+A134,4,JobBERT-v2 fine-tuned head,0.583508
+A139,4,JobBERT-v2 fine-tuned head,0.970757
+A140,4,JobBERT-v2 fine-tuned head,0.988756
+A142,4,JobBERT-v2 fine-tuned head,0.037708
+A145,4,JobBERT-v2 fine-tuned head,0.068064
+A150,4,JobBERT-v2 fine-tuned head,0.943022
+A156,4,JobBERT-v2 fine-tuned head,0.971106
+A160,4,JobBERT-v2 fine-tuned head,0.313761
+A161,4,JobBERT-v2 fine-tuned head,0.929167
+A162,4,JobBERT-v2 fine-tuned head,0.037102
+A169,4,JobBERT-v2 fine-tuned head,0.209307
+A170,4,JobBERT-v2 fine-tuned head,0.021497
+A180,4,JobBERT-v2 fine-tuned head,0.025661
+A182,4,JobBERT-v2 fine-tuned head,0.030576
+A183,4,JobBERT-v2 fine-tuned head,0.057046
+A187,4,JobBERT-v2 fine-tuned head,0.416191
+A190,4,JobBERT-v2 fine-tuned head,0.060155
+A202,4,JobBERT-v2 fine-tuned head,0.030284
+A204,4,JobBERT-v2 fine-tuned head,0.360012
+A210,4,JobBERT-v2 fine-tuned head,0.202078
+A221,4,JobBERT-v2 fine-tuned head,0.066132
+A223,4,JobBERT-v2 fine-tuned head,0.066763
+A225,4,JobBERT-v2 fine-tuned head,0.066014
+A239,4,JobBERT-v2 fine-tuned head,0.040298
+A010,4,JobBERT-v2 fine-tuned cosine,-0.060457
+A016,4,JobBERT-v2 fine-tuned cosine,0.004266
+A017,4,JobBERT-v2 fine-tuned cosine,0.303424
+A019,4,JobBERT-v2 fine-tuned cosine,0.009688
+A037,4,JobBERT-v2 fine-tuned cosine,0.313575
+A041,4,JobBERT-v2 fine-tuned cosine,0.890919
+A043,4,JobBERT-v2 fine-tuned cosine,0.438655
+A058,4,JobBERT-v2 fine-tuned cosine,0.050616
+A065,4,JobBERT-v2 fine-tuned cosine,0.347033
+A071,4,JobBERT-v2 fine-tuned cosine,0.072027
+A073,4,JobBERT-v2 fine-tuned cosine,-0.129154
+A074,4,JobBERT-v2 fine-tuned cosine,0.021904
+A082,4,JobBERT-v2 fine-tuned cosine,-0.109856
+A087,4,JobBERT-v2 fine-tuned cosine,0.028788
+A092,4,JobBERT-v2 fine-tuned cosine,0.070255
+A111,4,JobBERT-v2 fine-tuned cosine,0.365461
+A113,4,JobBERT-v2 fine-tuned cosine,0.023108
+A116,4,JobBERT-v2 fine-tuned cosine,0.915416
+A131,4,JobBERT-v2 fine-tuned cosine,0.174169
+A133,4,JobBERT-v2 fine-tuned cosine,0.130685
+A134,4,JobBERT-v2 fine-tuned cosine,0.466957
+A139,4,JobBERT-v2 fine-tuned cosine,0.850598
+A140,4,JobBERT-v2 fine-tuned cosine,0.934833
+A142,4,JobBERT-v2 fine-tuned cosine,-0.009435
+A145,4,JobBERT-v2 fine-tuned cosine,0.091382
+A150,4,JobBERT-v2 fine-tuned cosine,0.779235
+A156,4,JobBERT-v2 fine-tuned cosine,0.846874
+A160,4,JobBERT-v2 fine-tuned cosine,0.320804
+A161,4,JobBERT-v2 fine-tuned cosine,0.753194
+A162,4,JobBERT-v2 fine-tuned cosine,-0.013821
+A169,4,JobBERT-v2 fine-tuned cosine,0.24137
+A170,4,JobBERT-v2 fine-tuned cosine,-0.091389
+A180,4,JobBERT-v2 fine-tuned cosine,-0.052858
+A182,4,JobBERT-v2 fine-tuned cosine,-0.03077
+A183,4,JobBERT-v2 fine-tuned cosine,0.041967
+A187,4,JobBERT-v2 fine-tuned cosine,0.386593
+A190,4,JobBERT-v2 fine-tuned cosine,0.060978
+A202,4,JobBERT-v2 fine-tuned cosine,-0.044303
+A204,4,JobBERT-v2 fine-tuned cosine,0.358591
+A210,4,JobBERT-v2 fine-tuned cosine,0.237124
+A221,4,JobBERT-v2 fine-tuned cosine,0.080793
+A223,4,JobBERT-v2 fine-tuned cosine,0.071178
+A225,4,JobBERT-v2 fine-tuned cosine,0.065154
+A239,4,JobBERT-v2 fine-tuned cosine,0.004265

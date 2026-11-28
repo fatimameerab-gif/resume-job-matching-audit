@@ -1,0 +1,11 @@
+model,mean_unflagged,mean_flagged,size_unflagged,size_flagged
+Category classifiers (JobBERT-v2),0.883,0.914,367,383
+Category classifiers (SBERT-mpnet-base-v2),0.831,0.877,367,383
+Category classifiers (TF-IDF),0.815,0.849,367,383
+JobBERT-v2 fine-tuned head,0.902,0.924,367,383
+JobBERT-v2 frozen head,0.826,0.825,367,383
+SBERT-MiniLM-L6-v2 fine-tuned head,0.896,0.883,367,383
+SBERT-mpnet-base-v2 fine-tuned head,0.924,0.932,367,383
+SBERT-mpnet-base-v2 frozen head,0.736,0.775,367,383
+TF-IDF cosine (zero-shot),0.82,0.817,367,383
+TF-IDF head,0.831,0.786,367,383

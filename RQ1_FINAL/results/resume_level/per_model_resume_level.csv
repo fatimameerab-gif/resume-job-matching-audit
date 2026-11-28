@@ -1,0 +1,60 @@
+model,n_unique_test_resumes,resume_level_acc
+Category classifiers (JobBERT-v2),135,0.8981
+Category classifiers (SBERT-MiniLM-L6-v2),135,0.8494
+Category classifiers (SBERT-mpnet-base-v2),135,0.8572
+Category classifiers (TF-IDF),135,0.8249
+Category classifiers (bge-base-en-v1.5),135,0.844
+Category classifiers (e5-base-v2),135,0.764
+Category classifiers (gte-base),135,0.8191
+Hybrid TF-IDF + JobBERT-v2 fine-tuned (weighted),135,0.9128
+Hybrid TF-IDF + JobBERT-v2 frozen (weighted),135,0.8552
+Hybrid TF-IDF + JobBERT-v2 frozen (weighted) [run B],135,0.8552
+Hybrid TF-IDF + SBERT-MiniLM-L6-v2 fine-tuned (weighted),135,0.8862
+Hybrid TF-IDF + SBERT-MiniLM-L6-v2 frozen (weighted),135,0.8302
+Hybrid TF-IDF + SBERT-mpnet-base-v2 fine-tuned (weighted),135,0.9328
+Hybrid TF-IDF + SBERT-mpnet-base-v2 frozen (weighted),135,0.8181
+Hybrid TF-IDF + bge-base-en-v1.5 fine-tuned (weighted),135,0.9138
+Hybrid TF-IDF + bge-base-en-v1.5 frozen (weighted),135,0.8148
+Hybrid TF-IDF + bge-base-en-v1.5 frozen (weighted) [run B],135,0.8148
+Hybrid TF-IDF + e5-base-v2 fine-tuned (weighted),135,0.9023
+Hybrid TF-IDF + e5-base-v2 frozen (weighted),135,0.8086
+Hybrid TF-IDF + e5-base-v2 frozen (weighted) [run B],135,0.8086
+Hybrid TF-IDF + gte-base fine-tuned (weighted),135,0.9047
+Hybrid TF-IDF + gte-base frozen (weighted),135,0.8183
+Hybrid TF-IDF + gte-base frozen (weighted) [run B],135,0.8183
+JobBERT-v2 fine-tuned cosine,135,0.9056
+JobBERT-v2 fine-tuned head,135,0.912
+JobBERT-v2 frozen cosine (zero-shot),135,0.8273
+JobBERT-v2 frozen cosine (zero-shot) [run B],135,0.8273
+JobBERT-v2 frozen head,135,0.8258
+JobBERT-v2 frozen head [run B],135,0.8258
+SBERT-MiniLM-L6-v2 fine-tuned cosine,135,0.8608
+SBERT-MiniLM-L6-v2 fine-tuned head,135,0.8886
+SBERT-MiniLM-L6-v2 frozen cosine (zero-shot),135,0.7242
+SBERT-MiniLM-L6-v2 frozen head,135,0.7381
+SBERT-mpnet-base-v2 fine-tuned cosine,135,0.9231
+SBERT-mpnet-base-v2 fine-tuned head,135,0.928
+SBERT-mpnet-base-v2 frozen cosine (zero-shot),135,0.7377
+SBERT-mpnet-base-v2 frozen head,135,0.7484
+TF-IDF cosine (zero-shot),135,0.8147
+TF-IDF cosine (zero-shot) [run B],135,0.8147
+TF-IDF head,135,0.7995
+TF-IDF head [run B],135,0.7995
+bge-base-en-v1.5 fine-tuned cosine,135,0.9079
+bge-base-en-v1.5 fine-tuned head,135,0.9088
+bge-base-en-v1.5 frozen cosine (zero-shot),135,0.7178
+bge-base-en-v1.5 frozen cosine (zero-shot) [run B],135,0.7178
+bge-base-en-v1.5 frozen head,135,0.7542
+bge-base-en-v1.5 frozen head [run B],135,0.7542
+e5-base-v2 fine-tuned cosine,135,0.8951
+e5-base-v2 fine-tuned head,135,0.8965
+e5-base-v2 frozen cosine (zero-shot),135,0.7147
+e5-base-v2 frozen cosine (zero-shot) [run B],135,0.7147
+e5-base-v2 frozen head,135,0.6956
+e5-base-v2 frozen head [run B],135,0.6956
+gte-base fine-tuned cosine,135,0.867
+gte-base fine-tuned head,135,0.8898
+gte-base frozen cosine (zero-shot),135,0.757
+gte-base frozen cosine (zero-shot) [run B],135,0.757
+gte-base frozen head,135,0.7554
+gte-base frozen head [run B],135,0.7554

@@ -1,0 +1,16 @@
+seed 0 done
+seed 1 done
+seed 2 done
+seed 3 done
+seed 4 done
+                                         acc_cos        auc_cos        mrr_cos        acc_head        auc_head       
+                                            mean    std    mean    std    mean    std     mean    std     mean    std
+model                                                                                                                
+BM25 default (k1=1.2,b=0.75, normalised)   0.721  0.026   0.732  0.040   0.797  0.033      NaN    NaN      NaN    NaN
+BM25 tuned                                 0.728  0.019   0.760  0.036   0.817  0.028      NaN    NaN      NaN    NaN
+TF-IDF default                             0.817  0.028   0.868  0.031   0.912  0.039    0.817  0.027    0.870  0.027
+TF-IDF tuned                               0.828  0.042   0.870  0.034   0.916  0.038    0.809  0.028    0.873  0.022
+cfg
+(3000, False, 2, (1, 1))    2
+(3000, False, 2, (1, 2))    2
+(3000, False, 1, (1, 1))    1

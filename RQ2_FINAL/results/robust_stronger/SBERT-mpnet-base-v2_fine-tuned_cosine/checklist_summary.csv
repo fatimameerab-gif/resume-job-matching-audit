@@ -1,0 +1,5 @@
+model,test,n_pairs,n_resumes,passes,pass_rate,ci_lo,ci_hi,pass_rate_fixed_tol_0p02,mean_dscore_z,tolerance
+SBERT-mpnet-base-v2 fine-tuned cosine,DIR_down_foreign,250,135,138,0.552,0.482,0.62,0.552,-0.059,sign
+SBERT-mpnet-base-v2 fine-tuned cosine,DIR_up_copy_job,750,135,696,0.928,0.907,0.947,0.928,0.111,sign
+SBERT-mpnet-base-v2 fine-tuned cosine,INV_filler,750,135,738,0.984,0.973,0.993,0.949,0.005,0.1 x SD
+SBERT-mpnet-base-v2 fine-tuned cosine,INV_punct,750,135,657,0.876,0.835,0.91,0.757,-0.004,0.1 x SD

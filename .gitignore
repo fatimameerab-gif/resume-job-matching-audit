@@ -1,0 +1,4 @@
+*.pdf) 
+RQ3_FINAL/results/rq3_dense_A/ckpt_A.pkl
+.venv/
+__pycache__/
