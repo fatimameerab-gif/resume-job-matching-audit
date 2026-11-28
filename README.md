@@ -64,11 +64,8 @@ Resume embeddings are not redistributed either. To rerun the experiments that ne
 
 ## Ethics and AI use
 
-Only public or licensed data and consented human ratings are used. Large language models (including an LLM paraphraser and an LLM judge in the robustness study, and AI assistance for code and writing) are disclosed in the paper's AI-use statement.
-
+Only publicly available or properly licensed data and consented human ratings were used. The use of large language models, including an LLM paraphraser and an LLM judge in the robustness study, as well as Claude (Anthropic) for code correction and manuscript editing, is transparently disclosed in the paper’s AI-use statement.
 ## Citation
-
-```
 @article{fatima2026matching,
   title   = {Is It Matching or Category Recognition? Auditing Weakly Supervised Text Matching, with a Case Study in Resume--Job Fit},
   author  = {Fatima, Meerab and Ahmed, Hassan and Saremi, Shahrzad and Shibl, Rania and Nguyen, Thanh Thi},
