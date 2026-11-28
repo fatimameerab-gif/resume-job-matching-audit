@@ -2,9 +2,29 @@
 
 Code, derived data, results and notebooks for the paper of the same name (resubmission to ACM TKDD, release **v2.0**).
 
-**Short version.** Resume–job matching models are often trained and evaluated with a weak label: "the resume category equals the job category". We audit what such a label measures. Frozen general-purpose sentence encoders did not beat a plain TF-IDF cosine baseline. Fine-tuning helps a lot, but a category classifier that never sees the pair gets close to the same score, so much of the gain can be category recognition rather than matching. We report these results, with confidence intervals and corrected tests, and make no claim about real hiring decisions.
+**Short version.** Resume–job matching models are often trained and evaluated with a weak label: "the resume category equals the job category". We audit what such a label measures: how much of an encoder's gain is real matching, and how much is just recognising the category.
+
+![Evaluation pipeline](figures/Fig_evaluation_pipeline.png)
+
+## Main findings (weak label = same category)
+
+- **Frozen general-purpose encoders gave no advantage over a tuned TF-IDF cosine baseline** (head accuracy 0.685–0.765 against 0.805). Frozen JobBERT-v2 was higher but not significantly so after correction.
+- **Fine-tuning helps a lot** (accuracy 0.885–0.931), but a **category classifier that never sees the pair already reaches 0.829–0.895**, so much of the gain can be category recognition. Fine-tuned JobBERT-v2 does not exceed its own category-classifier baseline by a significant margin.
+- **The fine-tuning advantage did not shrink on unseen categories** and also held against independent human labels, so it is a transferable same-topic similarity. We do not read it as better skill matching.
+- **Frozen dense encoders were less stable than TF-IDF under typos and reordering; fine-tuning removed most of this.**
+- **The representation mattered more than the classifier on top of it.**
+- The labels are weak, the data are small (498 pairs, 166 resumes) and in-domain, and nothing here says anything about real hiring decisions. See the paper for all caveats and exact numbers.
 
 ## Repository layout
+
+```
+RQ1_FINAL/   data, code, results, tests for RQ1 (+ shared pipeline code)
+RQ2_FINAL/   code and results for RQ2
+RQ3_FINAL/   code and results for RQ3
+notebooks/   Kaggle notebooks 01-07 (final numbers) + archive_earlier_runs/
+figures/     figure used in this README
+```
+
 
 | Folder | Research question | What is inside |
 |---|---|---|
