@@ -71,7 +71,7 @@ Only public or licensed data and consented human ratings are used. Large languag
 ```
 @article{fatima2026matching,
   title   = {Is It Matching or Category Recognition? Auditing Weakly Supervised Text Matching, with a Case Study in Resume--Job Fit},
-  author  = {Fatima, Meerab and Saremi, Shahrzad and Ahmed, Hassan and Shibl, Rania and Nguyen, Thanh Thi},
+  author  = {Fatima, Meerab and Ahmed, Hassan and Saremi, Shahrzad and Shibl, Rania and Nguyen, Thanh Thi},
   journal = {ACM Transactions on Knowledge Discovery from Data},
   year    = {2026},
   note    = {Under review. Code release v2.0}
