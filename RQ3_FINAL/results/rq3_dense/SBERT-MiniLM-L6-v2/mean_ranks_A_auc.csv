@@ -1,0 +1,9 @@
+representation,metric,classifier,mean_rank,mean_metric
+SBERT-MiniLM-L6-v2,auc,CosineThreshold,6.6,0.7706000000000001
+SBERT-MiniLM-L6-v2,auc,GradientBoosting,4.8,0.8007200000000001
+SBERT-MiniLM-L6-v2,auc,LR,2.2,0.8194400000000002
+SBERT-MiniLM-L6-v2,auc,LinearSVM,3.7,0.8149200000000001
+SBERT-MiniLM-L6-v2,auc,MLP,7.2,0.74272
+SBERT-MiniLM-L6-v2,auc,RBF-SVM,2.7,0.82068
+SBERT-MiniLM-L6-v2,auc,RandomForest,3.6,0.80482
+SBERT-MiniLM-L6-v2,auc,kNN,5.2,0.79372

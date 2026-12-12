@@ -1,0 +1,2 @@
+representation,metric,n_blocks,n_classifiers,friedman_chi2,friedman_p,nemenyi_cd
+SBERT-mpnet-base-v2,auc,5,8,31.26666666666665,5.5512615863263754e-05,4.695416703894232

@@ -1,0 +1,3 @@
+representation,metric,n_blocks,n_classifiers,friedman_chi2,friedman_p,nemenyi_cd
+LSA,bal_acc,20,8,83.39386650631384,2.7932985699555726e-15,2.347708351947116
+TF-IDF,bal_acc,20,8,117.99820359281438,1.9999940513555108e-22,2.347708351947116

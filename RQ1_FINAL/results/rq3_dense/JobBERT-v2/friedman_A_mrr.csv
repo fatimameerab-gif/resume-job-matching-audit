@@ -1,0 +1,2 @@
+representation,metric,n_blocks,n_classifiers,friedman_chi2,friedman_p,nemenyi_cd
+JobBERT-v2,mrr,5,8,9.726315789473697,0.2046206399977059,4.695416703894232

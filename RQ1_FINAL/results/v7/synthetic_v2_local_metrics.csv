@@ -1,0 +1,5 @@
+representation,accuracy,f1,n_test,pairs_file
+TF-IDF,0.8133333333333334,0.7407407407407407,75,data/resume_job_pairs_v3.csv
+LSA (TruncatedSVD-100d),0.72,0.6956521739130435,75,data/resume_job_pairs_v3.csv
+BM25,0.6266666666666667,0.44,75,data/resume_job_pairs_v3.csv
+Static-word2vec-local-100d,0.56,0.5074626865671642,75,data/resume_job_pairs_v3.csv

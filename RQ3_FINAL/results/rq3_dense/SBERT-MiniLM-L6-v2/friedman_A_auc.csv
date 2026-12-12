@@ -1,0 +1,2 @@
+representation,metric,n_blocks,n_classifiers,friedman_chi2,friedman_p,nemenyi_cd
+SBERT-MiniLM-L6-v2,auc,5,8,18.594272076372327,0.00955795991117065,4.695416703894232

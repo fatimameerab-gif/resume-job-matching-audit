@@ -1,0 +1,5 @@
+model,test,n_pairs,n_resumes,passes,pass_rate,ci_lo,ci_hi,pass_rate_fixed_tol_0p02,mean_dscore_z,tolerance
+JobBERT-v2 frozen head,DIR_down_foreign,250,135,121,0.484,0.42,0.549,0.484,-0.035,sign
+JobBERT-v2 frozen head,DIR_up_copy_job,750,135,746,0.995,0.989,0.999,0.995,0.387,sign
+JobBERT-v2 frozen head,INV_filler,750,135,684,0.912,0.87,0.948,0.888,0.029,0.1 x SD
+JobBERT-v2 frozen head,INV_punct,750,135,523,0.697,0.648,0.744,0.612,0.016,0.1 x SD

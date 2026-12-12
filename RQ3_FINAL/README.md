@@ -1,0 +1,3 @@
+# RQ3: how much does the decision layer matter on a fixed representation?
+Result tables: `results/rq3` (eight classifiers on TF-IDF and LSA, Design A/B, Friedman, Holm, Bayesian test, pipeline comparison), `results/rq3_dense` (frozen dense encoders), `results/fullpool_pipelines`, `results/pipeline_paired`.
+The scripts share data and modules with RQ1, so they live in `../RQ1_FINAL/` and are run from there: `rq3_classifier_grid_v3.py`, `rq3_dense_per_rep.py <encoder> 0`, `rq3_pipeline_comparison.py`, `rq3_plots.py`, `rq3_bayes_nb.py`, `rq3_fullpool_pipelines.py 0,1,2,3,4`. Long jobs write checkpoints. On 2 CPU cores run at most two jobs at a time with `OMP_NUM_THREADS=1`.

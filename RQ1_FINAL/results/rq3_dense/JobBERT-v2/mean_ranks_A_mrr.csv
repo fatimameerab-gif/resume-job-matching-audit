@@ -1,0 +1,9 @@
+representation,metric,classifier,mean_rank,mean_metric
+JobBERT-v2,mrr,CosineThreshold,6.8,0.9253333333333333
+JobBERT-v2,mrr,GradientBoosting,3.9,0.9433333333333334
+JobBERT-v2,mrr,LR,3.8,0.9413333333333334
+JobBERT-v2,mrr,LinearSVM,4.4,0.9399999999999998
+JobBERT-v2,mrr,MLP,4.8,0.9313333333333332
+JobBERT-v2,mrr,RBF-SVM,2.5,0.9513333333333331
+JobBERT-v2,mrr,RandomForest,4.9,0.938
+JobBERT-v2,mrr,kNN,4.9,0.9349333333333334

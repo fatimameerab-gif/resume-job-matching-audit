@@ -1,0 +1,17 @@
+encoder,head,test,pass_rate,mean_dscore,flip_rate,kendall_tau,top1_change
+SBERT-MiniLM-L6-v2,cosLR,DIR_down_foreign,0.292,0.0039,0.088,0.8987,0.084
+SBERT-MiniLM-L6-v2,cosLR,DIR_up_copy_job,1.0,0.0583,0.1733,0.88,0.076
+SBERT-MiniLM-L6-v2,cosLR,INV_filler,0.8987,0.0021,0.0227,0.976,0.012
+SBERT-MiniLM-L6-v2,cosLR,INV_punct,0.6987,0.0052,0.04,0.9227,0.056
+SBERT-MiniLM-L6-v2,full,DIR_down_foreign,0.284,0.0065,0.064,0.88,0.088
+SBERT-MiniLM-L6-v2,full,DIR_up_copy_job,0.9987,0.0719,0.1907,0.8773,0.08
+SBERT-MiniLM-L6-v2,full,INV_filler,0.8413,0.0018,0.028,0.976,0.024
+SBERT-MiniLM-L6-v2,full,INV_punct,0.5813,0.0066,0.048,0.904,0.056
+SBERT-mpnet-base-v2,cosLR,DIR_down_foreign,0.412,0.0003,0.076,0.896,0.084
+SBERT-mpnet-base-v2,cosLR,DIR_up_copy_job,0.996,0.046,0.1187,0.8933,0.088
+SBERT-mpnet-base-v2,cosLR,INV_filler,0.768,0.0082,0.0373,0.944,0.04
+SBERT-mpnet-base-v2,cosLR,INV_punct,0.6693,0.0007,0.0573,0.9333,0.052
+SBERT-mpnet-base-v2,full,DIR_down_foreign,0.368,0.0023,0.092,0.88,0.084
+SBERT-mpnet-base-v2,full,DIR_up_copy_job,0.9933,0.057,0.1093,0.8827,0.092
+SBERT-mpnet-base-v2,full,INV_filler,0.7453,0.0079,0.0347,0.9573,0.024
+SBERT-mpnet-base-v2,full,INV_punct,0.5867,0.0007,0.0613,0.9547,0.024

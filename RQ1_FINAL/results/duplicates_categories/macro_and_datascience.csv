@@ -1,0 +1,11 @@
+model,acc_all_pairs,macro_accuracy_over_resume_categories,acc_without_DataScience_jobs,acc_equal_weight_per_job_category
+SBERT-mpnet-base-v2 fine-tuned head,0.931,0.93,0.931,0.93
+JobBERT-v2 fine-tuned head,0.917,0.903,0.92,0.917
+Category classifiers (JobBERT-v2),0.897,0.881,0.898,0.895
+SBERT-MiniLM-L6-v2 fine-tuned head,0.889,0.886,0.894,0.888
+Category classifiers (SBERT-mpnet-base-v2),0.855,0.84,0.859,0.855
+Category classifiers (TF-IDF),0.832,0.805,0.831,0.83
+JobBERT-v2 frozen head,0.825,0.826,0.828,0.83
+TF-IDF head,0.812,0.802,0.819,0.816
+TF-IDF cosine (zero-shot),0.811,0.801,0.815,0.816
+SBERT-mpnet-base-v2 frozen head,0.756,0.737,0.761,0.754

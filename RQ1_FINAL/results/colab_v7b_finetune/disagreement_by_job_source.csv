@@ -1,0 +1,9 @@
+model,job_source,SBERT only,TF-IDF only
+SBERT-MiniLM-L6-v2 fine-tuned head,esco,26,5
+SBERT-MiniLM-L6-v2 fine-tuned head,seek_australia,32,13
+SBERT-MiniLM-L6-v2 frozen head,esco,24,9
+SBERT-MiniLM-L6-v2 frozen head,seek_australia,25,66
+SBERT-mpnet-base-v2 fine-tuned head,esco,30,6
+SBERT-mpnet-base-v2 fine-tuned head,seek_australia,39,8
+SBERT-mpnet-base-v2 frozen head,esco,24,8
+SBERT-mpnet-base-v2 frozen head,seek_australia,23,66

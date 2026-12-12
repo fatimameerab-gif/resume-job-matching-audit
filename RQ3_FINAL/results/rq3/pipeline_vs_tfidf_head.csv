@@ -1,0 +1,52 @@
+model,mrr_per_resume,dMRR,lo,hi
+Hybrid TF-IDF + JobBERT-v2 fine-tuned (RRF),0.9612,0.0756,0.0457,0.1052
+Hybrid TF-IDF + JobBERT-v2 fine-tuned (weighted),0.9653,0.0796,0.0481,0.1136
+Hybrid TF-IDF + JobBERT-v2 frozen (RRF),0.9438,0.0582,0.0313,0.0873
+Hybrid TF-IDF + JobBERT-v2 frozen (weighted),0.9356,0.0499,0.0215,0.079
+Hybrid TF-IDF + SBERT-MiniLM-L6-v2 fine-tuned (RRF),0.9452,0.0595,0.0347,0.0867
+Hybrid TF-IDF + SBERT-MiniLM-L6-v2 fine-tuned (weighted),0.9557,0.07,0.0396,0.1022
+Hybrid TF-IDF + SBERT-MiniLM-L6-v2 frozen (RRF),0.9022,0.0165,-0.0078,0.0408
+Hybrid TF-IDF + SBERT-MiniLM-L6-v2 frozen (weighted),0.9065,0.0208,-0.0011,0.0431
+Hybrid TF-IDF + SBERT-mpnet-base-v2 fine-tuned (RRF),0.9599,0.0742,0.047,0.1023
+Hybrid TF-IDF + SBERT-mpnet-base-v2 fine-tuned (weighted),0.9784,0.0927,0.06,0.1265
+Hybrid TF-IDF + SBERT-mpnet-base-v2 frozen (RRF),0.9076,0.0219,-0.0071,0.0507
+Hybrid TF-IDF + SBERT-mpnet-base-v2 frozen (weighted),0.9058,0.0201,-0.004,0.0455
+Hybrid TF-IDF + bge-base-en-v1.5 fine-tuned (RRF),0.9508,0.0651,0.038,0.0943
+Hybrid TF-IDF + bge-base-en-v1.5 fine-tuned (weighted),0.9619,0.0763,0.044,0.1114
+Hybrid TF-IDF + bge-base-en-v1.5 frozen (RRF),0.9016,0.0159,-0.0119,0.0427
+Hybrid TF-IDF + bge-base-en-v1.5 frozen (weighted),0.8849,-0.0008,-0.0282,0.0247
+Hybrid TF-IDF + e5-base-v2 fine-tuned (RRF),0.9546,0.069,0.0405,0.0994
+Hybrid TF-IDF + e5-base-v2 fine-tuned (weighted),0.9648,0.0791,0.0477,0.1126
+Hybrid TF-IDF + e5-base-v2 frozen (RRF),0.8894,0.0037,-0.0201,0.0282
+Hybrid TF-IDF + e5-base-v2 frozen (weighted),0.8985,0.0128,-0.0026,0.0284
+Hybrid TF-IDF + gte-base fine-tuned (RRF),0.9536,0.068,0.0396,0.0967
+Hybrid TF-IDF + gte-base fine-tuned (weighted),0.9636,0.0779,0.0435,0.1136
+Hybrid TF-IDF + gte-base frozen (RRF),0.9038,0.0182,-0.0014,0.0396
+Hybrid TF-IDF + gte-base frozen (weighted),0.8994,0.0137,-0.0087,0.0364
+JobBERT-v2 fine-tuned cosine,0.966,0.0804,0.0433,0.1173
+JobBERT-v2 fine-tuned head,0.966,0.0804,0.0433,0.1173
+JobBERT-v2 frozen cosine (zero-shot),0.8994,0.0137,-0.0269,0.0538
+JobBERT-v2 frozen head,0.9176,0.0319,-0.0047,0.0704
+SBERT-MiniLM-L6-v2 fine-tuned cosine,0.9319,0.0462,0.008,0.0863
+SBERT-MiniLM-L6-v2 fine-tuned head,0.9319,0.0462,0.0058,0.0882
+SBERT-MiniLM-L6-v2 frozen cosine (zero-shot),0.815,-0.0707,-0.1144,-0.0273
+SBERT-MiniLM-L6-v2 frozen head,0.8445,-0.0411,-0.0825,-0.0014
+SBERT-mpnet-base-v2 fine-tuned cosine,0.9733,0.0876,0.0508,0.1245
+SBERT-mpnet-base-v2 fine-tuned head,0.9763,0.0907,0.0538,0.1273
+SBERT-mpnet-base-v2 frozen cosine (zero-shot),0.8363,-0.0494,-0.0929,-0.0069
+SBERT-mpnet-base-v2 frozen head,0.8688,-0.0169,-0.0564,0.0228
+TF-IDF cosine (zero-shot),0.9092,0.0235,-0.0132,0.0593
+bge-base-en-v1.5 fine-tuned cosine,0.9665,0.0808,0.0467,0.1173
+bge-base-en-v1.5 fine-tuned head,0.9714,0.0857,0.0513,0.1216
+bge-base-en-v1.5 frozen cosine (zero-shot),0.8257,-0.06,-0.105,-0.0168
+bge-base-en-v1.5 frozen head,0.8474,-0.0383,-0.0805,0.004
+e5-base-v2 fine-tuned cosine,0.9638,0.0781,0.0416,0.1176
+e5-base-v2 fine-tuned head,0.9644,0.0787,0.041,0.1185
+e5-base-v2 frozen cosine (zero-shot),0.7935,-0.0922,-0.1337,-0.052
+e5-base-v2 frozen head,0.8168,-0.0689,-0.104,-0.0321
+gte-base fine-tuned cosine,0.949,0.0633,0.0267,0.1033
+gte-base fine-tuned head,0.957,0.0713,0.0365,0.1088
+gte-base frozen cosine (zero-shot),0.8643,-0.0214,-0.0621,0.0182
+gte-base frozen head,0.8709,-0.0148,-0.0542,0.0249
+LSA + tuned RBF-SVM (RQ3),0.9302,0.0446,0.0018,0.0865
+TF-IDF + tuned GradientBoosting (RQ3),0.9287,0.043,-0.0019,0.0886

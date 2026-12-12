@@ -1,0 +1,17 @@
+representation,metric,classifier,mean_rank,mean_metric
+LSA,auc,CosineThreshold,7.0,0.8691600000000002
+LSA,auc,GradientBoosting,6.0,0.8852800000000001
+LSA,auc,LR,3.2,0.91516
+LSA,auc,LinearSVM,3.0,0.915
+LSA,auc,MLP,7.2,0.835
+LSA,auc,RBF-SVM,1.0,0.9315200000000001
+LSA,auc,RandomForest,4.0,0.9010399999999998
+LSA,auc,kNN,4.6,0.9028
+TF-IDF,auc,CosineThreshold,3.8,0.8803599999999999
+TF-IDF,auc,GradientBoosting,1.6,0.91296
+TF-IDF,auc,LR,3.6,0.882
+TF-IDF,auc,LinearSVM,4.0,0.88088
+TF-IDF,auc,MLP,8.0,0.514
+TF-IDF,auc,RBF-SVM,2.0,0.8988400000000001
+TF-IDF,auc,RandomForest,6.0,0.8009599999999999
+TF-IDF,auc,kNN,7.0,0.7332

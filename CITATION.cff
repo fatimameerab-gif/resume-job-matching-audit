@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Is It Matching or Category Recognition? Auditing Weakly Supervised Text Matching, with a Case Study in Resume–Job Fit"
+version: "3.0"
+authors:
+  - family-names: Fatima
+    given-names: Meerab
+  - family-names: Ahmed
+    given-names: Hassan
+  - family-names: Saremi
+    given-names: Shahrzad
+  - family-names: Shibl
+    given-names: Rania
+  - family-names: Nguyen
+    given-names: Thanh Thi
+license: MIT
+repository-code: "https://github.com/fatimameerab-gif/resume-job-matching-audit"

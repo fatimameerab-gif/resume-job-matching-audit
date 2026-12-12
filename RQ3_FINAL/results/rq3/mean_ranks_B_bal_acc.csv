@@ -1,0 +1,17 @@
+representation,metric,classifier,mean_rank,mean_metric
+LSA,bal_acc,CosineThreshold,7.15,0.746
+LSA,bal_acc,GradientBoosting,5.55,0.7822500000000001
+LSA,bal_acc,LR,3.15,0.8174999999999999
+LSA,bal_acc,LinearSVM,2.7,0.8240000000000001
+LSA,bal_acc,MLP,7.05,0.6914999999999998
+LSA,bal_acc,RBF-SVM,2.35,0.8305
+LSA,bal_acc,RandomForest,4.0,0.8074999999999999
+LSA,bal_acc,kNN,4.05,0.80725
+TF-IDF,bal_acc,CosineThreshold,2.4,0.8412499999999999
+TF-IDF,bal_acc,GradientBoosting,1.6,0.8504999999999999
+TF-IDF,bal_acc,LR,3.775,0.8147500000000001
+TF-IDF,bal_acc,LinearSVM,4.45,0.808
+TF-IDF,bal_acc,MLP,8.0,0.48200000000000004
+TF-IDF,bal_acc,RBF-SVM,3.1,0.82575
+TF-IDF,bal_acc,RandomForest,5.675,0.7587499999999999
+TF-IDF,bal_acc,kNN,7.0,0.654

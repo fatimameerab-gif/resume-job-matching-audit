@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+private/
+*PRIVATE*
+data/UpdatedResumeDataSet.csv
+data/data_science_job_postings_672.csv
+*.bak

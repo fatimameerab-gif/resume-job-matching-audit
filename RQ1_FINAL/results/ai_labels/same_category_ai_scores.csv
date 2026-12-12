@@ -1,0 +1,162 @@
+item_id,resume_id,resume_category,ai_score,ai_fit_binary,ai_reason
+S001,56,Civil Engineer,1,1,"civil QA/QC engineer vs civil principal (design management, transport): civil overlap, level gap"
+S002,10,HR,0,0,HR/finance fresher vs HR systems (HRIS) specialist
+S003,2,Data Science,1,1,"EEE fresher python/DL interest vs retail data scientist: skills overlap, experience not evidenced"
+S004,115,DevOps Engineer,0,0,global test manager vs security DevOps engineer 3+ yrs
+S005,17,HR,1,1,"psychology/HR intern vs experienced HR officer: HR yes, experience gap"
+S006,165,Testing,2,1,jr testing engineer 24 months vs software tester
+S007,100,Operations Manager,1,1,"banking ops manager vs facility services ops manager: ops management overlap, domain gap"
+S008,109,DevOps Engineer,2,1,cloud ops/devops architect vs devops engineer in Microsoft cloud migrations
+S009,163,Testing,0,0,testing/QC engineer (industrial) vs financial services UAT manager
+S010,124,Database,2,1,DBA with SQL Server + Oracle vs SQL Server DBA
+S011,113,DevOps Engineer,0,0,IT project/test manager vs .NET/Azure devops engineer
+S012,33,Arts,0,0,drawing teacher vs sound artist
+S013,49,Sales,1,1,"sales manager (4 months) vs technical sales rep: sales yes, technical selling not evidenced"
+S014,24,Advocate,1,1,"Indian litigation advocate vs Australian in-house commercial counsel 5-10 yrs: legal overlap, specialty/jurisdiction gap"
+S015,79,Business Analyst,1,1,"business analyst (~2 yrs) vs highly experienced BA: role matches, level gap"
+S016,87,Automation Testing,0,0,software test automation vs production automation technician
+S017,77,Business Analyst,1,1,"business analyst vs cadastre BA 7-10 yrs: BA yes, domain/years gap"
+S018,136,Hadoop,2,1,hadoop dev vs spark/scala/hive big data pipelines
+S019,20,Advocate,1,1,"Indian advocate vs insurance litigation lawyer Sydney: legal overlap, jurisdiction/specialism gap"
+S020,8,Data Science,1,1,"data science 6 months (ML/NLP/python/SQL) vs lead analytics/ML: skills match, seniority gap"
+S021,74,Java Developer,1,1,"java dev vs java dev Kafka/GCP greenfield: java yes, Kafka/cloud not evidenced"
+S022,40,Mechanical Engineer,1,1,"mechanical application/pre-sales engineer vs electromechanical design engineer: mechanical overlap, design/electrical not evidenced"
+S023,92,Automation Testing,0,0,software automation tester vs production automation engineer
+S024,9,Data Science,1,1,"data scientist (ML/BI) vs data analyst adobe analytics: analytics overlap, Adobe Analytics absent"
+S025,57,Civil Engineer,1,1,"civil site engineer vs civil engineer technical/delivery specialist: civil yes, design/technical specialism not evidenced"
+S026,81,SAP Developer,1,1,"SAP BODS/BO dev (<1 yr) vs SAP ABAP dev: SAP overlap, ABAP absent"
+S027,71,Java Developer,1,1,"java J2EE web dev vs java dev Kafka/GCP data extraction: java yes, stack gap"
+S028,14,HR,0,0,HR BBA fresher with no HR experience vs HR business partner
+S029,156,Blockchain,1,1,"salesforce/blockchain-skilled student vs blockchain developer: skill listed, no blockchain project"
+S030,76,Business Analyst,2,1,"business analyst (requirements, gap analysis) vs business analyst"
+S031,164,Testing,0,0,electronics quality engineer vs C#/Selenium automation test analyst
+S032,140,Hadoop,2,1,hadoop dev 37 months python/java vs big data engineer pipelines
+S033,53,Health and fitness,0,0,gym management vs health and safety officer
+S034,134,Database,1,1,"oracle DBA with python/R ML cert vs hospital data analyst: data overlap, analyst experience not evidenced"
+S035,16,HR,0,0,finance/MBA vs truss manufacturing
+S036,141,Hadoop,1,1,"hadoop/spark dev vs sales-marketing data mining analyst: data overlap, analytics consulting gap"
+S037,129,Database,2,1,oracle DBA 4 yrs vs database developer definition
+S038,72,Java Developer,1,1,java full stack dev (junior) vs senior java dev API/integration: seniority gap
+S039,51,Health and fitness,2,1,group fitness instructor with exercise-physiology MS vs entry-level personal trainer role (cert 3/4 not shown)
+S040,26,Advocate,0,0,LLB student/journalist vs planning/environment lawyer 3-6 yrs
+S041,68,Java Developer,1,1,"java dev (~1-2 yrs) vs core java EFX low-latency dev: java yes, domain/low-latency gap"
+S042,127,Database,1,1,"DBA vs database designer: DB overlap, logical design/data modelling not evidenced"
+S043,41,Mechanical Engineer,2,1,mechanical BE with CNC/CAD at Tata Motors vs mechanical engineering technician
+S044,67,Java Developer,1,1,"junior java dev vs senior java API dev: stack match, seniority gap"
+S045,105,Python Developer,1,1,"python dev fresher (ME) vs python dev Linux/mentoring: python yes, experience thin"
+S046,110,DevOps Engineer,0,0,student java/FPGA vs senior DevOps cloud automation engineer
+S047,161,Testing,0,0,electrical testing engineer vs java automation QA tester
+S048,58,Civil Engineer,1,1,"civil engineer (building/villas) vs civil land development/subdivision: civil yes, land development not evidenced"
+S049,121,PMO,2,1,PMO reporting/risk/governance competencies vs PMO quality officer
+S050,145,ETL Developer,2,1,Talend/Informatica ETL data warehouse dev vs SQL ETL developer DW project
+S051,12,HR,0,0,HR operations fresher vs experienced HR analyst (dashboards)
+S052,42,Mechanical Engineer,0,0,mechanical student association president vs senior mechanical engineer 8+ yrs hydrocarbons
+S053,144,ETL Developer,2,1,Informatica/Oracle ETL dev 36 months vs SQL ETL developer DW
+S054,143,ETL Developer,2,1,Informatica/Oracle ETL dev vs SQL ETL developer DW
+S055,91,Automation Testing,0,0,software tester vs production automation technician
+S056,13,HR,1,1,"HR (sparse, economics grad) vs entry-level HR business partner for trainers: HR overlap, little evidence"
+S057,122,PMO,2,1,PMO professional (10 yrs) vs PMO project coordinator
+S058,98,Electrical Engineering,0,0,electrical engineer 1.3 yrs vs senior RPEQ electrical engineer 15 yrs: qualification/seniority far apart
+S059,62,Java Developer,1,1,"jr java dev 6 months vs senior java8 payments dev: stack match, seniority gap"
+S060,83,SAP Developer,1,1,"SAP HANA dev vs SAP ABAP developer: SAP overlap, ABAP absent"
+S061,43,Mechanical Engineer,2,1,"mechanical design engineer (pressure vessels, conveyors, 3D CAD) vs mechanical engineer mining/materials handling"
+S062,96,Electrical Engineering,2,1,electrical engineer (project electrical design) vs electrical engineers definition
+S063,148,DotNet Developer,1,1,".NET fresher (C#/ASP.NET/SQL) vs full stack .NET dev: stack match, experience/AWS/front-end frameworks thin"
+S064,63,Java Developer,1,1,"java dev 17 months (J2EE/Spring/Hibernate) vs full stack java dev: backend match, front-end not evidenced"
+S065,99,Operations Manager,0,0,banking billing ops manager vs arborist/landscaping ops manager
+S066,142,ETL Developer,2,1,Informatica ETL/DW dev vs data engineer definition
+S067,82,SAP Developer,2,1,SAP BO/HANA views dev (36 months HANA) vs SAP HANA specialist
+S068,75,Business Analyst,2,1,business analyst (BRD/FSD) vs BA for SharePoint web portal
+S069,116,Network Security Engineer,1,1,"multi-vendor firewall engineer vs senior Palo Alto security engineer: security overlap, Palo Alto/senior lead not evidenced"
+S070,147,DotNet Developer,1,1,".NET dev 24 months vs .NET Angular dev: .NET yes, Angular/security clearance not evidenced"
+S071,146,ETL Developer,2,1,Informatica ETL dev vs data engineer definition (DW/pipelines)
+S072,89,Automation Testing,0,0,software test automation vs production automation engineer
+S073,50,Health and fitness,2,1,level 3 personal trainer vs personal trainer
+S074,21,Advocate,0,0,Indian tax/litigation advocate <1 yr vs Australian commercial/property lawyer 3+ yrs
+S075,111,DevOps Engineer,1,1,"junior-mid devops engineer vs expert devops web hosting/3rd-level support: stack match, expertise level gap"
+S076,55,Health and fitness,1,1,"wellness/nutrition coach vs gym floor group fitness instructor: fitness coaching overlap, instructing not evidenced"
+S077,25,Advocate,1,1,"Indian advocate vs migration and litigation lawyer (Australia): litigation overlap, migration/jurisdiction gap"
+S078,104,Python Developer,1,1,python dev fresher (thin evidence) vs python dev Linux/mentoring
+S079,101,Operations Manager,1,1,"operations manager (insurance brokers, ERP) vs operations manager digital bureau: role matches, domain/shift service delivery gap"
+S080,45,Sales,1,1,"car dealership sales manager vs telecom sales consultant: sales overlap, telecom/Siebel absent"
+S081,97,Electrical Engineering,0,0,"electrical fresher (solar installs) vs senior electrical engineer (degree, depth, business development)"
+S082,120,Network Security Engineer,1,1,"network engineer (Cisco routing/switching/firewall) vs senior network engineer designer: overlap, design/WAN-optimiser/seniority gap"
+S083,28,Advocate,1,1,"law graduate in courts vs property paralegal (proven property experience): legal overlap, property/paralegal experience absent"
+S084,135,Hadoop,2,1,hadoop/spark/SQL dev vs data engineer integrating data sets and warehouse performance
+S085,160,Testing,0,0,student java/android vs ICT QA manager
+S086,131,Database,1,1,"MS SQL DBA vs senior MS SQL DBA AWS migration: core match, seniority/AWS gap"
+S087,34,Arts,0,0,karate/fitness trainer vs drawing artist
+S088,107,Python Developer,0,0,engineering student vs industrial mobile device software developer
+S089,18,HR,2,1,HR/admin MBA vs entry-level safety HR officer role (kick-start career)
+S090,15,HR,1,1,"MBA HR assistant (sparse) vs payroll and HR officer: HR overlap, payroll not evidenced"
+S091,139,Hadoop,1,1,"hadoop dev python/hive vs solid data engineer 5 yrs AWS/Cloudera/Spark: skills overlap, experience/AWS gap"
+S092,86,SAP Developer,2,1,SAP ABAP/OData architect vs SAP ABAP OData consultant
+S093,47,Sales,1,1,"sales and marketing vs medical device sales rep: sales overlap, medical sector absent"
+S094,46,Sales,1,1,"sales manager (finance sales, 36 months) vs technical sales representative: sales yes, technical insight not evidenced"
+S095,32,Arts,0,0,arts business development head vs circus artist
+S096,112,DevOps Engineer,1,1,".NET/cloud project lead vs cloud devops engineer: cloud overlap, devops/CI-CD not evidenced"
+S097,0,Data Science,1,1,"data science associate (ML/Python/SQL) vs senior credit-risk data analyst: analytics overlap, credit risk absent"
+S098,60,Civil Engineer,1,1,"civil site engineer vs civil engineering worker (site prep): related domain, different role level"
+S099,1,Data Science,1,1,"data scientist <1 yr vs digital marketing analytics modelling 1-4 yrs: skills overlap, marketing/SQL thin"
+S100,59,Civil Engineer,2,1,"civil engineer (diploma, site projects, AutoCAD) vs design-and-construct civil engineer"
+S101,130,Database,1,1,"DBA vs database designer: DB overlap, logical design/data modelling not evidenced"
+S102,155,Blockchain,2,1,"blockchain engineer (Solidity, smart contracts) vs blockchain developer"
+S103,118,Network Security Engineer,1,1,"network security engineer (firewall/VPN, 24 months) vs network security consultant SME incl. load balancing: overlap, SME/load balancing not evidenced"
+S104,11,HR,1,1,"HR payroll/compliance vs HR systems (HRIS) specialist: HR overlap, HRIS not evidenced"
+S105,154,Blockchain,1,1,"blockchain developer 6 months vs blockchain architect: overlap, architecture level not evidenced"
+S106,7,Data Science,0,0,data science (ML/GCP) vs Oracle utilities data migration scripting analyst
+S107,78,Business Analyst,2,1,"senior BA (RPA, UAT) vs cadastre BA (requirements, UAT coordination)"
+S108,69,Java Developer,1,1,"java/VB dev vs java dev Kafka/GCP greenfield: java yes, Kafka/cloud not evidenced"
+S109,29,Advocate,0,0,law fresher vs legal counsel 5-10 yrs
+S110,95,Electrical Engineering,1,1,"navy electrical diploma 10 yrs vs electrical engineer utilities: electrical overlap, degree/engineering role not evidenced"
+S111,39,Web Designing,2,1,web/graphics designer HTML/CSS/JS 24 months vs web developer standards-compliant sites
+S112,3,Data Science,2,1,"data science consultant (retail analytics, python/R/SQL) vs digital marketing analytics modelling 1-4 yrs"
+S113,114,DevOps Engineer,1,1,"IT project manager (php/devops methodology) vs devops engineer: overlap in methodology, hands-on CI/CD tooling not evidenced"
+S114,128,Database,1,1,"MySQL DBA vs web app developer/database analyst: DB overlap, application development not evidenced"
+S115,88,Automation Testing,1,1,"automation/electrical engineer (commissioning) vs automation engineer: related, design/development not evidenced"
+S116,65,Java Developer,1,1,"java dev 21 months vs senior software engineer cloud/k8s/nosql: java yes, seniority/stack gap"
+S117,54,Health and fitness,1,1,"nutritionist/health coach (sports science PG) vs personal trainer: fitness overlap, PT certification not evidenced"
+S118,125,Database,1,1,"SQL/Oracle DBA vs database designer: DB overlap, design not evidenced"
+S119,133,Database,2,1,oracle DBA 4 yrs vs database administrator for client management system
+S120,103,Python Developer,1,1,"python/AS400 dev vs python dev 3+ yrs AWS Lambda/API: python overlap, AWS/API experience not evidenced"
+S121,38,Web Designing,2,1,web designer/developer vs web designer definition
+S122,27,Advocate,1,1,"advocate (banking legal consultancy/litigation) vs conveyancing paralegal: legal overlap, conveyancing absent"
+S123,35,Arts,0,0,assistant professor (drawing grade only) vs video artist
+S124,137,Hadoop,1,1,"hadoop/spark/tableau dev vs sales-marketing data mining analyst: data overlap, analytics consulting gap"
+S125,61,Civil Engineer,2,1,civil site engineer BE vs civil engineering technician
+S126,80,Business Analyst,1,1,"business analyst (IT ops/MIS, dashboards) vs retail BA 5+ yrs tech background: BA yes, tech discovery/seniority gap"
+S127,94,Electrical Engineering,1,1,"electrical project engineer vs railway signalling electrical engineer: electrical overlap, signalling absent"
+S128,153,DotNet Developer,1,1,".NET dev 15 months vs senior .NET contractor (analysis/design/mentoring): stack match, seniority gap"
+S129,30,Arts,0,0,MBA/B.Tech trainer vs painter
+S130,150,DotNet Developer,1,1,".NET dev (~1 yr) vs mid-level .NET MVC full stack 3+ yrs: stack match, experience gap"
+S131,73,Java Developer,1,1,"junior java web dev (6 months) vs java dev 5+ yrs insurance/banking: stack match, experience gap"
+S132,152,DotNet Developer,1,1,".NET trainee (MVC/jQuery) vs senior angular .NET core dev: .NET yes, Angular/core/senior absent"
+S133,36,Web Designing,1,1,"web designer (AngularJS/JS) vs java web dev: front-end overlap, java absent"
+S134,138,Hadoop,1,1,"hadoop/spark dev vs sales-marketing data mining analyst: data overlap, analytics consulting gap"
+S135,52,Health and fitness,2,1,fitness trainer cum team leader vs personal trainer
+S136,5,Data Science,1,1,"data science fresher vs survey data analyst (cleaning/coding): data skills overlap, experience thin"
+S137,22,Advocate,0,0,advocate <1 yr (no detail) vs insurance litigation lawyer
+S138,37,Web Designing,1,1,"PHP/CodeIgniter web dev vs J2EE web developer: web dev overlap, Java EE absent"
+S139,4,Data Science,1,1,"data science intern (python/SQL) vs commercial data/BI analyst: skills overlap, BI/commercial not evidenced"
+S140,102,Operations Manager,1,1,"engineering operations manager vs property facilities operations manager: ops mgmt overlap, facilities domain absent"
+S141,151,DotNet Developer,0,0,.NET dev vs cloud software developer: cloud/microservices not evidenced
+S142,48,Sales,1,1,"sales manager (property/payments sales) vs technical sales rep in chemicals: sales overlap, chemicals technical insight absent"
+S143,106,Python Developer,0,0,python/django web dev vs industrial mobile device software dev
+S144,70,Java Developer,1,1,"java web dev 14 months (Spring/Hibernate/JSP) vs Jira upgrade/workflow full stack dev: dev overlap, Jira/security clearance not evidenced"
+S145,159,Testing,1,1,"electrical testing engineer vs software tester (public safety agency): testing overlap, software testing not evidenced"
+S146,119,Network Security Engineer,2,1,senior network security analyst multi-vendor firewalls (Palo Alto/Checkpoint/Cisco) vs multi-vendor security delivery lead
+S147,66,Java Developer,1,1,"java dev (spring/hibernate/jsf) vs senior java FX developer: java yes, senior/FX gap"
+S148,6,Data Science,2,1,data scientist (ML/Python/R/Tableau) vs advanced analytics/predictive modelling role
+S149,158,Blockchain,1,1,"blockchain developer vs blockchain architect: overlap, architecture level not evidenced"
+S150,123,PMO,2,1,senior manager PMO vs PMO quality/methodology role
+S151,126,Database,1,1,"lead SQL Server DBA vs developer/database analyst for web apps: DB overlap, application development not evidenced"
+S152,19,HR,0,0,CS fresher (java/dbms basics) vs university HR administration officer
+S153,162,Testing,0,0,electronics testing engineer vs functional test manager 12+ yrs
+S154,23,Advocate,0,0,"junior advocate (litigation, Telangana) vs in-house legal counsel 5-10 yrs commercial/privacy"
+S155,117,Network Security Engineer,1,1,"CCNA/CCNA Security network engineer vs level 2 network engineer: network overlap, L2 support experience not evidenced"
+S156,31,Arts,1,1,"fine arts lecturer (painting MFA) vs video artist: fine arts overlap, video/animation not evidenced"
+S157,44,Mechanical Engineer,1,1,"mechanical design engineer (AutoCAD/SolidWorks) vs mechanical engineer mining/materials handling: mechanical design overlap, mining domain absent"
+S158,64,Java Developer,1,1,"java dev (~1 yr) vs core java FX low-latency dev: java yes, low-latency/domain gap"
+S159,84,SAP Developer,1,1,"ABAP dev (reports, smartforms) vs SAP ABAP OData consultant: ABAP yes, OData/SEGW not evidenced"
+S160,132,Database,0,0,oracle lead DBA vs hospital foundation data analyst
+S161,149,DotNet Developer,2,1,.NET MVC/Angular dev vs mid-level full stack .NET dev

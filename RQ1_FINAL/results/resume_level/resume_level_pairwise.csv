@@ -1,0 +1,16 @@
+model_a,model_b,n_unique_test_resumes,acc_a,acc_b,diff,ci_lo,ci_hi,p_signflip,resumes_a_better,resumes_b_better,resumes_tied,p_holm
+SBERT-mpnet-base-v2 fine-tuned head,TF-IDF head,135,0.9313,0.8007,0.1306,0.0945,0.1661,0.0,70,8,57,0.0007
+SBERT-MiniLM-L6-v2 fine-tuned head,TF-IDF head,135,0.8886,0.8007,0.0879,0.0574,0.1189,0.0,59,14,62,0.0007
+JobBERT-v2 fine-tuned head,TF-IDF head,135,0.9149,0.8007,0.1141,0.0821,0.1465,0.0,66,11,58,0.0007
+JobBERT-v2 frozen head,TF-IDF head,135,0.8258,0.8007,0.0251,-0.0134,0.0631,0.2131,46,34,55,0.8284
+SBERT-mpnet-base-v2 frozen head,TF-IDF head,135,0.7484,0.8007,-0.0523,-0.0949,-0.01,0.0178,33,58,44,0.1068
+SBERT-MiniLM-L6-v2 frozen head,TF-IDF head,135,0.7373,0.8007,-0.0635,-0.1045,-0.0239,0.0026,24,62,49,0.0234
+TF-IDF cosine (zero-shot),TF-IDF head,135,0.8077,0.8007,0.007,-0.0272,0.0411,0.6974,40,35,60,0.8284
+Category classifiers (SBERT-mpnet-base-v2),TF-IDF head,135,0.8572,0.8007,0.0564,0.0171,0.0959,0.0066,52,29,54,0.0528
+Category classifiers (JobBERT-v2),TF-IDF head,135,0.8956,0.8007,0.0949,0.0576,0.1337,0.0,61,20,54,0.0007
+Category classifiers (TF-IDF),TF-IDF head,135,0.8249,0.8007,0.0241,-0.0167,0.0651,0.2488,52,39,44,0.8284
+SBERT-mpnet-base-v2 fine-tuned head,Category classifiers (SBERT-mpnet-base-v2),135,0.9313,0.8572,0.0742,0.0457,0.103,0.0,47,14,74,0.0007
+SBERT-mpnet-base-v2 fine-tuned head,Category classifiers (TF-IDF),135,0.9313,0.8249,0.1065,0.07,0.1435,0.0,59,18,58,0.0007
+JobBERT-v2 fine-tuned head,Category classifiers (JobBERT-v2),135,0.9149,0.8956,0.0193,-0.0104,0.0481,0.2071,33,23,79,0.8284
+SBERT-mpnet-base-v2 fine-tuned head,Category classifiers (JobBERT-v2),135,0.9313,0.8956,0.0357,0.0086,0.0617,0.0091,34,15,86,0.0637
+JobBERT-v2 fine-tuned head,SBERT-mpnet-base-v2 fine-tuned head,135,0.9149,0.9313,-0.0165,-0.0391,0.0049,0.1493,13,20,102,0.7467

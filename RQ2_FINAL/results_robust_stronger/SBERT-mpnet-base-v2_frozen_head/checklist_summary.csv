@@ -1,0 +1,5 @@
+model,test,n_pairs,n_resumes,passes,pass_rate,ci_lo,ci_hi,pass_rate_fixed_tol_0p02,mean_dscore_z,tolerance
+SBERT-mpnet-base-v2 frozen head,DIR_down_foreign,250,135,96,0.384,0.319,0.447,0.384,0.008,sign
+SBERT-mpnet-base-v2 frozen head,DIR_up_copy_job,750,135,740,0.987,0.976,0.995,0.987,0.31,sign
+SBERT-mpnet-base-v2 frozen head,INV_filler,750,135,528,0.704,0.64,0.767,0.78,0.045,0.1 x SD
+SBERT-mpnet-base-v2 frozen head,INV_punct,750,135,400,0.533,0.476,0.592,0.613,0.004,0.1 x SD

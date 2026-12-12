@@ -1,0 +1,4 @@
+representation,n_seeds,mean_test_pairs_per_seed,total_test_pair_evals,acc_mean,acc_sd,acc_ci_lo,acc_ci_hi,bal_acc_mean,bal_acc_sd,bal_acc_ci_lo,bal_acc_ci_hi,auc_mean,auc_sd,auc_ci_lo,auc_ci_hi,acc_pooled,acc_pooled_cluster_ci_lo,acc_pooled_cluster_ci_hi
+BM25,20,68.4,1368,0.5938,0.0445,0.5729,0.6146,0.5609,0.0311,0.5463,0.5754,0.5956,0.0297,0.5817,0.6096,0.5936,0.564,0.625
+LSA (TruncatedSVD-100d),20,68.4,1368,0.65,0.0528,0.6253,0.6747,0.7217,0.04,0.703,0.7405,0.9071,0.0501,0.8837,0.9305,0.6484,0.6098,0.6871
+TF-IDF,20,68.4,1368,0.8432,0.0393,0.8248,0.8615,0.8154,0.0518,0.7912,0.8397,0.9042,0.0418,0.8847,0.9238,0.8428,0.8193,0.8658

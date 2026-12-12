@@ -1,0 +1,11 @@
+,JobBERT-v2 fine-tuned head,JobBERT-v2 frozen head,SBERT-MiniLM-L6-v2 fine-tuned head,SBERT-MiniLM-L6-v2 frozen head,SBERT-mpnet-base-v2 fine-tuned head,SBERT-mpnet-base-v2 frozen head,TF-IDF head,bge-base-en-v1.5 frozen head,e5-base-v2 frozen head,gte-base frozen head
+JobBERT-v2 fine-tuned head,1.0,0.1296,0.8868,0.0,1.0,0.0,0.0141,0.0,0.0,0.0
+JobBERT-v2 frozen head,0.1296,1.0,0.9527,0.0029,0.3565,0.0988,0.9993,0.0066,0.0,0.1212
+SBERT-MiniLM-L6-v2 fine-tuned head,0.8868,0.9527,1.0,0.0,0.9895,0.001,0.5728,0.0,0.0,0.0014
+SBERT-MiniLM-L6-v2 frozen head,0.0,0.0029,0.0,1.0,0.0,0.9895,0.0398,1.0,0.7003,0.9825
+SBERT-mpnet-base-v2 fine-tuned head,1.0,0.3565,0.9895,0.0,1.0,0.0,0.0638,0.0,0.0,0.0
+SBERT-mpnet-base-v2 frozen head,0.0,0.0988,0.001,0.9895,0.0,1.0,0.4613,0.998,0.1059,1.0
+TF-IDF head,0.0141,0.9993,0.5728,0.0398,0.0638,0.4613,1.0,0.0741,0.0,0.5167
+bge-base-en-v1.5 frozen head,0.0,0.0066,0.0,1.0,0.0,0.998,0.0741,1.0,0.5541,0.9961
+e5-base-v2 frozen head,0.0,0.0,0.0,0.7003,0.0,0.1059,0.0,0.5541,1.0,0.0857
+gte-base frozen head,0.0,0.1212,0.0014,0.9825,0.0,1.0,0.5167,0.9961,0.0857,1.0

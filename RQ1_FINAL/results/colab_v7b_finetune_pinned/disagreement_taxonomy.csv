@@ -1,0 +1,9 @@
+model,kind,SBERT only,TF-IDF only
+SBERT-MiniLM-L6-v2 fine-tuned head,positive pair,49,20
+SBERT-MiniLM-L6-v2 fine-tuned head,random_other_category,51,22
+SBERT-MiniLM-L6-v2 frozen head,positive pair,40,42
+SBERT-MiniLM-L6-v2 frozen head,random_other_category,45,93
+SBERT-mpnet-base-v2 fine-tuned head,positive pair,57,15
+SBERT-mpnet-base-v2 fine-tuned head,random_other_category,59,12
+SBERT-mpnet-base-v2 frozen head,positive pair,40,32
+SBERT-mpnet-base-v2 frozen head,random_other_category,43,93

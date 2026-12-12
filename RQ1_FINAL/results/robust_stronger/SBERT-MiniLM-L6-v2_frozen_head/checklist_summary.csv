@@ -1,0 +1,5 @@
+model,test,n_pairs,n_resumes,passes,pass_rate,ci_lo,ci_hi,pass_rate_fixed_tol_0p02,mean_dscore_z,tolerance
+SBERT-MiniLM-L6-v2 frozen head,DIR_down_foreign,250,135,69,0.276,0.213,0.343,0.276,0.038,sign
+SBERT-MiniLM-L6-v2 frozen head,DIR_up_copy_job,750,135,747,0.996,0.991,1.0,0.996,0.384,sign
+SBERT-MiniLM-L6-v2 frozen head,INV_filler,750,135,605,0.807,0.753,0.858,0.853,0.012,0.1 x SD
+SBERT-MiniLM-L6-v2 frozen head,INV_punct,750,135,401,0.535,0.485,0.586,0.621,0.038,0.1 x SD

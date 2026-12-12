@@ -1,0 +1,3 @@
+# RQ2: robustness to lexical variation and source change
+Result tables for RQ2 (ESCO synonyms, typos, reordering, abbreviation lexicon, CheckList, cross-source test, name-swap probe): `results_rq2/`, `results_robust_stronger/`, `results_paraphrase_robust/`.
+The scripts share data and modules with RQ1, so they live in `../RQ1_FINAL/` and are run from there: `rq2_cross_source.py`, `rq2_name_swap_report.py`, `rq2_paraphrase_cpu.py`, `rq2_robustness_stronger_cpu.py`, `robust_suite.py`, `checklist_suite.py`. The paraphrase test comes from an earlier run (see `../notebooks/README.md`). All ratings in this study are LLM ratings; there were no human participants.

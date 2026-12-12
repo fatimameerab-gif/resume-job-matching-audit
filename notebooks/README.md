@@ -1,0 +1,3 @@
+# Kaggle notebooks (outputs removed)
+- `kaggle_run_A_*.ipynb`, `kaggle_run_B_*.ipynb`: the two final GPU runs (v5 data; five seeds). They read a **private** Kaggle dataset with the resume texts, which is not published; build your own by running `restore_texts.py` and uploading the result as a private dataset.
+- `earlier_runs/`: notebooks of earlier runs (SPLADE, scalability/cost, Djinni benchmark, MNRL recipe). They ran on an earlier data version and were **not repeated** on the final data. The paper uses only their cost and Djinni measurements, and says so. The MNRL recipe and SPLADE accuracy are not reported in the paper.

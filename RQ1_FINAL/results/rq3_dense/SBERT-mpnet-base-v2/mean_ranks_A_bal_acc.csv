@@ -1,0 +1,9 @@
+representation,metric,classifier,mean_rank,mean_metric
+SBERT-mpnet-base-v2,bal_acc,CosineThreshold,6.9,0.6990000000000001
+SBERT-mpnet-base-v2,bal_acc,GradientBoosting,6.7,0.7110000000000001
+SBERT-mpnet-base-v2,bal_acc,LR,2.6,0.7839999999999999
+SBERT-mpnet-base-v2,bal_acc,LinearSVM,2.7,0.7819999999999999
+SBERT-mpnet-base-v2,bal_acc,MLP,5.1,0.7449999999999999
+SBERT-mpnet-base-v2,bal_acc,RBF-SVM,2.2,0.7870000000000001
+SBERT-mpnet-base-v2,bal_acc,RandomForest,4.9,0.734
+SBERT-mpnet-base-v2,bal_acc,kNN,4.9,0.758
