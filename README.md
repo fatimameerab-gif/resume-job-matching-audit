@@ -77,7 +77,7 @@ GPU results come from two Kaggle T4 runs in a pinned environment (Python 3.13.16
 
 ## Ethics and AI use
 
-No human participants took part; only public data was used and no formal ethics approval was sought. All ratings (label audit, checks) were produced by an LLM (Claude Sonnet 5.5). Claude (Anthropic) was also used for code correction and manuscript editing, as disclosed in the paper. This is a research benchmark, not a hiring tool.
+No human participants took part; only public data was used and no formal ethics approval was sought. All ratings (label audit, checks) were produced by an LLM (Claude Sonnet 5.5).An AI assistant (Claude, Anthropic) was used to help identify and correct issues in the analysis code and to polish the authors' written text as disclosed in the paper. This is a research benchmark, not a hiring tool.
 
 ## Citation
 
