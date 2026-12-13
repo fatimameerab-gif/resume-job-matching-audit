@@ -29,7 +29,7 @@ def main():
         rtr = tr.drop_duplicates("resume_id"); jtr = tr.drop_duplicates("job_id"); tres = te.drop_duplicates("resume_id")
         # --- scoring functions: each returns a (n_test_resumes x n_candidates) score matrix
         scorers = {}
-        tv = TfidfVectorizer(sublinear_tf=True, min_df=2).fit(pd.concat([rtr.resume_text, jtr.job_text])); scorers["TF-IDF cosine"] = (tv.transform(tres.resume_text) @ tv.transform(cj_t).T).toarray()
+        tv = TfidfVectorizer(max_features=3000, ngram_range=(1, 2), stop_words="english").fit(pd.concat([tr.resume_text, tr.job_text])); scorers["TF-IDF cosine"] = (tv.transform(tres.resume_text) @ tv.transform(cj_t).T).toarray()
         for e, M in E.items():
             U = np.vstack([M[sha(t)] for t in tres.resume_text]); V = np.vstack([M[sha(t)] for t in cj_t]); scorers[f"{e} frozen cosine"] = U @ V.T
         classes = sorted(set(d.resume_category) | set(d.job_category) | set(jc))
