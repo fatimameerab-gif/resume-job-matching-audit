@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.13-blue.svg)
 ![Status](https://img.shields.io/badge/paper-under%20review%20at%20ACM%20TKDD-orange.svg)
-![Release](https://img.shields.io/badge/release-v3.0-informational.svg)
+![Release](https://img.shields.io/badge/release-v3.1-informational.svg)
 ![Resume texts](https://img.shields.io/badge/resume%20texts-not%20included-red.svg)
 
 **Meerab Fatima · Hassan Ahmed · Shahrzad Saremi · Rania Shibl · Thanh Thi Nguyen**
@@ -77,7 +77,7 @@ GPU results come from two Kaggle T4 runs in a pinned environment (Python 3.13.16
 
 ## Ethics and AI use
 
-No human participants took part; only public data was used and no formal ethics approval was sought. All ratings (label audit, checks) were produced by an LLM (Claude Sonnet 5.5).An AI assistant (Claude, Anthropic) was used to help identify and correct issues in the analysis code and to polish the authors' written text as disclosed in the paper. This is a research benchmark, not a hiring tool.
+No human participants took part; only public data was used and no formal ethics approval was sought. All ratings (label audit, checks) were produced by an LLM (Claude Sonnet 5.5). Claude (Anthropic) was also used for code correction and manuscript editing, as disclosed in the paper. This is a research benchmark, not a hiring tool.
 
 ## Citation
 
@@ -87,7 +87,7 @@ No human participants took part; only public data was used and no formal ethics 
   author  = {Fatima, Meerab and Ahmed, Hassan and Saremi, Shahrzad and Shibl, Rania and Nguyen, Thanh Thi},
   journal = {ACM Transactions on Knowledge Discovery from Data},
   year    = {2026},
-  note    = {Under review. Code release v3.0}
+  note    = {Under review. Code release v3.1}
 }
 ```
 

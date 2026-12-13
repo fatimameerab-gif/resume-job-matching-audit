@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper."
 title: "Is It Matching or Category Recognition? Auditing Weakly Supervised Text Matching, with a Case Study in Resume–Job Fit"
-version: "3.0"
-date-released: "2026-12-12"
-doi: 10.5281/zenodo.25132937
+version: "3.1"
+date-released: "2026-12-13"
+doi: 10.5281/zenodo.25149879
 authors:
   - family-names: Fatima
     given-names: Meerab
