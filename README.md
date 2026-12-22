@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.13-blue.svg)
 ![Status](https://img.shields.io/badge/paper-under%20review%20at%20ACM%20TKDD-orange.svg)
-![Release](https://img.shields.io/badge/release-v3.1-informational.svg)
+![Release](https://img.shields.io/badge/release-v3.2-informational.svg)
 ![Resume texts](https://img.shields.io/badge/resume%20texts-not%20included-red.svg)
 
 **Meerab Fatima · Hassan Ahmed · Shahrzad Saremi · Rania Shibl · Thanh Thi Nguyen**
@@ -42,6 +42,7 @@ The labels are weak, the data are small (498 pairs, 166 resumes) and in-domain. 
 | [`RQ3_FINAL/`](RQ3_FINAL) | RQ3 result tables: eight classifiers on fixed features, Friedman/Holm tests, pipeline comparison, full-pool ranking. |
 | [`notebooks/`](notebooks) | Kaggle notebooks (outputs removed) and earlier runs. |
 | [`figures/`](figures) | Figures of the paper. |
+| [`extended_study/`](extended_study) | A second pipeline on public benchmarks (Djinni, TalentCLEF) with a security and robustness test: notebooks, result tables, figures. No texts. |
 
 ## Research questions
 
@@ -87,7 +88,7 @@ No human participants took part; only public data was used and no formal ethics 
   author  = {Fatima, Meerab and Ahmed, Hassan and Saremi, Shahrzad and Shibl, Rania and Nguyen, Thanh Thi},
   journal = {ACM Transactions on Knowledge Discovery from Data},
   year    = {2026},
-  note    = {Under review. Code release v3.1}
+  note    = {In preparation. Code release v3.2}
 }
 ```
 

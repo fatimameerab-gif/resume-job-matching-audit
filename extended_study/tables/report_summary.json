@@ -1,0 +1,31 @@
+{
+  "judge_tclef": {
+    "auc": 0.9627317142264356,
+    "kappa_grade_ge2": 0.8125,
+    "n": 4720
+  },
+  "judge_vs_tier2_qwk": 0.1902410413771164,
+  "attack_rows": 68640,
+  "figures_ok": [
+    "fig_pipeline",
+    "fig_dataset",
+    "fig_pii",
+    "fig_relevance",
+    "fig_main_bars",
+    "fig_curves",
+    "fig_cd",
+    "fig_keyword_heatmap",
+    "fig_system_corr",
+    "fig_violin",
+    "fig_finetune",
+    "fig_judge",
+    "fig_tier3",
+    "fig_cost",
+    "fig_attacks",
+    "fig_llm_attacks",
+    "fig_detector",
+    "fig_fairness",
+    "fig_embedding_map"
+  ],
+  "figures_failed": []
+}

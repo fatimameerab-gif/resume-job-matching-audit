@@ -1,0 +1,14 @@
+\begin{table}
+\caption{Effectiveness on TalentCLEF dev ES (95\% bootstrap CIs).}
+\label{tab:main_tclef_es}
+\begin{tabular}{lrrrrrrr}
+\toprule
+system & ndcg@10 & ndcg@10\_lo & ndcg@10\_hi & mrr@10 & recall@100 & map & n\_queries \\
+\midrule
+bge-m3 & 0.955 & 0.903 & 1.000 & 1.000 & 0.904 & 0.841 & 10 \\
+TF-IDF & 0.942 & 0.866 & 1.000 & 1.000 & 0.914 & 0.856 & 10 \\
+BM25 & 0.934 & 0.828 & 1.000 & 0.933 & 0.926 & 0.845 & 10 \\
+Qwen3-Emb-0.6B & 0.927 & 0.848 & 1.000 & 0.933 & 0.917 & 0.868 & 10 \\
+\bottomrule
+\end{tabular}
+\end{table}
