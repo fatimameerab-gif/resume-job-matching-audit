@@ -5,8 +5,9 @@
 
 [![License: MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.13-blue.svg)
-![Status](https://img.shields.io/badge/paper-under%20review%20at%20ACM%20TKDD-orange.svg)
+![Status](https://img.shields.io/badge/paper-in%20preparation-orange.svg)
 ![Release](https://img.shields.io/badge/release-v3.2-informational.svg)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25539254.svg)](https://doi.org/10.5281/zenodo.25539254)
 ![Resume texts](https://img.shields.io/badge/resume%20texts-not%20included-red.svg)
 
 **Meerab Fatima · Hassan Ahmed · Shahrzad Saremi · Rania Shibl · Thanh Thi Nguyen**

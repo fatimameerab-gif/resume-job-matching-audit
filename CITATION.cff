@@ -3,7 +3,7 @@ message: "If you use this code, please cite the paper."
 title: "Is It Matching or Category Recognition? Auditing Weakly Supervised Text Matching, with a Case Study in Resume–Job Fit"
 version: "3.2"
 date-released: "2026-12-22"
-doi: 10.5281/zenodo.25149879
+doi: 10.5281/zenodo.25539254
 authors:
   - family-names: Fatima
     given-names: Meerab
